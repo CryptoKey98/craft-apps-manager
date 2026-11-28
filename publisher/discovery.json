@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1795895695,
+      "checked_at": 1795899368,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1795895695,
+      "checked_at": 1795899369,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,7 +2350,7 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1795895696,
+      "checked_at": 1795899370,
       "latest_tag": "v0.20.1",
       "releases": [
         {
@@ -6405,9 +6405,317 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1795895697,
-      "latest_tag": "v0.19.1",
+      "checked_at": 1795899371,
+      "latest_tag": "v0.20.0",
       "releases": [
+        {
+          "tag_name": "v0.20.0",
+          "name": "DeckCraft v0.20.0",
+          "draft": false,
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "deckcraft-0.20.0-freebsd-aarch64.tar.gz",
+              "size": 107472747,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-freebsd-aarch64.tar.gz",
+              "digest": "sha256:5ad6d0a5b222decb9ffb770ae4b53564490325eed8c8dc7807536765aad15b60"
+            },
+            {
+              "name": "deckcraft-0.20.0-freebsd-x86_64.tar.gz",
+              "size": 111421743,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-freebsd-x86_64.tar.gz",
+              "digest": "sha256:1e5bc7dd973f71e6637748aab24b1ec02ec6c411c8a3bb0d31e3b3dd069ad929"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.AppImage",
+              "size": 101870088,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage",
+              "digest": "sha256:c56caa0b4f183a27f5efa0168a446faacb47867f5cb153ae709fdbdc2e771f46"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage.asc",
+              "digest": "sha256:50e9840d18670dc7dbd3981a6633b44940baaa3add4005f7cd82de2d65f31511"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.AppImage.zsync",
+              "size": 174347,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:8a6cd943b6113b3f7d8d990ad5303d00805e9784ab15c5b69d5d211bdffbac68"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:2570ce9097321720be9f730dd5dc25067251b5181973d4221fde188e619d5878"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.deb",
+              "size": 110438368,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.deb",
+              "digest": "sha256:96a66b13d075195d5cd813c1d5144b7f1db42d23b5a13889f29d2a9b2cd3c2d7"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.deb.asc",
+              "digest": "sha256:9402c032c99709ac47d56b70beaf6e282c7a8925135449b678fa95bdeff98a32"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.flatpak",
+              "size": 73750712,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.flatpak",
+              "digest": "sha256:a11f309a7466707b1c65aa966a18d5bff687689d6f863a778cccaef1ee06a754"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.flatpak.asc",
+              "digest": "sha256:56027fe488b281eb71b661ed18a71ea30553739bedf2dc1243c1de8000207a5d"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:a092718545e1662ad37347a513c6722b870a2c6cab94f5cc3fc9da158898a588"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.oci.sig",
+              "size": 381,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.oci.sig",
+              "digest": "sha256:11628cba88ec509a2dda664a2eb2243b0062cfe3a40eb740bf943d5409826c9b"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.pkg.tar.zst",
+              "size": 80736896,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:6f8e28b5abcf561fa4f6ea2c33b28a9e06c7df8575dcaa1366a92f6705c85c7f"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:8f9238eaa2a29de87b32d1493e9fcb19464ab4fe37500c731a6ee8d55e4c080f"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.rpm",
+              "size": 109826229,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.rpm",
+              "digest": "sha256:8a11f394c4f8d824d280f792201be6b0314050eac9f981687a7dfb6c18a2bc30"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.rpm.asc",
+              "digest": "sha256:593cb0adbd47371fed3fab72ae99c0f6a06e6465ddf793d47742736698cf6c79"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.tar.gz",
+              "size": 108231120,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.tar.gz",
+              "digest": "sha256:f0a66c96490484d99cdcd1c2079ee378551e45171f12e1e54beb3b8387b8fea4"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-aarch64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:d2be7476e7a0b50218a6f3e8067d4f09cdb3d099e83640ab41dffe971c8826a6"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-riscv64.deb",
+              "size": 112039084,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.deb",
+              "digest": "sha256:c073b2d3742d922af695d6eb9c4a51b2fb91ed24f1aaed6bf6e9e68908bd4690"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-riscv64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.deb.asc",
+              "digest": "sha256:c6fd9d2fbb45b8f2e482a2141ffe8a1f10e324a6ba57e5edffabac41013abe96"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-riscv64.rpm",
+              "size": 111745488,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.rpm",
+              "digest": "sha256:c0ef73d803aee4124f1afddd4278bc5e8fbd599188d40e44723dd12690432dcb"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-riscv64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.rpm.asc",
+              "digest": "sha256:f134c4c5bbb336ab20eb595cc28686537c21739b1c531ed3768006fbced71359"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-riscv64.tar.gz",
+              "size": 110843549,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.tar.gz",
+              "digest": "sha256:4aacb7b0c2fb03f51a861dc67a9a770c0a4634679136c2e8a07b461f58cde288"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-riscv64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:85a20ef35f3f4b4a3d5793ebe2ba20847feaf34e76cf8ddad6dadc4495bf4985"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.AppImage",
+              "size": 104925688,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage",
+              "digest": "sha256:55343fb3b2dcb1ffca35623b0f8321cdee59639edfad2c66a30bfba960058ed0"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage.asc",
+              "digest": "sha256:3694dbbe9ce3a196eb058149b3f8073ee9239bb293329d38a221c2e72205b689"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.AppImage.zsync",
+              "size": 179567,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:c4b29be328641d20856ddc9bf1a9ae71be984d9799ca3ae001700f3c5271fc83"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:a8dca33f75d947fb5bb992899270fca6b2582227348eef47a0eedd5e54913b8c"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.deb",
+              "size": 112844680,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.deb",
+              "digest": "sha256:523211d540a89bf9e9750ed08dfe5b00a35a7c33e8b0fba3175d542601be58b7"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.deb.asc",
+              "digest": "sha256:6335d3a662c63981e1ccb6786d7de212531ccc23bdbd92521827702b67639fda"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.flatpak",
+              "size": 77010576,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.flatpak",
+              "digest": "sha256:93906bcdf242472a8744e8a1e88e8e963a4545cf7b2c532a1d1acd22912e8297"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.flatpak.asc",
+              "digest": "sha256:03ea3b6453bba6bf3c8c6d757b7b59a888a0ed8f37e64b161a4162319a0a2f66"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:bb71e1e5430471d2f139dc0fece17874b698c1f128caecf056018f077a8d33e5"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.oci.sig",
+              "size": 388,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.oci.sig",
+              "digest": "sha256:48c3bfb179819745c381fc799f0104f3d5c8095331107835233b7df2e06f6e3f"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.pkg.tar.zst",
+              "size": 82523071,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:7ea716982332429fb721644b8ecc724b111569c5ea6de54c193941b100250178"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:5e9ecddc869fdec8d52c6b6578d13b386324edbd9b808b0cb4c057685fc3e8cf"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.rpm",
+              "size": 112337938,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.rpm",
+              "digest": "sha256:ae1ae79d9c3ec9203bc671af3c6031ca7080ffe644a0b631f1b1bd2d05d4c546"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.rpm.asc",
+              "digest": "sha256:1a52328f5f59f69c68268d48a219809e8c5e3eb5ce9eb8e573e4a13f90c97d05"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.tar.gz",
+              "size": 111511787,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.tar.gz",
+              "digest": "sha256:3ba276cb994b598aa20dfc3d32aaa39a025deeac59aeaba2c55c120b07d920c8"
+            },
+            {
+              "name": "deckcraft-0.20.0-linux-x86_64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:80713141986ca7610433df85f4853644aee77d1b6112d672ac1b518af33a66da"
+            },
+            {
+              "name": "deckcraft-0.20.0-macos-universal.dmg",
+              "size": 124264814,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg",
+              "digest": "sha256:e820ee8f0d4cf938de1e759607a45e6361111c938eca1491c796d5825d6ead86"
+            },
+            {
+              "name": "deckcraft-0.20.0-windows-arm64-portable.zip",
+              "size": 107117314,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-arm64-portable.zip",
+              "digest": "sha256:a4f4c7eeb41f7ea4262458579832d9f480efdaf8f53e1b30f8f2f3fd73411479"
+            },
+            {
+              "name": "deckcraft-0.20.0-windows-arm64.msi",
+              "size": 84258816,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-arm64.msi",
+              "digest": "sha256:0942d38b9d2494879962ba90b78315093fb9d5600732694f7ccdff46f3804c37"
+            },
+            {
+              "name": "deckcraft-0.20.0-windows-x64-portable.zip",
+              "size": 111137479,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64-portable.zip",
+              "digest": "sha256:742230a2cc80460cac8346d91454e80bdde6b3d722055a517cf61ab8aa9e14b5"
+            },
+            {
+              "name": "deckcraft-0.20.0-windows-x64.msi",
+              "size": 87953408,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi",
+              "digest": "sha256:4b0d6145aa062b7ad6343b4602b2cdfb3c35be062d22e39ff17f346062a84c56"
+            },
+            {
+              "name": "deckcraft-cli-0.20.0-macos-universal.zip",
+              "size": 96301900,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-cli-0.20.0-macos-universal.zip",
+              "digest": "sha256:bf4bbf5e44cc6f764c6ef8b6c1aad1479e7ea10871177b0aee752aeeec567dc0"
+            },
+            {
+              "name": "deckcraft-web-0.20.0.zip",
+              "size": 14201850,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-web-0.20.0.zip",
+              "digest": "sha256:43df09982a8472b7abf3519b9018c049f3b5024e77f7983ed7fd9644860e0551"
+            },
+            {
+              "name": "release-signing-key.asc",
+              "size": 803,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 5076,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/SHA256SUMS.txt",
+              "digest": "sha256:c377199c7336842d156ab888788697809f43d147f9928f7faf6d6d1f9d42814e"
+            },
+            {
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/SHA256SUMS.txt.asc",
+              "digest": "sha256:972b2e29deeeb6d4f8f57ea7037b0d548b4da73ade6209b800a56031a177d7b6"
+            }
+          ]
+        },
         {
           "tag_name": "v0.19.1",
           "name": "DeckCraft v0.19.1",
@@ -10586,7 +10894,7 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1795895698,
+      "checked_at": 1795899372,
       "latest_tag": "v0.21.1",
       "releases": [
         {
@@ -15455,7 +15763,7 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1795895699,
+      "checked_at": 1795899373,
       "latest_tag": "v0.25.1",
       "releases": [
         {
@@ -20816,7 +21124,7 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1795895701,
+      "checked_at": 1795899374,
       "latest_tag": "v0.18.1",
       "releases": [
         {
@@ -25165,7 +25473,7 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1795895702,
+      "checked_at": 1795899375,
       "latest_tag": "v0.20.1",
       "releases": [
         {
@@ -29514,7 +29822,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1795895703,
+      "checked_at": 1795899376,
       "latest_tag": "v0.19.1",
       "releases": [
         {
@@ -33575,7 +33883,7 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1795895704,
+      "checked_at": 1795899377,
       "latest_tag": "v0.21.1",
       "releases": [
         {
@@ -38076,7 +38384,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1795895705,
+      "checked_at": 1795899377,
       "latest_tag": "v0.4.1",
       "releases": [
         {
@@ -40149,7 +40457,7 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1795895706,
+      "checked_at": 1795899378,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -45512,7 +45820,7 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1795895707,
+      "checked_at": 1795899379,
       "latest_tag": "v0.23.1",
       "releases": [
         {
@@ -50619,7 +50927,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1795895708,
+      "checked_at": 1795899380,
       "latest_tag": "v0.20.1",
       "releases": [
         {
@@ -54558,7 +54866,7 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1795895709,
+      "checked_at": 1795899381,
       "latest_tag": "v0.6.1",
       "releases": [
         {
@@ -56833,7 +57141,7 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1795895710,
+      "checked_at": 1795899382,
       "latest_tag": "v0.24.1",
       "releases": [
         {
@@ -61816,7 +62124,7 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1795895711,
+      "checked_at": 1795899383,
       "latest_tag": "v0.19.1",
       "releases": [
         {
@@ -66211,7 +66519,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"c36f50da15d7320e4d04b241b9a868c6deb787c46d68bc2918448ab0a0df1e8d\"",
+      "etag": "\"aecd726ac05a03d0b3dbefe40b08c7a7f9c3c7aaa203695dd94c1f5d3e457b0c\"",
       "body": {
         "assets": [
           {
@@ -66528,7 +66836,7 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"2f344941df085606e72f2f20f9ef53c034fd9b07277d202bc6a0efad5b4a66a5\"",
+      "etag": "\"31fcbf48f01b4ced9b414c6df5f35bbb4ea853c0c65d67c6996bce791480d41b\"",
       "body": [
         {
           "assets": [
@@ -67833,7 +68141,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"bd4e838ce94034e5fd2fd607938f8d6e6c6576e834b5116cfdb9ae7ec1dcfca9\"",
+      "etag": "\"3a9cf7e05a8459782252ad02eed03a2cb9730ada2c964f95415b4fd8c061f439\"",
       "body": {
         "assets": [
           {
@@ -68114,7 +68422,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"5c5ff82295cab4c093ef2d71deabb092e5f7f1cd51c60c5dd028167a44a167a2\"",
+      "etag": "\"16e2f3258e9b613604ec3014ed166ffa04e7c71427919fbccf4443fbab13366b\"",
       "body": [
         {
           "assets": [
@@ -69197,7 +69505,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"6d1c97869a4f58843f6dd46e6ee5adaa45f5e276075ff54971e7d34f2a94650c\"",
+      "etag": "\"ff0c68827c83cc37e374c7cdf81313360a483789ec1078d718b2cc49100043f1\"",
       "body": {
         "assets": [
           {
@@ -69508,7 +69816,7 @@
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"57c831dadd31965ce1f4865996c84e74a28b6d9bc69607874fdc0e27eb29cf24\"",
+      "etag": "\"88a4e311d6afcce7f58b205bb0f93930a6314d6b34627c06b7840bf888441608\"",
       "body": [
         {
           "assets": [
@@ -73649,319 +73957,627 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"3cfc03fd277360e34127e94e953988268400325208eb22312013d7c0dc98db0a\"",
+      "etag": "\"32d0f916cd0148164e35f1a4e654710abc564b52189881f82b36d7823bd21ab9\"",
       "body": {
         "assets": [
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-freebsd-aarch64.tar.gz",
-            "digest": "sha256:0e12e72bb2307b573322bd8ca1eafd6fe2e8389340f135f7791e9cbd00fd8190",
-            "name": "deckcraft-0.19.1-freebsd-aarch64.tar.gz",
-            "size": 103189584
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-freebsd-aarch64.tar.gz",
+            "digest": "sha256:5ad6d0a5b222decb9ffb770ae4b53564490325eed8c8dc7807536765aad15b60",
+            "name": "deckcraft-0.20.0-freebsd-aarch64.tar.gz",
+            "size": 107472747
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-freebsd-x86_64.tar.gz",
-            "digest": "sha256:c78a7a9df113015b161960721c3e4d4c432e15aefd4dca28813a2e67db4ba21a",
-            "name": "deckcraft-0.19.1-freebsd-x86_64.tar.gz",
-            "size": 106629502
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-freebsd-x86_64.tar.gz",
+            "digest": "sha256:1e5bc7dd973f71e6637748aab24b1ec02ec6c411c8a3bb0d31e3b3dd069ad929",
+            "name": "deckcraft-0.20.0-freebsd-x86_64.tar.gz",
+            "size": 111421743
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.AppImage",
-            "digest": "sha256:548200b8b1adf79c72860a40abe1c6f2d7f4189a4a9475668873b5732d8c4f00",
-            "name": "deckcraft-0.19.1-linux-aarch64.AppImage",
-            "size": 97880584
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage",
+            "digest": "sha256:c56caa0b4f183a27f5efa0168a446faacb47867f5cb153ae709fdbdc2e771f46",
+            "name": "deckcraft-0.20.0-linux-aarch64.AppImage",
+            "size": 101870088
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.AppImage.asc",
-            "digest": "sha256:4b293e418485ae766aad44168d30f5d4ed2fce76568ccca31a2fca438c5cefa6",
-            "name": "deckcraft-0.19.1-linux-aarch64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage.asc",
+            "digest": "sha256:50e9840d18670dc7dbd3981a6633b44940baaa3add4005f7cd82de2d65f31511",
+            "name": "deckcraft-0.20.0-linux-aarch64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.AppImage.zsync",
-            "digest": "sha256:4dd49fce8ec3cc441a4f5e6f78fa626c68f7d6a0dcfc47a06a484048d16bbc30",
-            "name": "deckcraft-0.19.1-linux-aarch64.AppImage.zsync",
-            "size": 334807
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage.zsync",
+            "digest": "sha256:8a6cd943b6113b3f7d8d990ad5303d00805e9784ab15c5b69d5d211bdffbac68",
+            "name": "deckcraft-0.20.0-linux-aarch64.AppImage.zsync",
+            "size": 174347
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.AppImage.zsync.asc",
-            "digest": "sha256:3c006939d587b48f0a66550eae0e12d28bb0379b321263476b952b0aa0a23221",
-            "name": "deckcraft-0.19.1-linux-aarch64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage.zsync.asc",
+            "digest": "sha256:2570ce9097321720be9f730dd5dc25067251b5181973d4221fde188e619d5878",
+            "name": "deckcraft-0.20.0-linux-aarch64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.deb",
-            "digest": "sha256:15636f9fa5e122fdc1aa6fcf41a09324f85de7e0ffdc07f49626f185f8495427",
-            "name": "deckcraft-0.19.1-linux-aarch64.deb",
-            "size": 105834494
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.deb",
+            "digest": "sha256:96a66b13d075195d5cd813c1d5144b7f1db42d23b5a13889f29d2a9b2cd3c2d7",
+            "name": "deckcraft-0.20.0-linux-aarch64.deb",
+            "size": 110438368
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.deb.asc",
-            "digest": "sha256:372541e9463f2fd6c0c91020cdc2bfea76b21682504c0dbf3ae6ac3dac5cd1a5",
-            "name": "deckcraft-0.19.1-linux-aarch64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.deb.asc",
+            "digest": "sha256:9402c032c99709ac47d56b70beaf6e282c7a8925135449b678fa95bdeff98a32",
+            "name": "deckcraft-0.20.0-linux-aarch64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.flatpak",
-            "digest": "sha256:c67b95c951f64d9313d2301cb669c695f3f00aaf995746ff765cd3e272ab7f2f",
-            "name": "deckcraft-0.19.1-linux-aarch64.flatpak",
-            "size": 70979224
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.flatpak",
+            "digest": "sha256:a11f309a7466707b1c65aa966a18d5bff687689d6f863a778cccaef1ee06a754",
+            "name": "deckcraft-0.20.0-linux-aarch64.flatpak",
+            "size": 73750712
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.flatpak.asc",
-            "digest": "sha256:f4b4783c13dccea8625b7da64a643e8add2c3ea3a10d8a0ad0b450972b32fd99",
-            "name": "deckcraft-0.19.1-linux-aarch64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.flatpak.asc",
+            "digest": "sha256:56027fe488b281eb71b661ed18a71ea30553739bedf2dc1243c1de8000207a5d",
+            "name": "deckcraft-0.20.0-linux-aarch64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.oci-manifest.json",
-            "digest": "sha256:711c739aab547a7ffddfee737061f06abd96e679ac47846ff204283ccdf79d55",
-            "name": "deckcraft-0.19.1-linux-aarch64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.oci-manifest.json",
+            "digest": "sha256:a092718545e1662ad37347a513c6722b870a2c6cab94f5cc3fc9da158898a588",
+            "name": "deckcraft-0.20.0-linux-aarch64.oci-manifest.json",
             "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.oci.sig",
-            "digest": "sha256:bf2abc120df183efe7f74c8463ec77581a8c73fa824bf4ad423fc60a2020d47c",
-            "name": "deckcraft-0.19.1-linux-aarch64.oci.sig",
-            "size": 385
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.oci.sig",
+            "digest": "sha256:11628cba88ec509a2dda664a2eb2243b0062cfe3a40eb740bf943d5409826c9b",
+            "name": "deckcraft-0.20.0-linux-aarch64.oci.sig",
+            "size": 381
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.pkg.tar.zst",
-            "digest": "sha256:6a2646db251dd1ef808b4fcb9e0c34907ca38621386576d72e5a0edc3688e3fd",
-            "name": "deckcraft-0.19.1-linux-aarch64.pkg.tar.zst",
-            "size": 77431421
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.pkg.tar.zst",
+            "digest": "sha256:6f8e28b5abcf561fa4f6ea2c33b28a9e06c7df8575dcaa1366a92f6705c85c7f",
+            "name": "deckcraft-0.20.0-linux-aarch64.pkg.tar.zst",
+            "size": 80736896
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.pkg.tar.zst.sig",
-            "digest": "sha256:cfa91a81b5be94d7f3428133dd911b9aa3f3461446143b199d375f0ab40692f2",
-            "name": "deckcraft-0.19.1-linux-aarch64.pkg.tar.zst.sig",
-            "size": 118
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.rpm",
-            "digest": "sha256:b7b5b00dd39f115691d99aea7298cee77a67aded9477162f2ba4f6197fed2fb3",
-            "name": "deckcraft-0.19.1-linux-aarch64.rpm",
-            "size": 105268879
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.rpm.asc",
-            "digest": "sha256:d9cd385b0abeb9fb59908c68dba972628805f117b23607b3ce5f726d7bfe9f53",
-            "name": "deckcraft-0.19.1-linux-aarch64.rpm.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.tar.gz",
-            "digest": "sha256:20eb8d82847e1a89cfc26eb5b804c8406e66e0c64e2bfc601236f4ad046f6b21",
-            "name": "deckcraft-0.19.1-linux-aarch64.tar.gz",
-            "size": 103832610
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.tar.gz.asc",
-            "digest": "sha256:161dc6d53e1ab1bfd034636d15b13cdf29c327a03b1ad56cd8a89ac5a3bbe105",
-            "name": "deckcraft-0.19.1-linux-aarch64.tar.gz.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-riscv64.deb",
-            "digest": "sha256:143e462546a7b7988bed5e67a07ddb5943c1b0c0abb3c181e156adc85362d4f2",
-            "name": "deckcraft-0.19.1-linux-riscv64.deb",
-            "size": 107097668
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-riscv64.deb.asc",
-            "digest": "sha256:7a589ba0c653d0bff0f5dc395431a50f8ce2868adadfa30c0cfa5423b86b2255",
-            "name": "deckcraft-0.19.1-linux-riscv64.deb.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-riscv64.rpm",
-            "digest": "sha256:19b4c1f77c2939cadfef440f926eb22ebea72a8a7787feb3fff2819efbf5f5bc",
-            "name": "deckcraft-0.19.1-linux-riscv64.rpm",
-            "size": 106830527
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-riscv64.rpm.asc",
-            "digest": "sha256:01b8f3afbde79bab16b3380f6398feaae0fae02d6e02ea836f8af15ed4304b35",
-            "name": "deckcraft-0.19.1-linux-riscv64.rpm.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-riscv64.tar.gz",
-            "digest": "sha256:a8264b04be654f43099560edee55e34f7d8e2501120de368e12d1e53b45e688f",
-            "name": "deckcraft-0.19.1-linux-riscv64.tar.gz",
-            "size": 106019736
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-riscv64.tar.gz.asc",
-            "digest": "sha256:cafce7d90553847ce51150c4b550c08b350c403d23fe383b227494632753987a",
-            "name": "deckcraft-0.19.1-linux-riscv64.tar.gz.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.AppImage",
-            "digest": "sha256:8295d0fb795bbd0c7ab8ae97cdf0993e1e6cf14d90aac35aab78b816dcdaa2fe",
-            "name": "deckcraft-0.19.1-linux-x86_64.AppImage",
-            "size": 100628984
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.AppImage.asc",
-            "digest": "sha256:82a181b248ce9e8219e0a430a63ecd9f49b839452f7eaf40ce3cf306de12e1a4",
-            "name": "deckcraft-0.19.1-linux-x86_64.AppImage.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.AppImage.zsync",
-            "digest": "sha256:93f5b05e12269c2371fff018e2ff06a94cc0658eda18264783e02bc5d08cb41f",
-            "name": "deckcraft-0.19.1-linux-x86_64.AppImage.zsync",
-            "size": 172224
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.AppImage.zsync.asc",
-            "digest": "sha256:ca1dfc33a92702507e8831ae734a8d5cc02873a9a612b67f97d62cf9ce3ff14c",
-            "name": "deckcraft-0.19.1-linux-x86_64.AppImage.zsync.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.deb",
-            "digest": "sha256:a6ebfb4a230e569c8ae8848611bb9813378b351557bc07b6964d8a348d264459",
-            "name": "deckcraft-0.19.1-linux-x86_64.deb",
-            "size": 108054612
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.deb.asc",
-            "digest": "sha256:cd8bce42570bccb7c939390dc1b1a1d980a89ae3242e780b5be0907a375df4f3",
-            "name": "deckcraft-0.19.1-linux-x86_64.deb.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.flatpak",
-            "digest": "sha256:815ae6932f47c9af9b8ac5d45a412ffee2f06acff49194549cda34b7980ec302",
-            "name": "deckcraft-0.19.1-linux-x86_64.flatpak",
-            "size": 73978056
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.flatpak.asc",
-            "digest": "sha256:86e87481a4eff15e1a42f83580ff114dd752ccc1d33781a671bbaa20bc0c58be",
-            "name": "deckcraft-0.19.1-linux-x86_64.flatpak.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.oci-manifest.json",
-            "digest": "sha256:67af55e0c78cad3e69a663cedd561d321b19c753113c07d5446a07bce088f676",
-            "name": "deckcraft-0.19.1-linux-x86_64.oci-manifest.json",
-            "size": 494
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.oci.sig",
-            "digest": "sha256:f768ab0ce70f39cc555430958efb38d8a5a427fb3c727116a2bb0ea33af23840",
-            "name": "deckcraft-0.19.1-linux-x86_64.oci.sig",
-            "size": 384
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.pkg.tar.zst",
-            "digest": "sha256:081072ab8ba83c0eef63980b692f99b545d44581933c53934ec2a53d5cbe9d77",
-            "name": "deckcraft-0.19.1-linux-x86_64.pkg.tar.zst",
-            "size": 79231732
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.pkg.tar.zst.sig",
-            "digest": "sha256:161621c3cdfaeafb4045efb1e6f6ec442a380c657579f8d1714f2fd01b24a20b",
-            "name": "deckcraft-0.19.1-linux-x86_64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.pkg.tar.zst.sig",
+            "digest": "sha256:8f9238eaa2a29de87b32d1493e9fcb19464ab4fe37500c731a6ee8d55e4c080f",
+            "name": "deckcraft-0.20.0-linux-aarch64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.rpm",
-            "digest": "sha256:013c8a3f56958a0462a9135aee353719d7d1b3a51954da6075a8ab56f8068694",
-            "name": "deckcraft-0.19.1-linux-x86_64.rpm",
-            "size": 107601620
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.rpm",
+            "digest": "sha256:8a11f394c4f8d824d280f792201be6b0314050eac9f981687a7dfb6c18a2bc30",
+            "name": "deckcraft-0.20.0-linux-aarch64.rpm",
+            "size": 109826229
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.rpm.asc",
-            "digest": "sha256:da3a7f75ba68587980afa6a0b4435d46ad3a61b51af3963d2ee258277b7ffc2b",
-            "name": "deckcraft-0.19.1-linux-x86_64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.rpm.asc",
+            "digest": "sha256:593cb0adbd47371fed3fab72ae99c0f6a06e6465ddf793d47742736698cf6c79",
+            "name": "deckcraft-0.20.0-linux-aarch64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.tar.gz",
-            "digest": "sha256:ec75aaaef10a6dc4813f7ebf0f7fd8f980520c5b3d051ba3d76204c9e5d76fea",
-            "name": "deckcraft-0.19.1-linux-x86_64.tar.gz",
-            "size": 106863031
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.tar.gz",
+            "digest": "sha256:f0a66c96490484d99cdcd1c2079ee378551e45171f12e1e54beb3b8387b8fea4",
+            "name": "deckcraft-0.20.0-linux-aarch64.tar.gz",
+            "size": 108231120
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.tar.gz.asc",
-            "digest": "sha256:48a526d8c86d525ecd4f70b5afd57dfb9d338e2a709daebf79524607846f2f7a",
-            "name": "deckcraft-0.19.1-linux-x86_64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.tar.gz.asc",
+            "digest": "sha256:d2be7476e7a0b50218a6f3e8067d4f09cdb3d099e83640ab41dffe971c8826a6",
+            "name": "deckcraft-0.20.0-linux-aarch64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-macos-universal.dmg",
-            "digest": "sha256:a5233f28b031b74edc4a07df2a0068d43b82ccadfdac865f145765d28b2ce746",
-            "name": "deckcraft-0.19.1-macos-universal.dmg",
-            "size": 114480941
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.deb",
+            "digest": "sha256:c073b2d3742d922af695d6eb9c4a51b2fb91ed24f1aaed6bf6e9e68908bd4690",
+            "name": "deckcraft-0.20.0-linux-riscv64.deb",
+            "size": 112039084
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-windows-arm64-portable.zip",
-            "digest": "sha256:75384a7c32e6f50e07adac2135d01868687aa1b24cf9a3009a0540680e8277e9",
-            "name": "deckcraft-0.19.1-windows-arm64-portable.zip",
-            "size": 102847168
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.deb.asc",
+            "digest": "sha256:c6fd9d2fbb45b8f2e482a2141ffe8a1f10e324a6ba57e5edffabac41013abe96",
+            "name": "deckcraft-0.20.0-linux-riscv64.deb.asc",
+            "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-windows-arm64.msi",
-            "digest": "sha256:b47bef415b2abeb50b4b0294fb823df87b444e85b5096d1e0a194221a856fbf6",
-            "name": "deckcraft-0.19.1-windows-arm64.msi",
-            "size": 81108992
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.rpm",
+            "digest": "sha256:c0ef73d803aee4124f1afddd4278bc5e8fbd599188d40e44723dd12690432dcb",
+            "name": "deckcraft-0.20.0-linux-riscv64.rpm",
+            "size": 111745488
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-windows-x64-portable.zip",
-            "digest": "sha256:f2b46bf227b389c3e5443080b5c5380d70351706cc5137c1be7014e71152d52d",
-            "name": "deckcraft-0.19.1-windows-x64-portable.zip",
-            "size": 106499796
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.rpm.asc",
+            "digest": "sha256:f134c4c5bbb336ab20eb595cc28686537c21739b1c531ed3768006fbced71359",
+            "name": "deckcraft-0.20.0-linux-riscv64.rpm.asc",
+            "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-windows-x64.msi",
-            "digest": "sha256:fdaa2672dab8f9bfa7ef31b60d0f28997f8e3c22f779b16aa2ad123ca75b6b40",
-            "name": "deckcraft-0.19.1-windows-x64.msi",
-            "size": 84463616
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.tar.gz",
+            "digest": "sha256:4aacb7b0c2fb03f51a861dc67a9a770c0a4634679136c2e8a07b461f58cde288",
+            "name": "deckcraft-0.20.0-linux-riscv64.tar.gz",
+            "size": 110843549
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-cli-0.19.1-macos-universal.zip",
-            "digest": "sha256:1285b14823cd413ee2a666b501f8ba5076ce2ba043938143bc04bf26ec5bf0e8",
-            "name": "deckcraft-cli-0.19.1-macos-universal.zip",
-            "size": 96186280
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.tar.gz.asc",
+            "digest": "sha256:85a20ef35f3f4b4a3d5793ebe2ba20847feaf34e76cf8ddad6dadc4495bf4985",
+            "name": "deckcraft-0.20.0-linux-riscv64.tar.gz.asc",
+            "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-web-0.19.1.zip",
-            "digest": "sha256:28fcde83be9e5b3020c05af980c252c8ef4d21b4717baaf04efde20f7dc5bf86",
-            "name": "deckcraft-web-0.19.1.zip",
-            "size": 12463655
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage",
+            "digest": "sha256:55343fb3b2dcb1ffca35623b0f8321cdee59639edfad2c66a30bfba960058ed0",
+            "name": "deckcraft-0.20.0-linux-x86_64.AppImage",
+            "size": 104925688
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/release-signing-key.asc",
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage.asc",
+            "digest": "sha256:3694dbbe9ce3a196eb058149b3f8073ee9239bb293329d38a221c2e72205b689",
+            "name": "deckcraft-0.20.0-linux-x86_64.AppImage.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage.zsync",
+            "digest": "sha256:c4b29be328641d20856ddc9bf1a9ae71be984d9799ca3ae001700f3c5271fc83",
+            "name": "deckcraft-0.20.0-linux-x86_64.AppImage.zsync",
+            "size": 179567
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage.zsync.asc",
+            "digest": "sha256:a8dca33f75d947fb5bb992899270fca6b2582227348eef47a0eedd5e54913b8c",
+            "name": "deckcraft-0.20.0-linux-x86_64.AppImage.zsync.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.deb",
+            "digest": "sha256:523211d540a89bf9e9750ed08dfe5b00a35a7c33e8b0fba3175d542601be58b7",
+            "name": "deckcraft-0.20.0-linux-x86_64.deb",
+            "size": 112844680
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.deb.asc",
+            "digest": "sha256:6335d3a662c63981e1ccb6786d7de212531ccc23bdbd92521827702b67639fda",
+            "name": "deckcraft-0.20.0-linux-x86_64.deb.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.flatpak",
+            "digest": "sha256:93906bcdf242472a8744e8a1e88e8e963a4545cf7b2c532a1d1acd22912e8297",
+            "name": "deckcraft-0.20.0-linux-x86_64.flatpak",
+            "size": 77010576
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.flatpak.asc",
+            "digest": "sha256:03ea3b6453bba6bf3c8c6d757b7b59a888a0ed8f37e64b161a4162319a0a2f66",
+            "name": "deckcraft-0.20.0-linux-x86_64.flatpak.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.oci-manifest.json",
+            "digest": "sha256:bb71e1e5430471d2f139dc0fece17874b698c1f128caecf056018f077a8d33e5",
+            "name": "deckcraft-0.20.0-linux-x86_64.oci-manifest.json",
+            "size": 494
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.oci.sig",
+            "digest": "sha256:48c3bfb179819745c381fc799f0104f3d5c8095331107835233b7df2e06f6e3f",
+            "name": "deckcraft-0.20.0-linux-x86_64.oci.sig",
+            "size": 388
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.pkg.tar.zst",
+            "digest": "sha256:7ea716982332429fb721644b8ecc724b111569c5ea6de54c193941b100250178",
+            "name": "deckcraft-0.20.0-linux-x86_64.pkg.tar.zst",
+            "size": 82523071
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.pkg.tar.zst.sig",
+            "digest": "sha256:5e9ecddc869fdec8d52c6b6578d13b386324edbd9b808b0cb4c057685fc3e8cf",
+            "name": "deckcraft-0.20.0-linux-x86_64.pkg.tar.zst.sig",
+            "size": 119
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.rpm",
+            "digest": "sha256:ae1ae79d9c3ec9203bc671af3c6031ca7080ffe644a0b631f1b1bd2d05d4c546",
+            "name": "deckcraft-0.20.0-linux-x86_64.rpm",
+            "size": 112337938
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.rpm.asc",
+            "digest": "sha256:1a52328f5f59f69c68268d48a219809e8c5e3eb5ce9eb8e573e4a13f90c97d05",
+            "name": "deckcraft-0.20.0-linux-x86_64.rpm.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.tar.gz",
+            "digest": "sha256:3ba276cb994b598aa20dfc3d32aaa39a025deeac59aeaba2c55c120b07d920c8",
+            "name": "deckcraft-0.20.0-linux-x86_64.tar.gz",
+            "size": 111511787
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.tar.gz.asc",
+            "digest": "sha256:80713141986ca7610433df85f4853644aee77d1b6112d672ac1b518af33a66da",
+            "name": "deckcraft-0.20.0-linux-x86_64.tar.gz.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg",
+            "digest": "sha256:e820ee8f0d4cf938de1e759607a45e6361111c938eca1491c796d5825d6ead86",
+            "name": "deckcraft-0.20.0-macos-universal.dmg",
+            "size": 124264814
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-arm64-portable.zip",
+            "digest": "sha256:a4f4c7eeb41f7ea4262458579832d9f480efdaf8f53e1b30f8f2f3fd73411479",
+            "name": "deckcraft-0.20.0-windows-arm64-portable.zip",
+            "size": 107117314
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-arm64.msi",
+            "digest": "sha256:0942d38b9d2494879962ba90b78315093fb9d5600732694f7ccdff46f3804c37",
+            "name": "deckcraft-0.20.0-windows-arm64.msi",
+            "size": 84258816
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64-portable.zip",
+            "digest": "sha256:742230a2cc80460cac8346d91454e80bdde6b3d722055a517cf61ab8aa9e14b5",
+            "name": "deckcraft-0.20.0-windows-x64-portable.zip",
+            "size": 111137479
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi",
+            "digest": "sha256:4b0d6145aa062b7ad6343b4602b2cdfb3c35be062d22e39ff17f346062a84c56",
+            "name": "deckcraft-0.20.0-windows-x64.msi",
+            "size": 87953408
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-cli-0.20.0-macos-universal.zip",
+            "digest": "sha256:bf4bbf5e44cc6f764c6ef8b6c1aad1479e7ea10871177b0aee752aeeec567dc0",
+            "name": "deckcraft-cli-0.20.0-macos-universal.zip",
+            "size": 96301900
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-web-0.20.0.zip",
+            "digest": "sha256:43df09982a8472b7abf3519b9018c049f3b5024e77f7983ed7fd9644860e0551",
+            "name": "deckcraft-web-0.20.0.zip",
+            "size": 14201850
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/release-signing-key.asc",
             "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
             "name": "release-signing-key.asc",
             "size": 803
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/SHA256SUMS.txt",
-            "digest": "sha256:1ab6f1b81dea297f40031533d2314b314c425b1b98d334083ebb6d3cf993cd2b",
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/SHA256SUMS.txt",
+            "digest": "sha256:c377199c7336842d156ab888788697809f43d147f9928f7faf6d6d1f9d42814e",
             "name": "SHA256SUMS.txt",
             "size": 5076
           },
           {
-            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/SHA256SUMS.txt.asc",
-            "digest": "sha256:e4ef2df8650feef04b9ebcc42fc13d5a23dbc30e8881f64922a5ea1e05aef859",
+            "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/SHA256SUMS.txt.asc",
+            "digest": "sha256:972b2e29deeeb6d4f8f57ea7037b0d548b4da73ade6209b800a56031a177d7b6",
             "name": "SHA256SUMS.txt.asc",
             "size": 228
           }
         ],
         "draft": false,
-        "name": "DeckCraft v0.19.1",
+        "name": "DeckCraft v0.20.0",
         "prerelease": false,
-        "tag_name": "v0.19.1"
+        "tag_name": "v0.20.0"
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"b45f07434b0ed48ccfb09def99d0153ea007ebc9a2d3795902d96d9fa32c5787\"",
+      "etag": "\"1a31784f5b9fbb109c28fbd3a84bcb2724f4bab88571a23226c0c4801d32c056\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-freebsd-aarch64.tar.gz",
+              "digest": "sha256:5ad6d0a5b222decb9ffb770ae4b53564490325eed8c8dc7807536765aad15b60",
+              "name": "deckcraft-0.20.0-freebsd-aarch64.tar.gz",
+              "size": 107472747
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-freebsd-x86_64.tar.gz",
+              "digest": "sha256:1e5bc7dd973f71e6637748aab24b1ec02ec6c411c8a3bb0d31e3b3dd069ad929",
+              "name": "deckcraft-0.20.0-freebsd-x86_64.tar.gz",
+              "size": 111421743
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage",
+              "digest": "sha256:c56caa0b4f183a27f5efa0168a446faacb47867f5cb153ae709fdbdc2e771f46",
+              "name": "deckcraft-0.20.0-linux-aarch64.AppImage",
+              "size": 101870088
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage.asc",
+              "digest": "sha256:50e9840d18670dc7dbd3981a6633b44940baaa3add4005f7cd82de2d65f31511",
+              "name": "deckcraft-0.20.0-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:8a6cd943b6113b3f7d8d990ad5303d00805e9784ab15c5b69d5d211bdffbac68",
+              "name": "deckcraft-0.20.0-linux-aarch64.AppImage.zsync",
+              "size": 174347
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:2570ce9097321720be9f730dd5dc25067251b5181973d4221fde188e619d5878",
+              "name": "deckcraft-0.20.0-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.deb",
+              "digest": "sha256:96a66b13d075195d5cd813c1d5144b7f1db42d23b5a13889f29d2a9b2cd3c2d7",
+              "name": "deckcraft-0.20.0-linux-aarch64.deb",
+              "size": 110438368
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.deb.asc",
+              "digest": "sha256:9402c032c99709ac47d56b70beaf6e282c7a8925135449b678fa95bdeff98a32",
+              "name": "deckcraft-0.20.0-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.flatpak",
+              "digest": "sha256:a11f309a7466707b1c65aa966a18d5bff687689d6f863a778cccaef1ee06a754",
+              "name": "deckcraft-0.20.0-linux-aarch64.flatpak",
+              "size": 73750712
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.flatpak.asc",
+              "digest": "sha256:56027fe488b281eb71b661ed18a71ea30553739bedf2dc1243c1de8000207a5d",
+              "name": "deckcraft-0.20.0-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:a092718545e1662ad37347a513c6722b870a2c6cab94f5cc3fc9da158898a588",
+              "name": "deckcraft-0.20.0-linux-aarch64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.oci.sig",
+              "digest": "sha256:11628cba88ec509a2dda664a2eb2243b0062cfe3a40eb740bf943d5409826c9b",
+              "name": "deckcraft-0.20.0-linux-aarch64.oci.sig",
+              "size": 381
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:6f8e28b5abcf561fa4f6ea2c33b28a9e06c7df8575dcaa1366a92f6705c85c7f",
+              "name": "deckcraft-0.20.0-linux-aarch64.pkg.tar.zst",
+              "size": 80736896
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:8f9238eaa2a29de87b32d1493e9fcb19464ab4fe37500c731a6ee8d55e4c080f",
+              "name": "deckcraft-0.20.0-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.rpm",
+              "digest": "sha256:8a11f394c4f8d824d280f792201be6b0314050eac9f981687a7dfb6c18a2bc30",
+              "name": "deckcraft-0.20.0-linux-aarch64.rpm",
+              "size": 109826229
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.rpm.asc",
+              "digest": "sha256:593cb0adbd47371fed3fab72ae99c0f6a06e6465ddf793d47742736698cf6c79",
+              "name": "deckcraft-0.20.0-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.tar.gz",
+              "digest": "sha256:f0a66c96490484d99cdcd1c2079ee378551e45171f12e1e54beb3b8387b8fea4",
+              "name": "deckcraft-0.20.0-linux-aarch64.tar.gz",
+              "size": 108231120
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:d2be7476e7a0b50218a6f3e8067d4f09cdb3d099e83640ab41dffe971c8826a6",
+              "name": "deckcraft-0.20.0-linux-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.deb",
+              "digest": "sha256:c073b2d3742d922af695d6eb9c4a51b2fb91ed24f1aaed6bf6e9e68908bd4690",
+              "name": "deckcraft-0.20.0-linux-riscv64.deb",
+              "size": 112039084
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.deb.asc",
+              "digest": "sha256:c6fd9d2fbb45b8f2e482a2141ffe8a1f10e324a6ba57e5edffabac41013abe96",
+              "name": "deckcraft-0.20.0-linux-riscv64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.rpm",
+              "digest": "sha256:c0ef73d803aee4124f1afddd4278bc5e8fbd599188d40e44723dd12690432dcb",
+              "name": "deckcraft-0.20.0-linux-riscv64.rpm",
+              "size": 111745488
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.rpm.asc",
+              "digest": "sha256:f134c4c5bbb336ab20eb595cc28686537c21739b1c531ed3768006fbced71359",
+              "name": "deckcraft-0.20.0-linux-riscv64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.tar.gz",
+              "digest": "sha256:4aacb7b0c2fb03f51a861dc67a9a770c0a4634679136c2e8a07b461f58cde288",
+              "name": "deckcraft-0.20.0-linux-riscv64.tar.gz",
+              "size": 110843549
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:85a20ef35f3f4b4a3d5793ebe2ba20847feaf34e76cf8ddad6dadc4495bf4985",
+              "name": "deckcraft-0.20.0-linux-riscv64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage",
+              "digest": "sha256:55343fb3b2dcb1ffca35623b0f8321cdee59639edfad2c66a30bfba960058ed0",
+              "name": "deckcraft-0.20.0-linux-x86_64.AppImage",
+              "size": 104925688
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage.asc",
+              "digest": "sha256:3694dbbe9ce3a196eb058149b3f8073ee9239bb293329d38a221c2e72205b689",
+              "name": "deckcraft-0.20.0-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:c4b29be328641d20856ddc9bf1a9ae71be984d9799ca3ae001700f3c5271fc83",
+              "name": "deckcraft-0.20.0-linux-x86_64.AppImage.zsync",
+              "size": 179567
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:a8dca33f75d947fb5bb992899270fca6b2582227348eef47a0eedd5e54913b8c",
+              "name": "deckcraft-0.20.0-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.deb",
+              "digest": "sha256:523211d540a89bf9e9750ed08dfe5b00a35a7c33e8b0fba3175d542601be58b7",
+              "name": "deckcraft-0.20.0-linux-x86_64.deb",
+              "size": 112844680
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.deb.asc",
+              "digest": "sha256:6335d3a662c63981e1ccb6786d7de212531ccc23bdbd92521827702b67639fda",
+              "name": "deckcraft-0.20.0-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.flatpak",
+              "digest": "sha256:93906bcdf242472a8744e8a1e88e8e963a4545cf7b2c532a1d1acd22912e8297",
+              "name": "deckcraft-0.20.0-linux-x86_64.flatpak",
+              "size": 77010576
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.flatpak.asc",
+              "digest": "sha256:03ea3b6453bba6bf3c8c6d757b7b59a888a0ed8f37e64b161a4162319a0a2f66",
+              "name": "deckcraft-0.20.0-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:bb71e1e5430471d2f139dc0fece17874b698c1f128caecf056018f077a8d33e5",
+              "name": "deckcraft-0.20.0-linux-x86_64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.oci.sig",
+              "digest": "sha256:48c3bfb179819745c381fc799f0104f3d5c8095331107835233b7df2e06f6e3f",
+              "name": "deckcraft-0.20.0-linux-x86_64.oci.sig",
+              "size": 388
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:7ea716982332429fb721644b8ecc724b111569c5ea6de54c193941b100250178",
+              "name": "deckcraft-0.20.0-linux-x86_64.pkg.tar.zst",
+              "size": 82523071
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:5e9ecddc869fdec8d52c6b6578d13b386324edbd9b808b0cb4c057685fc3e8cf",
+              "name": "deckcraft-0.20.0-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.rpm",
+              "digest": "sha256:ae1ae79d9c3ec9203bc671af3c6031ca7080ffe644a0b631f1b1bd2d05d4c546",
+              "name": "deckcraft-0.20.0-linux-x86_64.rpm",
+              "size": 112337938
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.rpm.asc",
+              "digest": "sha256:1a52328f5f59f69c68268d48a219809e8c5e3eb5ce9eb8e573e4a13f90c97d05",
+              "name": "deckcraft-0.20.0-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.tar.gz",
+              "digest": "sha256:3ba276cb994b598aa20dfc3d32aaa39a025deeac59aeaba2c55c120b07d920c8",
+              "name": "deckcraft-0.20.0-linux-x86_64.tar.gz",
+              "size": 111511787
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:80713141986ca7610433df85f4853644aee77d1b6112d672ac1b518af33a66da",
+              "name": "deckcraft-0.20.0-linux-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg",
+              "digest": "sha256:e820ee8f0d4cf938de1e759607a45e6361111c938eca1491c796d5825d6ead86",
+              "name": "deckcraft-0.20.0-macos-universal.dmg",
+              "size": 124264814
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-arm64-portable.zip",
+              "digest": "sha256:a4f4c7eeb41f7ea4262458579832d9f480efdaf8f53e1b30f8f2f3fd73411479",
+              "name": "deckcraft-0.20.0-windows-arm64-portable.zip",
+              "size": 107117314
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-arm64.msi",
+              "digest": "sha256:0942d38b9d2494879962ba90b78315093fb9d5600732694f7ccdff46f3804c37",
+              "name": "deckcraft-0.20.0-windows-arm64.msi",
+              "size": 84258816
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64-portable.zip",
+              "digest": "sha256:742230a2cc80460cac8346d91454e80bdde6b3d722055a517cf61ab8aa9e14b5",
+              "name": "deckcraft-0.20.0-windows-x64-portable.zip",
+              "size": 111137479
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi",
+              "digest": "sha256:4b0d6145aa062b7ad6343b4602b2cdfb3c35be062d22e39ff17f346062a84c56",
+              "name": "deckcraft-0.20.0-windows-x64.msi",
+              "size": 87953408
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-cli-0.20.0-macos-universal.zip",
+              "digest": "sha256:bf4bbf5e44cc6f764c6ef8b6c1aad1479e7ea10871177b0aee752aeeec567dc0",
+              "name": "deckcraft-cli-0.20.0-macos-universal.zip",
+              "size": 96301900
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-web-0.20.0.zip",
+              "digest": "sha256:43df09982a8472b7abf3519b9018c049f3b5024e77f7983ed7fd9644860e0551",
+              "name": "deckcraft-web-0.20.0.zip",
+              "size": 14201850
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
+              "name": "release-signing-key.asc",
+              "size": 803
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/SHA256SUMS.txt",
+              "digest": "sha256:c377199c7336842d156ab888788697809f43d147f9928f7faf6d6d1f9d42814e",
+              "name": "SHA256SUMS.txt",
+              "size": 5076
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/SHA256SUMS.txt.asc",
+              "digest": "sha256:972b2e29deeeb6d4f8f57ea7037b0d548b4da73ade6209b800a56031a177d7b6",
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228
+            }
+          ],
+          "draft": false,
+          "name": "DeckCraft v0.20.0",
+          "prerelease": false,
+          "tag_name": "v0.20.0"
+        },
         {
           "assets": [
             {
@@ -78183,7 +78799,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"99041ce31ee24ef592d2b2b4727d0d998580fe556f740c33313eb4fdfab30b0c\"",
+      "etag": "\"4594a53ac43dbf83b3a0acfec6f947c04c3827869f8495eb4e978241450bf376\"",
       "body": {
         "assets": [
           {
@@ -78494,7 +79110,7 @@
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"85e5c760b81a40f0caf371cdebed03c3f76da72d4fd495225f5c862632f5e5ac\"",
+      "etag": "\"dc3ccd1fda2be73b1eff28c44ba1b1999eb36fa76b5fd2b8717e963a0cb0e48c\"",
       "body": [
         {
           "assets": [
@@ -83405,7 +84021,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"ee88daccfac9492512fe477e2af7b55639b73c030bc8bb633d1e30d4cd54435f\"",
+      "etag": "\"c7515f9a9adb3f60172004bb241df906bcf26064b2ca1bdc2fcf5e51d33c4cfc\"",
       "body": {
         "assets": [
           {
@@ -83716,7 +84332,7 @@
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"febf43ef4fbe9b7f9b67c50c9bda3ebe1f0f47ee0211c89c551a9e9bb1e29660\"",
+      "etag": "\"b7e84c2ed7a3dea7bd5181794f7c4a7e45a15b4790aa3da24f8a152594ed7223\"",
       "body": [
         {
           "assets": [
@@ -89119,7 +89735,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"d8e8e0d120c9d8425c13d898b24babab63e4ef92f83859314be501f0a86ce04e\"",
+      "etag": "\"a5b17d3f1e204a99edce4ee9a6e039e1db0cbc110b399e04fc5bcc142fe7f2de\"",
       "body": {
         "assets": [
           {
@@ -89454,7 +90070,7 @@
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"93a40933c57c8fb8d78737aadb37f48ece3899eeec8d687554a9e4a6dcdc320f\"",
+      "etag": "\"57aae8a2acf5ab2ea253328f3a7fcd78a847170bc0c5a09a09efd4c1ddcb7092\"",
       "body": [
         {
           "assets": [
@@ -93845,7 +94461,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"f3e00216553c9b4e60ec90224966299b43d2e0ddeb4e420c97d7e277d64ddab8\"",
+      "etag": "\"a80c80c68dee686a47936aeaa086282730aadf9006b25a87955e7abead5f9aa7\"",
       "body": {
         "assets": [
           {
@@ -94156,7 +94772,7 @@
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"df78c3d4c14a610184d6a58e687843086407cf315782785b799b3e253effc652\"",
+      "etag": "\"77f1052f5614f5620635f3a370cf50d54a9c4a899ade084a34d5392cd76c9784\"",
       "body": [
         {
           "assets": [
@@ -98547,7 +99163,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"9d0cd126e64ad8b60427974f7e23e025551504810763b0be7310da55768c458d\"",
+      "etag": "\"bbce7cfc9f4a79e9eb3a3f54e7d8a7eff7af832f4c007c8db7f53de957d3361d\"",
       "body": {
         "assets": [
           {
@@ -98858,7 +99474,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"4575e3754f14d554df655e21748aa61677e9d4788e71a666cac46787b40e6cfb\"",
+      "etag": "\"44adf31e8e607be4d1d008e28f90431be0233c61ede85b28d2df9b20dc6e2b87\"",
       "body": [
         {
           "assets": [
@@ -103049,7 +103665,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"78e3bf3a428585813e8c773eec1925385d92a01fbd3c2e88d310d29fcdd6f77f\"",
+      "etag": "\"c4e028262d1014fb9c45d3bc7d4f605a023b0b9be4b5a79d3b89c30454a7a68e\"",
       "body": {
         "assets": [
           {
@@ -103360,7 +103976,7 @@
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"c498587f89ffe057e71eade9d6db34f71e25b2213382514a65781b5fab3ae4b9\"",
+      "etag": "\"e1118803216d6f0eef8459aa9a7838ff5c565c6f9619e8f0abf08677fbc3a9b2\"",
       "body": [
         {
           "assets": [
@@ -107859,7 +108475,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"0517484b41c2aa2051180e7c8bd75c1e0ef276e291d815e545d9c9e50f61691d\"",
+      "etag": "\"1f5319b898ea49bafb66baa6434cbb01723d94037c5d1586b503f2417bb6139a\"",
       "body": {
         "assets": [
           {
@@ -108170,7 +108786,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"ba623cbe6c224486a168f582c5dda5b4683b67b9739b6f79e22a8b0a0c0bd7ff\"",
+      "etag": "\"3270e22a54aa63e4331e55845ff349c08f080f143ccb7d8f9846c8937910004d\"",
       "body": [
         {
           "assets": [
@@ -110285,7 +110901,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"2c02a84285958f7e512a0695ba15acd354a8ac5f8f53352a51763fed3a79087a\"",
+      "etag": "\"cdaf2416b0e0257b2bda6f2466cae86a80f3ae71622857c78c6e3a8c13ba9f2a\"",
       "body": {
         "assets": [
           {
@@ -110620,7 +111236,7 @@
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"c60fcfc12d90201d049b28bef17cff4414abb3421e03a6a9a8adc26dfa86530e\"",
+      "etag": "\"81bc81787b16cf434138caa77faf6c199d6e3df8722076f8c54ce9918ea655f9\"",
       "body": [
         {
           "assets": [
@@ -115981,7 +116597,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"e995c7b504b9d1aecfa5607d0cb07614e44e689398f9bcf9455978d41037ff45\"",
+      "etag": "\"949680284c5c841284df704e8ac1f7679b90334fab0d38e2cd7b1cc44807d233\"",
       "body": {
         "assets": [
           {
@@ -116304,7 +116920,7 @@
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"58185cbb8236420d6d9a4eaa027b2617b5a4cdbe58f16209dd696fae2c1c670d\"",
+      "etag": "\"b271981894369afaefb823edc4106f1fea077c56edcfc10b290c70037bfe1912\"",
       "body": [
         {
           "assets": [
@@ -121917,7 +122533,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"b2770cba8c7839ba80a9d7203fd890f9a995c258e22e8b6e7ce14247dba978d0\"",
+      "etag": "\"6a97df8bfe1e16632800869805b0ba08582dda32b16486f64bb805f7221ed90a\"",
       "body": {
         "assets": [
           {
@@ -122228,7 +122844,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"592e404e0f77e1049e37643298af0a028271103e6acbc0f3e6e60f20b117d7e8\"",
+      "etag": "\"01db966c7e04a487f08376c95ee4eb9d4baa3852bd9b27c180258fef5c8d0595\"",
       "body": [
         {
           "assets": [
@@ -126209,7 +126825,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"a0da233997af89fde85ae79e66b24e2fd346b82f98ed1b750831ab18def866de\"",
+      "etag": "\"35b5d53c7472ed22f82c254ebb0844a52956ed16e846382e6b75f4b09dd96e19\"",
       "body": {
         "assets": [
           {
@@ -126520,8 +127136,52 @@
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"6fb9fc652a2ee2d04e404916bab0b828a1bf858c6c71d2348c61b6f5b887d430\"",
+      "etag": "\"a086e0957a556ef58b0f2d71f37d30f311bd1c24d141111c556e20fb362b989a\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9/NIGHTLY.json",
+              "digest": "sha256:202961d0dd62ceb35463f45bba3d314aa0d079484c5366d3425dd2425c17457a",
+              "name": "NIGHTLY.json",
+              "size": 2550
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9/SHA256SUMS.txt",
+              "digest": "sha256:f904c7a3fc695cd05ce0bc163fa936399f48388972754d483b43933e5ea9370e",
+              "name": "SHA256SUMS.txt",
+              "size": 717
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9/texturecraft-0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9-linux-x86_64-nightly.tar.gz",
+              "digest": "sha256:77291d7413e38f1c2c074db1a0125916a81693cce83c19b8462bb13368ea48c2",
+              "name": "texturecraft-0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9-linux-x86_64-nightly.tar.gz",
+              "size": 52709283
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9/texturecraft-0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9-linux-x86_64-nightly.tar.gz.asc",
+              "digest": "sha256:7386cb6a05aa4aabb54abb8d720fe42cf1ccd86bea1c182ba58162adcef33d33",
+              "name": "texturecraft-0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9-linux-x86_64-nightly.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9/texturecraft-0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9-macos-aarch64-nightly.zip",
+              "digest": "sha256:eaafe56feeff1494eece8fcd809a16914cd38ce880c7ca2a304d67020ae085b3",
+              "name": "texturecraft-0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9-macos-aarch64-nightly.zip",
+              "size": 47681873
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9/texturecraft-0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9-windows-x86_64-nightly.zip",
+              "digest": "sha256:86534c8b1134789e7b7ba421b2224ceac48ded300784cccc1f0251678b1130a9",
+              "name": "texturecraft-0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9-windows-x86_64-nightly.zip",
+              "size": 50113182
+            }
+          ],
+          "draft": false,
+          "name": "texturecraft Nightly v0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9",
+          "prerelease": true,
+          "tag_name": "v0.6.1-nightly.20261128.46182144970.1.gded20a74bdd9"
+        },
         {
           "assets": [
             {
@@ -128793,7 +129453,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"f5e67ffff3ca66cdcb6ce076cfa13af97554affd1d51e246754d392821d3706a\"",
+      "etag": "\"e125ad46545d28b5a4d94347fa087db60ce4374fb880f55f209e8cffb133881e\"",
       "body": {
         "assets": [
           {
@@ -129104,7 +129764,7 @@
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"ea3c23e169536322a4acee639e9e8045da5e1fbfc564fda6ae4cc1d326d94bfc\"",
+      "etag": "\"2c58f4b3bfbf635be87d93e06ed00a759a08aa7767b8c5adaea3046d143597a7\"",
       "body": [
         {
           "assets": [
@@ -134085,7 +134745,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"5941a85733c99b93ed5b7f41b5ca92552cbb558bb2ce243819b183d35cb08d90\"",
+      "etag": "\"7b347428a57aa355371698fc3f32dcddf0a51f87aed4cf0e6474c8d0d4a86eb3\"",
       "body": {
         "assets": [
           {
@@ -134396,7 +135056,7 @@
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"0328da43dcc1628b6d843586dcdf35e43bac306fdebff35982ce460ff030b298\"",
+      "etag": "\"b3bc1f47c2475cf920191fac463e0f88762dc7a87728b37ea4f2ace991fbacb8\"",
       "body": [
         {
           "assets": [

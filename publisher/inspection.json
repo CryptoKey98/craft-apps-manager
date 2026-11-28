@@ -17990,6 +17990,34 @@
         "inspector_version": 1
       },
       "used": 1795857417
+    },
+    {
+      "repository": "storytold/deckcraft",
+      "evidence": {
+        "tag": "v0.20.0",
+        "asset_name": "deckcraft-0.20.0-windows-arm64.msi",
+        "digest": "sha256:0942d38b9d2494879962ba90b78315093fb9d5600732694f7ccdff46f3804c37",
+        "size": 84258816,
+        "os": "windows",
+        "architecture": "arm64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1795899388
+    },
+    {
+      "repository": "storytold/deckcraft",
+      "evidence": {
+        "tag": "v0.20.0",
+        "asset_name": "deckcraft-0.20.0-windows-x64.msi",
+        "digest": "sha256:4b0d6145aa062b7ad6343b4602b2cdfb3c35be062d22e39ff17f346062a84c56",
+        "size": 87953408,
+        "os": "windows",
+        "architecture": "x64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1795899389
     }
   ],
   "attempts": {
@@ -18117,6 +18145,8 @@
     "storytold/deckcraft:v0.18.1:deckcraft-0.18.1-windows-x64.msi:sha256:a8553fc7400c8087d55ace4e17ad00148646ba970c7a4749e718ca2f77384e13": 1794442391,
     "storytold/deckcraft:v0.19.1:deckcraft-0.19.1-windows-arm64.msi:sha256:b47bef415b2abeb50b4b0294fb823df87b444e85b5096d1e0a194221a856fbf6": 1795635221,
     "storytold/deckcraft:v0.19.1:deckcraft-0.19.1-windows-x64.msi:sha256:fdaa2672dab8f9bfa7ef31b60d0f28997f8e3c22f779b16aa2ad123ca75b6b40": 1795635223,
+    "storytold/deckcraft:v0.20.0:deckcraft-0.20.0-windows-arm64.msi:sha256:0942d38b9d2494879962ba90b78315093fb9d5600732694f7ccdff46f3804c37": 1795899386,
+    "storytold/deckcraft:v0.20.0:deckcraft-0.20.0-windows-x64.msi:sha256:4b0d6145aa062b7ad6343b4602b2cdfb3c35be062d22e39ff17f346062a84c56": 1795899388,
     "storytold/deckcraft:v0.3.0:deckcraft-0.3.0-windows-arm64.msi:sha256:e18eff23cd16c250091a6e5641de5aff84a465ef21ae045f6a89240ccfa77746": 1793539870,
     "storytold/deckcraft:v0.3.0:deckcraft-0.3.0-windows-x64.msi:sha256:707ad46d6a17428291a0193cb7f1aaf8d5bf103d2202381f770b233845586b4d": 1793536133,
     "storytold/deckcraft:v0.3.0:deckcraft-0.3.0-windows-x86.msi:sha256:9201ef1d337b47e99bf638d5477cbd41f41cfba4c4660c213b510e3233dc7467": 1793536134,
