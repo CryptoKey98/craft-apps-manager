@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1795904838,
+      "checked_at": 1795906677,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1795904839,
+      "checked_at": 1795906677,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,7 +2350,7 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1795904840,
+      "checked_at": 1795906678,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -6713,7 +6713,7 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1795904841,
+      "checked_at": 1795906680,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -11202,7 +11202,7 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1795904842,
+      "checked_at": 1795906681,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -16379,7 +16379,7 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1795904843,
+      "checked_at": 1795906682,
       "latest_tag": "v0.25.1",
       "releases": [
         {
@@ -21740,7 +21740,7 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1795904844,
+      "checked_at": 1795906683,
       "latest_tag": "v0.18.1",
       "releases": [
         {
@@ -26089,9 +26089,317 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1795904844,
-      "latest_tag": "v0.20.1",
+      "checked_at": 1795906683,
+      "latest_tag": "v0.21.0",
       "releases": [
+        {
+          "tag_name": "v0.21.0",
+          "name": "FilmCraft v0.21.0",
+          "draft": false,
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "filmcraft-0.21.0-freebsd-aarch64.tar.gz",
+              "size": 117521573,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-freebsd-aarch64.tar.gz",
+              "digest": "sha256:7c56907115b7e337518388f01854c91056607ee6082a36c8708a924e0ca8ec03"
+            },
+            {
+              "name": "filmcraft-0.21.0-freebsd-x86_64.tar.gz",
+              "size": 123262958,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-freebsd-x86_64.tar.gz",
+              "digest": "sha256:214cc6121b27402584f10b504e676c21e7b702b439014ded6966e2a32c911f99"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.AppImage",
+              "size": 110725640,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage",
+              "digest": "sha256:d359f8d38a2734b76ab1c20bf79e20cd1fae20ddc2ae8ae955330ecc770d319f"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage.asc",
+              "digest": "sha256:ecb9d3dedcfce8623689504655e17fbf450836332ceb14d396da586ca4655d50"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.AppImage.zsync",
+              "size": 189481,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:52a991bc86bfda63f34a3aa231e4a1c9d92a700842d905ecdc353cdfe205383b"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:3a68d9af049b8d1220256ca055eeac096c7dd24b45ceba6bfdcb35bbcca207be"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.deb",
+              "size": 120085490,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.deb",
+              "digest": "sha256:48c96ac79b5ed3471b61f274a464d24968c910a31a31d4b948c40cd65443bbb4"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.deb.asc",
+              "digest": "sha256:0d807f3e6f588a032281dad70c6c4081e943b7abaeb5701358506ec63b3641c4"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.flatpak",
+              "size": 83490680,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.flatpak",
+              "digest": "sha256:2fd32cc084f3e3ee6015ab21ac9a199abe8d1470dfce64b45859aa86942f56a4"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.flatpak.asc",
+              "digest": "sha256:8638de9df846369bfa8491b523f856e5a235a676c75fcf0377718060fe227228"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:52d3524ee04b549bbe0c45d480a596aaab0400fbb83c6231ee9b51c8d3a35448"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.oci.sig",
+              "size": 383,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.oci.sig",
+              "digest": "sha256:5a98ef4002b7284e9cf8a31aaf08a0fcbef5d0323de265d70c03c0887599fb20"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.pkg.tar.zst",
+              "size": 92571742,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:9c62459f27880fe3b12550c712010508bf45eba74d21d2e9efbbdbf5554415dd"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:8e386ab6c7ab43980ecfff54f2e745d321064ae9e728aa500ce7a84f4c462263"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.rpm",
+              "size": 119124286,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.rpm",
+              "digest": "sha256:a396267fb89b1fe5c60000882a2c29a047025852e3514cce1afba3722207154f"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.rpm.asc",
+              "digest": "sha256:923370e1eda776cff6d59b3da1a9141694c64565e70747af11ee23cb81d364e5"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.tar.gz",
+              "size": 116999234,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.tar.gz",
+              "digest": "sha256:4ecac95cf69162bcf1d6e1b4742ff971754255a2b4ead7754eac2228df20da7e"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-aarch64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:a2262ead2b927bbd2ee23acae9438247dfd545fd9d79faaa34ab1dd35f15c171"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-riscv64.deb",
+              "size": 118242516,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.deb",
+              "digest": "sha256:0772d7093412752cb168ac3f4b1bb6b9ad2ac82a9157d090afd5c1529bc6dc86"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-riscv64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.deb.asc",
+              "digest": "sha256:b9dd3b2ab1768451bcc891b0deda7858da4f61cc25d0338bb355efdab621b4ce"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-riscv64.rpm",
+              "size": 117732724,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.rpm",
+              "digest": "sha256:0cdbc2aaea1c363e73ca875af4ede75c83f1b7d478fb8a94d408800ac08de9a2"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-riscv64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.rpm.asc",
+              "digest": "sha256:054840735fa55b80351c2853525d48f7ea368875a133d8a7c19b4856627efb3c"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-riscv64.tar.gz",
+              "size": 116674280,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.tar.gz",
+              "digest": "sha256:c348f7e4acd85567320c5c0583a3ca3745e2a26f3a7bce52ba10582d4650fd82"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-riscv64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:a78e7e36e8420305d72710a153fe654a20177c950599110ff52a744853db335f"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.AppImage",
+              "size": 114694648,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage",
+              "digest": "sha256:3479b541325f0ceb6353a8322af85b6e4f14fe035f322190906f8d3cf8a3b9a5"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage.asc",
+              "digest": "sha256:a36bc188763dd107316058dcd9585de2499c9bc2e1e9f7b925f4acec52263a6e"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.AppImage.zsync",
+              "size": 196262,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:be59bf513c605f0217347169a9f160f2f367bbd0bcd6ccfcb1ccdfb65eed6f50"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:ba18f07386d701728af18b15c10019e4b518a7056ce88a34715553cbc2db5e4a"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.deb",
+              "size": 123130378,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.deb",
+              "digest": "sha256:174305ce955fe9b7c8160488691f66d676ad22d25dd016d1915b3438b8f2dd71"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.deb.asc",
+              "digest": "sha256:a3324e6da5296eef278e985c2b1fa6ca83352ef959dc7faba6df4c69ed696e6e"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.flatpak",
+              "size": 88322608,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.flatpak",
+              "digest": "sha256:7c1d4a99f15123ae0582fc0da3c462bb0cd47b1e01e09e52ab6b38d1e9af4d84"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.flatpak.asc",
+              "digest": "sha256:579f18ed39edf623b895f7b8973ba992d446a1e3577153848412887c3230837b"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:17e0ad9398991eaed5acda6763479be71e6c0456500e7045536cc765a7a93ecb"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.oci.sig",
+              "size": 381,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.oci.sig",
+              "digest": "sha256:16ec346f628014f9fb24af0d15f339981a59e32c8a489f20bab0f0746d94e8d0"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.pkg.tar.zst",
+              "size": 95176412,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:18e1d4d77789c00917216dd1df6d2bde1dbd4c4fe84c39d8313524d0ef4d04f1"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:7752c42cccda96a3d30628bf5727c2f85cc80b14855edf70f8e57989841c5822"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.rpm",
+              "size": 122355452,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.rpm",
+              "digest": "sha256:a7b77f7d7464e8b4d0a77e0f24a742127314d7cbccc9351ef5b6aaa64054fa19"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.rpm.asc",
+              "digest": "sha256:e7e5b7050b7ecde89c349b562cd01038cadfbd53e73eb56e145e65381f5bafd0"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.tar.gz",
+              "size": 121371233,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.tar.gz",
+              "digest": "sha256:4023f8c864ee2bf9b66319cd5b6e719e66c5f49b892720ae78bf62253af8d39d"
+            },
+            {
+              "name": "filmcraft-0.21.0-linux-x86_64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:9eb4850ca25d83ba455b4cc5252e8d6403bd271713bd7956eddbd7a290a37d13"
+            },
+            {
+              "name": "filmcraft-0.21.0-macos-universal.dmg",
+              "size": 133971178,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-macos-universal.dmg",
+              "digest": "sha256:9dd295d4796fda61bdf1ee44486ee8ab937f78d972087902e06211009e7de48e"
+            },
+            {
+              "name": "filmcraft-0.21.0-windows-arm64-portable.zip",
+              "size": 118147539,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-arm64-portable.zip",
+              "digest": "sha256:07317c0ea859993c3210efe5cd45de208f0511cb40505183d1d66bddf9b642c2"
+            },
+            {
+              "name": "filmcraft-0.21.0-windows-arm64.msi",
+              "size": 95383552,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-arm64.msi",
+              "digest": "sha256:850a2aed5bff6376b3cc3a06184ecbcd43477821f6250ff8169f3b17baa8e669"
+            },
+            {
+              "name": "filmcraft-0.21.0-windows-x64-portable.zip",
+              "size": 122916385,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-x64-portable.zip",
+              "digest": "sha256:59aa7c7f8e4ad2bb14ce58622b4d22d7ed0142172c5597a6a3f81f6eb20862da"
+            },
+            {
+              "name": "filmcraft-0.21.0-windows-x64.msi",
+              "size": 100438016,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-x64.msi",
+              "digest": "sha256:9e43ee0234aff8a0002077cfa96d56dee9c18e2b8546ba7fad0a3b28781c158f"
+            },
+            {
+              "name": "filmcraft-cli-0.21.0-macos-universal.zip",
+              "size": 103205226,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-cli-0.21.0-macos-universal.zip",
+              "digest": "sha256:edabb29c2e2ff310e34fde6507283d2f56bda784231ac487719c2f755bfe0085"
+            },
+            {
+              "name": "filmcraft-web-0.21.0.zip",
+              "size": 23520826,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-web-0.21.0.zip",
+              "digest": "sha256:7d4106842646bcd68401a7ccab31cf129e2c3171ed7c18a58a5dfca891869a1f"
+            },
+            {
+              "name": "release-signing-key.asc",
+              "size": 803,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 5076,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/SHA256SUMS.txt",
+              "digest": "sha256:c812dc599448be8eff9f8ddcd1eb3a4ce078abf1252487e2c9de0e69d2cc1630"
+            },
+            {
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/SHA256SUMS.txt.asc",
+              "digest": "sha256:6a80e247f70373ac62ab5fa5dd7a4febaf30e29d7943e5d116ffb6be427b081a"
+            }
+          ]
+        },
         {
           "tag_name": "v0.20.1",
           "name": "FilmCraft v0.20.1",
@@ -30438,7 +30746,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1795904845,
+      "checked_at": 1795906684,
       "latest_tag": "v0.19.1",
       "releases": [
         {
@@ -34499,7 +34807,7 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1795904846,
+      "checked_at": 1795906685,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -39308,7 +39616,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1795904847,
+      "checked_at": 1795906686,
       "latest_tag": "v0.4.1",
       "releases": [
         {
@@ -41381,7 +41689,7 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1795904848,
+      "checked_at": 1795906687,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -46744,7 +47052,7 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1795904849,
+      "checked_at": 1795906688,
       "latest_tag": "v0.23.1",
       "releases": [
         {
@@ -51851,7 +52159,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1795904850,
+      "checked_at": 1795906689,
       "latest_tag": "v0.20.1",
       "releases": [
         {
@@ -55790,7 +56098,7 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1795904850,
+      "checked_at": 1795906690,
       "latest_tag": "v0.6.1",
       "releases": [
         {
@@ -58065,7 +58373,7 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1795904851,
+      "checked_at": 1795906691,
       "latest_tag": "v0.24.1",
       "releases": [
         {
@@ -63048,7 +63356,7 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1795904852,
+      "checked_at": 1795906692,
       "latest_tag": "v0.19.1",
       "releases": [
         {
@@ -67443,7 +67751,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"be44ddd2a92a60a27a305fcfc26af3f52a5fc5ce8bd8c3fa5d0ba61dcef4cccb\"",
+      "etag": "\"b90409aaff8d9767e6b2fb2316bd30debdfc2034bac8fd1ae9862f7205010450\"",
       "body": {
         "assets": [
           {
@@ -67760,7 +68068,7 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"46aa04fc3735fd1a7fd830b88251e1ee0128247fe43279f9c88132c38f1faead\"",
+      "etag": "\"d1be030420db8dea248f29db5e2169485ac65ddc8874a34ec696603af927d687\"",
       "body": [
         {
           "assets": [
@@ -69065,7 +69373,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"824111bade9b9d05af2b7197eb82165c7e59e732a933df23477a0a064d1b282f\"",
+      "etag": "\"ba5c90d58a768dbe9f4e67c17287b217f510919e36e9c57b22298292f7e6657b\"",
       "body": {
         "assets": [
           {
@@ -69346,7 +69654,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"66e3c5077a87e62878511b818286a9098dd3ebb128ef27e043610b7dd9e3f364\"",
+      "etag": "\"0511fa3960909f085acc045a2b164fe45f2ee211de0cd2d65b2b8be4e36a2a38\"",
       "body": [
         {
           "assets": [
@@ -70429,7 +70737,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"77e0d4f3252cc3e984206b27ea12ca01d071c74f86768347f9005d6d65f2f052\"",
+      "etag": "\"3a5dec01713a226ea99f8c1fe8755ff9d4f5dbfd6fa79a93a156c4e6494721f0\"",
       "body": {
         "assets": [
           {
@@ -70740,7 +71048,7 @@
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"2f221c41e6bee89007295634564cbea0d4325638e61030e232eac968af4ac9aa\"",
+      "etag": "\"521097ac8d51ecefdd2e126e677f333629ae7e255ad17cc9d8862f26c5ab5a64\"",
       "body": [
         {
           "assets": [
@@ -75189,7 +75497,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"1f62345d473c9f93ef89cb1734814d84a873227fcf0ed925035f78ec59496f54\"",
+      "etag": "\"765ad0b4095d91d46fe14b679b2c0ec358b5f898040d367ef9496091b084cca1\"",
       "body": {
         "assets": [
           {
@@ -75500,7 +75808,7 @@
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"766c862903366d8520c4a44cd2833fafd061d8f9c4788adf6f86186a352f3f29\"",
+      "etag": "\"ab4e5d7e0acda8e0bd9f5a7f68d5fe81c2198c33d09771a050c83305b873115f\"",
       "body": [
         {
           "assets": [
@@ -80031,7 +80339,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"4cd1dd965f4f7a83b3d6aa6b5bd66e330898a22bae84b8c9f3687020c66c7661\"",
+      "etag": "\"260e3978f61914a10589deefb6ad5c0a313f732ba627fba87d2f2b617aa6a6ea\"",
       "body": {
         "assets": [
           {
@@ -80342,7 +80650,7 @@
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"324079faa32769d477635fdd539cdf394450a87e7900b1e10e8417f2233cd0c1\"",
+      "etag": "\"940b0bc77da66b6441a002e9c70314b520b7c31975d94f890e27afb7dbad4009\"",
       "body": [
         {
           "assets": [
@@ -85561,7 +85869,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"4e2278b23b8d2cce4252e21befef2bf19729118f488011a03c39176d512946f6\"",
+      "etag": "\"1818b93b2362dcd7dca4f8af253bb77ff436c3f63b53258699f385f30d9e812c\"",
       "body": {
         "assets": [
           {
@@ -85872,7 +86180,7 @@
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"51689240b596fc214cc551c8cacb01472f31dae6d5a65333d821e35e3bf22c9d\"",
+      "etag": "\"6e378ec5c0434754d0ec4f6126e69fdd229141c8d72c73649052e055a681938f\"",
       "body": [
         {
           "assets": [
@@ -91275,7 +91583,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"0be86be035c2e87e2ce3bedeb6cf9af7f8c167aea07de6b65092ff928c8ccfb8\"",
+      "etag": "\"ecf80773c4d8b1cc88d5d6b3fb5018d721af9ef59bd40dcbed727ba924b336f7\"",
       "body": {
         "assets": [
           {
@@ -91610,7 +91918,7 @@
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"9f56c27031e3a7f0f7933cd7b4a565fe24323f400de158d42787054b86249f2b\"",
+      "etag": "\"9e20c72e9e4011e3cf65d5cbda9d26a631f6fd7b493dc7291bd88c1c4c9e3e2d\"",
       "body": [
         {
           "assets": [
@@ -96001,319 +96309,627 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"672349c9a4536155d27da755a19e6f8ebed96010576755f5f19cd9e5b753a015\"",
+      "etag": "\"ae52115056767e0072f9d45c2f76e0a6e1244b281a3663989686fc4c9c6ab7e1\"",
       "body": {
         "assets": [
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-freebsd-aarch64.tar.gz",
-            "digest": "sha256:7acedf07cccc0034caa1817c00414564b0284afc0762bb065d62a9dbc096c017",
-            "name": "filmcraft-0.20.1-freebsd-aarch64.tar.gz",
-            "size": 106507033
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-freebsd-aarch64.tar.gz",
+            "digest": "sha256:7c56907115b7e337518388f01854c91056607ee6082a36c8708a924e0ca8ec03",
+            "name": "filmcraft-0.21.0-freebsd-aarch64.tar.gz",
+            "size": 117521573
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-freebsd-x86_64.tar.gz",
-            "digest": "sha256:afa42abef34d0e52199a388e5c409a44840c4c22abb4a8de927f3372ca240612",
-            "name": "filmcraft-0.20.1-freebsd-x86_64.tar.gz",
-            "size": 111331334
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-freebsd-x86_64.tar.gz",
+            "digest": "sha256:214cc6121b27402584f10b504e676c21e7b702b439014ded6966e2a32c911f99",
+            "name": "filmcraft-0.21.0-freebsd-x86_64.tar.gz",
+            "size": 123262958
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.AppImage",
-            "digest": "sha256:487c1750281285de67f68752e1154332b08993c95aee2b4271e4164ec3c33365",
-            "name": "filmcraft-0.20.1-linux-aarch64.AppImage",
-            "size": 102885896
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage",
+            "digest": "sha256:d359f8d38a2734b76ab1c20bf79e20cd1fae20ddc2ae8ae955330ecc770d319f",
+            "name": "filmcraft-0.21.0-linux-aarch64.AppImage",
+            "size": 110725640
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.AppImage.asc",
-            "digest": "sha256:3cc82ed8c5efaf5a1d614550a085946ca957bf84d4eee45d9451b21f20be64f5",
-            "name": "filmcraft-0.20.1-linux-aarch64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage.asc",
+            "digest": "sha256:ecb9d3dedcfce8623689504655e17fbf450836332ceb14d396da586ca4655d50",
+            "name": "filmcraft-0.21.0-linux-aarch64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.AppImage.zsync",
-            "digest": "sha256:42d28a5867379860c99790d131e816e914e8e4e78a04e86984121df1edf9db1f",
-            "name": "filmcraft-0.20.1-linux-aarch64.AppImage.zsync",
-            "size": 176083
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage.zsync",
+            "digest": "sha256:52a991bc86bfda63f34a3aa231e4a1c9d92a700842d905ecdc353cdfe205383b",
+            "name": "filmcraft-0.21.0-linux-aarch64.AppImage.zsync",
+            "size": 189481
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.AppImage.zsync.asc",
-            "digest": "sha256:29aa7da7ecbcd0cb83b7ff8a3e9cf25e92c33cbfaaf4d749bf752d48e042887d",
-            "name": "filmcraft-0.20.1-linux-aarch64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage.zsync.asc",
+            "digest": "sha256:3a68d9af049b8d1220256ca055eeac096c7dd24b45ceba6bfdcb35bbcca207be",
+            "name": "filmcraft-0.21.0-linux-aarch64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.deb",
-            "digest": "sha256:2cd2d9601a80c6496ccdecd289723ab4b98f24159fc9bb524b5b333a8e79dee4",
-            "name": "filmcraft-0.20.1-linux-aarch64.deb",
-            "size": 110959010
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.deb",
+            "digest": "sha256:48c96ac79b5ed3471b61f274a464d24968c910a31a31d4b948c40cd65443bbb4",
+            "name": "filmcraft-0.21.0-linux-aarch64.deb",
+            "size": 120085490
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.deb.asc",
-            "digest": "sha256:915916f91b4659acde8bce3ec6e236d3b56fb7f15e722d29a69e2583eeed9b8c",
-            "name": "filmcraft-0.20.1-linux-aarch64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.deb.asc",
+            "digest": "sha256:0d807f3e6f588a032281dad70c6c4081e943b7abaeb5701358506ec63b3641c4",
+            "name": "filmcraft-0.21.0-linux-aarch64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.flatpak",
-            "digest": "sha256:ec4393b71707f04ca976c009172f40469557959d58147b7baa0e73fb16aeb760",
-            "name": "filmcraft-0.20.1-linux-aarch64.flatpak",
-            "size": 78140616
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.flatpak",
+            "digest": "sha256:2fd32cc084f3e3ee6015ab21ac9a199abe8d1470dfce64b45859aa86942f56a4",
+            "name": "filmcraft-0.21.0-linux-aarch64.flatpak",
+            "size": 83490680
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.flatpak.asc",
-            "digest": "sha256:89558b55db69c7baf1a4e78c27c4ef94b0de233abfd35f0fb7971ecd8f7d3a36",
-            "name": "filmcraft-0.20.1-linux-aarch64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.flatpak.asc",
+            "digest": "sha256:8638de9df846369bfa8491b523f856e5a235a676c75fcf0377718060fe227228",
+            "name": "filmcraft-0.21.0-linux-aarch64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.oci-manifest.json",
-            "digest": "sha256:2998414d158457ea94b48031cba3c7c679e905d882ac49564b10afc1fb68068d",
-            "name": "filmcraft-0.20.1-linux-aarch64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.oci-manifest.json",
+            "digest": "sha256:52d3524ee04b549bbe0c45d480a596aaab0400fbb83c6231ee9b51c8d3a35448",
+            "name": "filmcraft-0.21.0-linux-aarch64.oci-manifest.json",
             "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.oci.sig",
-            "digest": "sha256:1e43d64064e58d3978df9e8c4f492cdd0b72f7fecef455ee5a0db18dc6b9953b",
-            "name": "filmcraft-0.20.1-linux-aarch64.oci.sig",
-            "size": 388
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.oci.sig",
+            "digest": "sha256:5a98ef4002b7284e9cf8a31aaf08a0fcbef5d0323de265d70c03c0887599fb20",
+            "name": "filmcraft-0.21.0-linux-aarch64.oci.sig",
+            "size": 383
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.pkg.tar.zst",
-            "digest": "sha256:03506b023a736dd47f78ecdaabdba039d734650964fb5f74a7bcdb997e0293e6",
-            "name": "filmcraft-0.20.1-linux-aarch64.pkg.tar.zst",
-            "size": 86427305
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.pkg.tar.zst",
+            "digest": "sha256:9c62459f27880fe3b12550c712010508bf45eba74d21d2e9efbbdbf5554415dd",
+            "name": "filmcraft-0.21.0-linux-aarch64.pkg.tar.zst",
+            "size": 92571742
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.pkg.tar.zst.sig",
-            "digest": "sha256:9baff13ff4989024c5c994567b5a5de49ed3f5a853241b90f35ab0a7957bbd6f",
-            "name": "filmcraft-0.20.1-linux-aarch64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.pkg.tar.zst.sig",
+            "digest": "sha256:8e386ab6c7ab43980ecfff54f2e745d321064ae9e728aa500ce7a84f4c462263",
+            "name": "filmcraft-0.21.0-linux-aarch64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.rpm",
-            "digest": "sha256:c896707ea158842e32a7aa82a7e3721cde9592688f2a0ba99dcf0d8416de2077",
-            "name": "filmcraft-0.20.1-linux-aarch64.rpm",
-            "size": 110112992
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.rpm",
+            "digest": "sha256:a396267fb89b1fe5c60000882a2c29a047025852e3514cce1afba3722207154f",
+            "name": "filmcraft-0.21.0-linux-aarch64.rpm",
+            "size": 119124286
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.rpm.asc",
-            "digest": "sha256:841147211cd40e8dd861e34267f5de987b0447b129dd7040730a80df50675fdc",
-            "name": "filmcraft-0.20.1-linux-aarch64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.rpm.asc",
+            "digest": "sha256:923370e1eda776cff6d59b3da1a9141694c64565e70747af11ee23cb81d364e5",
+            "name": "filmcraft-0.21.0-linux-aarch64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.tar.gz",
-            "digest": "sha256:cdce3d832620c7cf7150e6609fd98ad9702e7d4c57f827aab562e87d816ea13f",
-            "name": "filmcraft-0.20.1-linux-aarch64.tar.gz",
-            "size": 108309163
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.tar.gz",
+            "digest": "sha256:4ecac95cf69162bcf1d6e1b4742ff971754255a2b4ead7754eac2228df20da7e",
+            "name": "filmcraft-0.21.0-linux-aarch64.tar.gz",
+            "size": 116999234
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.tar.gz.asc",
-            "digest": "sha256:2221b393b3a091644c4bf85d665be2210e464a3fd8fe6b9dcefbfb0a25a5c5f5",
-            "name": "filmcraft-0.20.1-linux-aarch64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.tar.gz.asc",
+            "digest": "sha256:a2262ead2b927bbd2ee23acae9438247dfd545fd9d79faaa34ab1dd35f15c171",
+            "name": "filmcraft-0.21.0-linux-aarch64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-riscv64.deb",
-            "digest": "sha256:990b47657806da9aeed0ccc68d51df49f9e37a3cc471fbf8655b541aedf90f80",
-            "name": "filmcraft-0.20.1-linux-riscv64.deb",
-            "size": 108687382
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.deb",
+            "digest": "sha256:0772d7093412752cb168ac3f4b1bb6b9ad2ac82a9157d090afd5c1529bc6dc86",
+            "name": "filmcraft-0.21.0-linux-riscv64.deb",
+            "size": 118242516
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-riscv64.deb.asc",
-            "digest": "sha256:d795687f0ab676752f9a4f4862de63b4752fbc926949ea080d4f4bda82af49c4",
-            "name": "filmcraft-0.20.1-linux-riscv64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.deb.asc",
+            "digest": "sha256:b9dd3b2ab1768451bcc891b0deda7858da4f61cc25d0338bb355efdab621b4ce",
+            "name": "filmcraft-0.21.0-linux-riscv64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-riscv64.rpm",
-            "digest": "sha256:3631dae059a1facdacff625d00159ebc759e4d154ac45dec859d311ae9463083",
-            "name": "filmcraft-0.20.1-linux-riscv64.rpm",
-            "size": 108215598
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.rpm",
+            "digest": "sha256:0cdbc2aaea1c363e73ca875af4ede75c83f1b7d478fb8a94d408800ac08de9a2",
+            "name": "filmcraft-0.21.0-linux-riscv64.rpm",
+            "size": 117732724
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-riscv64.rpm.asc",
-            "digest": "sha256:4086ffb5089d61d0c358b08d5d567534bb7f5bbb370ebab1fa5e8bed2407aea1",
-            "name": "filmcraft-0.20.1-linux-riscv64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.rpm.asc",
+            "digest": "sha256:054840735fa55b80351c2853525d48f7ea368875a133d8a7c19b4856627efb3c",
+            "name": "filmcraft-0.21.0-linux-riscv64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-riscv64.tar.gz",
-            "digest": "sha256:575b6a4b626fbf90c468aaafc9540f93c3cbcee641c0eaffc15fbb9dd1bdc713",
-            "name": "filmcraft-0.20.1-linux-riscv64.tar.gz",
-            "size": 107338020
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.tar.gz",
+            "digest": "sha256:c348f7e4acd85567320c5c0583a3ca3745e2a26f3a7bce52ba10582d4650fd82",
+            "name": "filmcraft-0.21.0-linux-riscv64.tar.gz",
+            "size": 116674280
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-riscv64.tar.gz.asc",
-            "digest": "sha256:46b4e085edc67a54d7f0a639531bd2b9b786625495e0848b93fdd4366ea253e8",
-            "name": "filmcraft-0.20.1-linux-riscv64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.tar.gz.asc",
+            "digest": "sha256:a78e7e36e8420305d72710a153fe654a20177c950599110ff52a744853db335f",
+            "name": "filmcraft-0.21.0-linux-riscv64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.AppImage",
-            "digest": "sha256:4a25aecb2e9481b65e7353528bca9e4a8c5388dd55f1486ffe64502e08bdfa02",
-            "name": "filmcraft-0.20.1-linux-x86_64.AppImage",
-            "size": 106338808
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage",
+            "digest": "sha256:3479b541325f0ceb6353a8322af85b6e4f14fe035f322190906f8d3cf8a3b9a5",
+            "name": "filmcraft-0.21.0-linux-x86_64.AppImage",
+            "size": 114694648
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.AppImage.asc",
-            "digest": "sha256:0bc392087104ca313d677a2f2e098b1af9d66c31bf97e3ca1c12deacd5be1e05",
-            "name": "filmcraft-0.20.1-linux-x86_64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage.asc",
+            "digest": "sha256:a36bc188763dd107316058dcd9585de2499c9bc2e1e9f7b925f4acec52263a6e",
+            "name": "filmcraft-0.21.0-linux-x86_64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.AppImage.zsync",
-            "digest": "sha256:dba7d4e7933eb93ccb225ee16d5eb3619f6584eb17b46a25cb260f87d5083dbc",
-            "name": "filmcraft-0.20.1-linux-x86_64.AppImage.zsync",
-            "size": 181982
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage.zsync",
+            "digest": "sha256:be59bf513c605f0217347169a9f160f2f367bbd0bcd6ccfcb1ccdfb65eed6f50",
+            "name": "filmcraft-0.21.0-linux-x86_64.AppImage.zsync",
+            "size": 196262
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.AppImage.zsync.asc",
-            "digest": "sha256:6335369bf4385670b1f3f594d92c6a33765ee5cad5520348eddb44eaa085a6df",
-            "name": "filmcraft-0.20.1-linux-x86_64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage.zsync.asc",
+            "digest": "sha256:ba18f07386d701728af18b15c10019e4b518a7056ce88a34715553cbc2db5e4a",
+            "name": "filmcraft-0.21.0-linux-x86_64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.deb",
-            "digest": "sha256:5667c7505c91d2ad9de3c4acb15cb02fc9f138fae74dce9c7c5f08bc29edb3a8",
-            "name": "filmcraft-0.20.1-linux-x86_64.deb",
-            "size": 113697526
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.deb",
+            "digest": "sha256:174305ce955fe9b7c8160488691f66d676ad22d25dd016d1915b3438b8f2dd71",
+            "name": "filmcraft-0.21.0-linux-x86_64.deb",
+            "size": 123130378
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.deb.asc",
-            "digest": "sha256:1bbb222214a370036f2f2219f08aed24684299b6450dd0e38f09bdf4c7e5a306",
-            "name": "filmcraft-0.20.1-linux-x86_64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.deb.asc",
+            "digest": "sha256:a3324e6da5296eef278e985c2b1fa6ca83352ef959dc7faba6df4c69ed696e6e",
+            "name": "filmcraft-0.21.0-linux-x86_64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.flatpak",
-            "digest": "sha256:646ee627b39b93fe69c7ecb44725fc964fd43660ef8cf2884b3fb48e759ac0f8",
-            "name": "filmcraft-0.20.1-linux-x86_64.flatpak",
-            "size": 82272360
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.flatpak",
+            "digest": "sha256:7c1d4a99f15123ae0582fc0da3c462bb0cd47b1e01e09e52ab6b38d1e9af4d84",
+            "name": "filmcraft-0.21.0-linux-x86_64.flatpak",
+            "size": 88322608
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.flatpak.asc",
-            "digest": "sha256:4dbd2e6bffd4ad0260f130a3f7eab43959a162123dbf793058de67b26add938c",
-            "name": "filmcraft-0.20.1-linux-x86_64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.flatpak.asc",
+            "digest": "sha256:579f18ed39edf623b895f7b8973ba992d446a1e3577153848412887c3230837b",
+            "name": "filmcraft-0.21.0-linux-x86_64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.oci-manifest.json",
-            "digest": "sha256:9deced2d7c08842bb9cfd6e8164228e9ba85952c8239eb89396fd507a292e04e",
-            "name": "filmcraft-0.20.1-linux-x86_64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.oci-manifest.json",
+            "digest": "sha256:17e0ad9398991eaed5acda6763479be71e6c0456500e7045536cc765a7a93ecb",
+            "name": "filmcraft-0.21.0-linux-x86_64.oci-manifest.json",
             "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.oci.sig",
-            "digest": "sha256:baa94d12e6c4fbe1d1d43a6667041bfd851b90b02a9c2b64f86c7e8a13ff83ec",
-            "name": "filmcraft-0.20.1-linux-x86_64.oci.sig",
-            "size": 387
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.oci.sig",
+            "digest": "sha256:16ec346f628014f9fb24af0d15f339981a59e32c8a489f20bab0f0746d94e8d0",
+            "name": "filmcraft-0.21.0-linux-x86_64.oci.sig",
+            "size": 381
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.pkg.tar.zst",
-            "digest": "sha256:bbdee1fe9e8671094e4e548d3920a808b7c7411a802d743b19158753d951d722",
-            "name": "filmcraft-0.20.1-linux-x86_64.pkg.tar.zst",
-            "size": 88661522
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.pkg.tar.zst",
+            "digest": "sha256:18e1d4d77789c00917216dd1df6d2bde1dbd4c4fe84c39d8313524d0ef4d04f1",
+            "name": "filmcraft-0.21.0-linux-x86_64.pkg.tar.zst",
+            "size": 95176412
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.pkg.tar.zst.sig",
-            "digest": "sha256:bb11fbfe07fb11dd02604401062e9e0f6883ad7d695ef731aea992ffeb07422e",
-            "name": "filmcraft-0.20.1-linux-x86_64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.pkg.tar.zst.sig",
+            "digest": "sha256:7752c42cccda96a3d30628bf5727c2f85cc80b14855edf70f8e57989841c5822",
+            "name": "filmcraft-0.21.0-linux-x86_64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.rpm",
-            "digest": "sha256:aaeba6517c0d2a1fd97bcaa6debc433945ba82236ea56666b147b265bb04d890",
-            "name": "filmcraft-0.20.1-linux-x86_64.rpm",
-            "size": 113005344
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.rpm",
+            "digest": "sha256:a7b77f7d7464e8b4d0a77e0f24a742127314d7cbccc9351ef5b6aaa64054fa19",
+            "name": "filmcraft-0.21.0-linux-x86_64.rpm",
+            "size": 122355452
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.rpm.asc",
-            "digest": "sha256:9ca06ecadfc174330324527fc51c7bba93915609cd1965d369f34084967a7bbb",
-            "name": "filmcraft-0.20.1-linux-x86_64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.rpm.asc",
+            "digest": "sha256:e7e5b7050b7ecde89c349b562cd01038cadfbd53e73eb56e145e65381f5bafd0",
+            "name": "filmcraft-0.21.0-linux-x86_64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.tar.gz",
-            "digest": "sha256:3e4fea3cb8d473e68f189a0a8792ba46160fab507adab3ab8920073fd41f24fa",
-            "name": "filmcraft-0.20.1-linux-x86_64.tar.gz",
-            "size": 112162847
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.tar.gz",
+            "digest": "sha256:4023f8c864ee2bf9b66319cd5b6e719e66c5f49b892720ae78bf62253af8d39d",
+            "name": "filmcraft-0.21.0-linux-x86_64.tar.gz",
+            "size": 121371233
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.tar.gz.asc",
-            "digest": "sha256:98d3dc9f6dc5aa91e4b42676fabed9264121b5b4bc98e1dba93ad94c4d80e086",
-            "name": "filmcraft-0.20.1-linux-x86_64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.tar.gz.asc",
+            "digest": "sha256:9eb4850ca25d83ba455b4cc5252e8d6403bd271713bd7956eddbd7a290a37d13",
+            "name": "filmcraft-0.21.0-linux-x86_64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-macos-universal.dmg",
-            "digest": "sha256:5722f0f21ca96583ee27dfd88bae23e0a4a6ab87862a6c00082c88c5c759e75e",
-            "name": "filmcraft-0.20.1-macos-universal.dmg",
-            "size": 118788917
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-macos-universal.dmg",
+            "digest": "sha256:9dd295d4796fda61bdf1ee44486ee8ab937f78d972087902e06211009e7de48e",
+            "name": "filmcraft-0.21.0-macos-universal.dmg",
+            "size": 133971178
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-windows-arm64-portable.zip",
-            "digest": "sha256:4b20b604d3c2227d052b4b055c78b455ecd404988bdb63c6de1db4e82dfb3806",
-            "name": "filmcraft-0.20.1-windows-arm64-portable.zip",
-            "size": 109053960
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-arm64-portable.zip",
+            "digest": "sha256:07317c0ea859993c3210efe5cd45de208f0511cb40505183d1d66bddf9b642c2",
+            "name": "filmcraft-0.21.0-windows-arm64-portable.zip",
+            "size": 118147539
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-windows-arm64.msi",
-            "digest": "sha256:bf7ff5fea491e3ffd91af251c4b9d916b59c43e860a260561745307c1f4a71da",
-            "name": "filmcraft-0.20.1-windows-arm64.msi",
-            "size": 89071616
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-arm64.msi",
+            "digest": "sha256:850a2aed5bff6376b3cc3a06184ecbcd43477821f6250ff8169f3b17baa8e669",
+            "name": "filmcraft-0.21.0-windows-arm64.msi",
+            "size": 95383552
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-windows-x64-portable.zip",
-            "digest": "sha256:bfb00e2089df5f13e6f76aab117a4572a8d005d009c5818989688b140a502710",
-            "name": "filmcraft-0.20.1-windows-x64-portable.zip",
-            "size": 113447048
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-x64-portable.zip",
+            "digest": "sha256:59aa7c7f8e4ad2bb14ce58622b4d22d7ed0142172c5597a6a3f81f6eb20862da",
+            "name": "filmcraft-0.21.0-windows-x64-portable.zip",
+            "size": 122916385
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-windows-x64.msi",
-            "digest": "sha256:165c0f333d995ced16c0b0ebc0b29cc9b7ad358bc812c705659d78e59aa25449",
-            "name": "filmcraft-0.20.1-windows-x64.msi",
-            "size": 93388800
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-x64.msi",
+            "digest": "sha256:9e43ee0234aff8a0002077cfa96d56dee9c18e2b8546ba7fad0a3b28781c158f",
+            "name": "filmcraft-0.21.0-windows-x64.msi",
+            "size": 100438016
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-cli-0.20.1-macos-universal.zip",
-            "digest": "sha256:1651d9defb54f853cbd69016428bb9f72a7bf26d56e4755b8e2a79535fd0ac82",
-            "name": "filmcraft-cli-0.20.1-macos-universal.zip",
-            "size": 100056028
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-cli-0.21.0-macos-universal.zip",
+            "digest": "sha256:edabb29c2e2ff310e34fde6507283d2f56bda784231ac487719c2f755bfe0085",
+            "name": "filmcraft-cli-0.21.0-macos-universal.zip",
+            "size": 103205226
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-web-0.20.1.zip",
-            "digest": "sha256:1cf3072e3f3b6535fcd024d6f6ab2a16cf7776345d868037dc630de0ad0dbbb8",
-            "name": "filmcraft-web-0.20.1.zip",
-            "size": 15630847
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-web-0.21.0.zip",
+            "digest": "sha256:7d4106842646bcd68401a7ccab31cf129e2c3171ed7c18a58a5dfca891869a1f",
+            "name": "filmcraft-web-0.21.0.zip",
+            "size": 23520826
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/release-signing-key.asc",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/release-signing-key.asc",
             "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
             "name": "release-signing-key.asc",
             "size": 803
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/SHA256SUMS.txt",
-            "digest": "sha256:bd183d255069cd6c6f229e17d9ce683f103533a7249e6b8b3de9b8eb2c2800fb",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/SHA256SUMS.txt",
+            "digest": "sha256:c812dc599448be8eff9f8ddcd1eb3a4ce078abf1252487e2c9de0e69d2cc1630",
             "name": "SHA256SUMS.txt",
             "size": 5076
           },
           {
-            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/SHA256SUMS.txt.asc",
-            "digest": "sha256:eac0b748730d544c957e093f41a963842421bfbd5fbfc9fd0bfdea7614f8b7f9",
+            "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/SHA256SUMS.txt.asc",
+            "digest": "sha256:6a80e247f70373ac62ab5fa5dd7a4febaf30e29d7943e5d116ffb6be427b081a",
             "name": "SHA256SUMS.txt.asc",
             "size": 228
           }
         ],
         "draft": false,
-        "name": "FilmCraft v0.20.1",
+        "name": "FilmCraft v0.21.0",
         "prerelease": false,
-        "tag_name": "v0.20.1"
+        "tag_name": "v0.21.0"
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"fbde61e34f826d55954cdfec5174b03d09ee5941439fd71084f46fb9ec5b3cf6\"",
+      "etag": "\"d568deeafd42f8001e1109968828c23a0339480179428278669e3ba19ee2a266\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-freebsd-aarch64.tar.gz",
+              "digest": "sha256:7c56907115b7e337518388f01854c91056607ee6082a36c8708a924e0ca8ec03",
+              "name": "filmcraft-0.21.0-freebsd-aarch64.tar.gz",
+              "size": 117521573
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-freebsd-x86_64.tar.gz",
+              "digest": "sha256:214cc6121b27402584f10b504e676c21e7b702b439014ded6966e2a32c911f99",
+              "name": "filmcraft-0.21.0-freebsd-x86_64.tar.gz",
+              "size": 123262958
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage",
+              "digest": "sha256:d359f8d38a2734b76ab1c20bf79e20cd1fae20ddc2ae8ae955330ecc770d319f",
+              "name": "filmcraft-0.21.0-linux-aarch64.AppImage",
+              "size": 110725640
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage.asc",
+              "digest": "sha256:ecb9d3dedcfce8623689504655e17fbf450836332ceb14d396da586ca4655d50",
+              "name": "filmcraft-0.21.0-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:52a991bc86bfda63f34a3aa231e4a1c9d92a700842d905ecdc353cdfe205383b",
+              "name": "filmcraft-0.21.0-linux-aarch64.AppImage.zsync",
+              "size": 189481
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:3a68d9af049b8d1220256ca055eeac096c7dd24b45ceba6bfdcb35bbcca207be",
+              "name": "filmcraft-0.21.0-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.deb",
+              "digest": "sha256:48c96ac79b5ed3471b61f274a464d24968c910a31a31d4b948c40cd65443bbb4",
+              "name": "filmcraft-0.21.0-linux-aarch64.deb",
+              "size": 120085490
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.deb.asc",
+              "digest": "sha256:0d807f3e6f588a032281dad70c6c4081e943b7abaeb5701358506ec63b3641c4",
+              "name": "filmcraft-0.21.0-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.flatpak",
+              "digest": "sha256:2fd32cc084f3e3ee6015ab21ac9a199abe8d1470dfce64b45859aa86942f56a4",
+              "name": "filmcraft-0.21.0-linux-aarch64.flatpak",
+              "size": 83490680
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.flatpak.asc",
+              "digest": "sha256:8638de9df846369bfa8491b523f856e5a235a676c75fcf0377718060fe227228",
+              "name": "filmcraft-0.21.0-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:52d3524ee04b549bbe0c45d480a596aaab0400fbb83c6231ee9b51c8d3a35448",
+              "name": "filmcraft-0.21.0-linux-aarch64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.oci.sig",
+              "digest": "sha256:5a98ef4002b7284e9cf8a31aaf08a0fcbef5d0323de265d70c03c0887599fb20",
+              "name": "filmcraft-0.21.0-linux-aarch64.oci.sig",
+              "size": 383
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:9c62459f27880fe3b12550c712010508bf45eba74d21d2e9efbbdbf5554415dd",
+              "name": "filmcraft-0.21.0-linux-aarch64.pkg.tar.zst",
+              "size": 92571742
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:8e386ab6c7ab43980ecfff54f2e745d321064ae9e728aa500ce7a84f4c462263",
+              "name": "filmcraft-0.21.0-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.rpm",
+              "digest": "sha256:a396267fb89b1fe5c60000882a2c29a047025852e3514cce1afba3722207154f",
+              "name": "filmcraft-0.21.0-linux-aarch64.rpm",
+              "size": 119124286
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.rpm.asc",
+              "digest": "sha256:923370e1eda776cff6d59b3da1a9141694c64565e70747af11ee23cb81d364e5",
+              "name": "filmcraft-0.21.0-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.tar.gz",
+              "digest": "sha256:4ecac95cf69162bcf1d6e1b4742ff971754255a2b4ead7754eac2228df20da7e",
+              "name": "filmcraft-0.21.0-linux-aarch64.tar.gz",
+              "size": 116999234
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:a2262ead2b927bbd2ee23acae9438247dfd545fd9d79faaa34ab1dd35f15c171",
+              "name": "filmcraft-0.21.0-linux-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.deb",
+              "digest": "sha256:0772d7093412752cb168ac3f4b1bb6b9ad2ac82a9157d090afd5c1529bc6dc86",
+              "name": "filmcraft-0.21.0-linux-riscv64.deb",
+              "size": 118242516
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.deb.asc",
+              "digest": "sha256:b9dd3b2ab1768451bcc891b0deda7858da4f61cc25d0338bb355efdab621b4ce",
+              "name": "filmcraft-0.21.0-linux-riscv64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.rpm",
+              "digest": "sha256:0cdbc2aaea1c363e73ca875af4ede75c83f1b7d478fb8a94d408800ac08de9a2",
+              "name": "filmcraft-0.21.0-linux-riscv64.rpm",
+              "size": 117732724
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.rpm.asc",
+              "digest": "sha256:054840735fa55b80351c2853525d48f7ea368875a133d8a7c19b4856627efb3c",
+              "name": "filmcraft-0.21.0-linux-riscv64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.tar.gz",
+              "digest": "sha256:c348f7e4acd85567320c5c0583a3ca3745e2a26f3a7bce52ba10582d4650fd82",
+              "name": "filmcraft-0.21.0-linux-riscv64.tar.gz",
+              "size": 116674280
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:a78e7e36e8420305d72710a153fe654a20177c950599110ff52a744853db335f",
+              "name": "filmcraft-0.21.0-linux-riscv64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage",
+              "digest": "sha256:3479b541325f0ceb6353a8322af85b6e4f14fe035f322190906f8d3cf8a3b9a5",
+              "name": "filmcraft-0.21.0-linux-x86_64.AppImage",
+              "size": 114694648
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage.asc",
+              "digest": "sha256:a36bc188763dd107316058dcd9585de2499c9bc2e1e9f7b925f4acec52263a6e",
+              "name": "filmcraft-0.21.0-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:be59bf513c605f0217347169a9f160f2f367bbd0bcd6ccfcb1ccdfb65eed6f50",
+              "name": "filmcraft-0.21.0-linux-x86_64.AppImage.zsync",
+              "size": 196262
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:ba18f07386d701728af18b15c10019e4b518a7056ce88a34715553cbc2db5e4a",
+              "name": "filmcraft-0.21.0-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.deb",
+              "digest": "sha256:174305ce955fe9b7c8160488691f66d676ad22d25dd016d1915b3438b8f2dd71",
+              "name": "filmcraft-0.21.0-linux-x86_64.deb",
+              "size": 123130378
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.deb.asc",
+              "digest": "sha256:a3324e6da5296eef278e985c2b1fa6ca83352ef959dc7faba6df4c69ed696e6e",
+              "name": "filmcraft-0.21.0-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.flatpak",
+              "digest": "sha256:7c1d4a99f15123ae0582fc0da3c462bb0cd47b1e01e09e52ab6b38d1e9af4d84",
+              "name": "filmcraft-0.21.0-linux-x86_64.flatpak",
+              "size": 88322608
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.flatpak.asc",
+              "digest": "sha256:579f18ed39edf623b895f7b8973ba992d446a1e3577153848412887c3230837b",
+              "name": "filmcraft-0.21.0-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:17e0ad9398991eaed5acda6763479be71e6c0456500e7045536cc765a7a93ecb",
+              "name": "filmcraft-0.21.0-linux-x86_64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.oci.sig",
+              "digest": "sha256:16ec346f628014f9fb24af0d15f339981a59e32c8a489f20bab0f0746d94e8d0",
+              "name": "filmcraft-0.21.0-linux-x86_64.oci.sig",
+              "size": 381
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:18e1d4d77789c00917216dd1df6d2bde1dbd4c4fe84c39d8313524d0ef4d04f1",
+              "name": "filmcraft-0.21.0-linux-x86_64.pkg.tar.zst",
+              "size": 95176412
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:7752c42cccda96a3d30628bf5727c2f85cc80b14855edf70f8e57989841c5822",
+              "name": "filmcraft-0.21.0-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.rpm",
+              "digest": "sha256:a7b77f7d7464e8b4d0a77e0f24a742127314d7cbccc9351ef5b6aaa64054fa19",
+              "name": "filmcraft-0.21.0-linux-x86_64.rpm",
+              "size": 122355452
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.rpm.asc",
+              "digest": "sha256:e7e5b7050b7ecde89c349b562cd01038cadfbd53e73eb56e145e65381f5bafd0",
+              "name": "filmcraft-0.21.0-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.tar.gz",
+              "digest": "sha256:4023f8c864ee2bf9b66319cd5b6e719e66c5f49b892720ae78bf62253af8d39d",
+              "name": "filmcraft-0.21.0-linux-x86_64.tar.gz",
+              "size": 121371233
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:9eb4850ca25d83ba455b4cc5252e8d6403bd271713bd7956eddbd7a290a37d13",
+              "name": "filmcraft-0.21.0-linux-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-macos-universal.dmg",
+              "digest": "sha256:9dd295d4796fda61bdf1ee44486ee8ab937f78d972087902e06211009e7de48e",
+              "name": "filmcraft-0.21.0-macos-universal.dmg",
+              "size": 133971178
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-arm64-portable.zip",
+              "digest": "sha256:07317c0ea859993c3210efe5cd45de208f0511cb40505183d1d66bddf9b642c2",
+              "name": "filmcraft-0.21.0-windows-arm64-portable.zip",
+              "size": 118147539
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-arm64.msi",
+              "digest": "sha256:850a2aed5bff6376b3cc3a06184ecbcd43477821f6250ff8169f3b17baa8e669",
+              "name": "filmcraft-0.21.0-windows-arm64.msi",
+              "size": 95383552
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-x64-portable.zip",
+              "digest": "sha256:59aa7c7f8e4ad2bb14ce58622b4d22d7ed0142172c5597a6a3f81f6eb20862da",
+              "name": "filmcraft-0.21.0-windows-x64-portable.zip",
+              "size": 122916385
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-x64.msi",
+              "digest": "sha256:9e43ee0234aff8a0002077cfa96d56dee9c18e2b8546ba7fad0a3b28781c158f",
+              "name": "filmcraft-0.21.0-windows-x64.msi",
+              "size": 100438016
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-cli-0.21.0-macos-universal.zip",
+              "digest": "sha256:edabb29c2e2ff310e34fde6507283d2f56bda784231ac487719c2f755bfe0085",
+              "name": "filmcraft-cli-0.21.0-macos-universal.zip",
+              "size": 103205226
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-web-0.21.0.zip",
+              "digest": "sha256:7d4106842646bcd68401a7ccab31cf129e2c3171ed7c18a58a5dfca891869a1f",
+              "name": "filmcraft-web-0.21.0.zip",
+              "size": 23520826
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
+              "name": "release-signing-key.asc",
+              "size": 803
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/SHA256SUMS.txt",
+              "digest": "sha256:c812dc599448be8eff9f8ddcd1eb3a4ce078abf1252487e2c9de0e69d2cc1630",
+              "name": "SHA256SUMS.txt",
+              "size": 5076
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/SHA256SUMS.txt.asc",
+              "digest": "sha256:6a80e247f70373ac62ab5fa5dd7a4febaf30e29d7943e5d116ffb6be427b081a",
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228
+            }
+          ],
+          "draft": false,
+          "name": "FilmCraft v0.21.0",
+          "prerelease": false,
+          "tag_name": "v0.21.0"
+        },
         {
           "assets": [
             {
@@ -100703,7 +101319,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"ee0966b56681ca01e10a1b8aa207c927873d44dc85ebcbc443180e02e2a98b87\"",
+      "etag": "\"04332e96c796d7fcbd61af69f8c4471604407ac4819cae45a518a702c73c7018\"",
       "body": {
         "assets": [
           {
@@ -101014,7 +101630,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"e029afb12ca565c4e66908ede779d72840646787154e7c035ceda5acf5f68ddf\"",
+      "etag": "\"1d7b451865c2ef4cbca86391e2af5a1b7f98b7e0efdc0a146611a1407cf976e8\"",
       "body": [
         {
           "assets": [
@@ -105205,7 +105821,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"5c934ed296f1dcc001e1b4b1c16d0ec6801fe03519fba9d61329dd1d0137d030\"",
+      "etag": "\"b2a1431f3e71d5f2fa806bde94c54bf6e46dcb234216f61da4a7f58319b81fc7\"",
       "body": {
         "assets": [
           {
@@ -105516,7 +106132,7 @@
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"41c21cc97abdc2307e97f1cee52fcf3733f8baeb1c690dbf4f46c2f5f875bda8\"",
+      "etag": "\"023bcf5330699316b70a434fcca8a2df49dbb52a093f745e72a15b26a8a2354a\"",
       "body": [
         {
           "assets": [
@@ -110323,7 +110939,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"86e2d3a26d49f652bb4e85b0b8a4b78751324bd61381a8810377aa8522a2057f\"",
+      "etag": "\"c958e71986146afd640775e935b27a6689e3b66a9f6a0ce4bdb568935fd5e03b\"",
       "body": {
         "assets": [
           {
@@ -110634,7 +111250,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"a8055f3d22c49491de2df891000cf32834ef22c02da64a6e5af8f20459cde053\"",
+      "etag": "\"ee5b2bcb4f44b0193abedcac98ba00804bbf245495285dc10f70b4dcdb96bc83\"",
       "body": [
         {
           "assets": [
@@ -112749,7 +113365,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"57955101bf1bd0ebfbe52073ac554d9c3ca7b2972db196e5e176510af3949f6c\"",
+      "etag": "\"cb3ac182f6085e77b97ee94bfbd70af0a66007cb6ce43657018a9d4224551a96\"",
       "body": {
         "assets": [
           {
@@ -113084,7 +113700,7 @@
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"62edc2132d4a9eb7f0e21df433d60a17deb3103ffd71dd5a696bc031c08e7700\"",
+      "etag": "\"2a9f080555eefce663667e1cab22a5948f3b7d555e4ff606c35c76c07adcf8f4\"",
       "body": [
         {
           "assets": [
@@ -118445,7 +119061,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"95c29414c72a616f7223bdefe4bd297b722d1c21ace43a3f68d45250a979f648\"",
+      "etag": "\"8a0b869b9d64f033466ff9fbcbd58e5dc7daaca024a62d5301a851b61201a4a8\"",
       "body": {
         "assets": [
           {
@@ -118768,7 +119384,7 @@
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"33db1f879ec8947dd27b4c7992219e6841f449562dc561fc675860e634edc9d9\"",
+      "etag": "\"708522c14161163ac4ffc1387fc52d6feaf03a2f8f7be3eb9e0c36df98459847\"",
       "body": [
         {
           "assets": [
@@ -124381,7 +124997,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"61836ca904d4404be9fcc00e5b9694acce9a166924f0fb2e0c1608a200a02a95\"",
+      "etag": "\"59a8ea35aa0cb90c12733591826d5b9048f8063fc809121eb0081a2323e8766b\"",
       "body": {
         "assets": [
           {
@@ -124692,7 +125308,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"adc9fd73d29061d78083b70afe3902a2e5c9851ee4f2fce5afca529b35e7290c\"",
+      "etag": "\"9adef8ad5b8efa07f02aaf6ed4363cfbfe1254eb9ff5b28a4130da8d1f2e8b43\"",
       "body": [
         {
           "assets": [
@@ -128673,7 +129289,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"d79e69a8ac3ece10c0897ddad6af05ed4c2a75ce5a6312322ee1f22c68890ca6\"",
+      "etag": "\"22ad7d7d969d21ab5f457c8ba748ee3e8211bcd7c91da1f5fd90d70841cb1014\"",
       "body": {
         "assets": [
           {
@@ -128984,7 +129600,7 @@
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"3ac969c1b5fe404b396c7df5352b815ec6d2f4b649be39c0bd360474d2113b9c\"",
+      "etag": "\"250554cebaa3b1ec613e191ef6695c911341bf7ef207f958a191a238ffa93372\"",
       "body": [
         {
           "assets": [
@@ -131301,7 +131917,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"868e4dc8bc7ded5dd351b159f47aec013d9f36b1c477533565e81cfbcf4b38bf\"",
+      "etag": "\"f48ada5d42f46ddb0066b19fe2bae2ba8a478785a5b6dcd8d986fd556613f096\"",
       "body": {
         "assets": [
           {
@@ -131612,7 +132228,7 @@
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"57cbfea925b7efbd0b60ee42e5b4fb7a531f9f4f5ec9efa5cac9f2ba395f6053\"",
+      "etag": "\"40c703653eb225553d37de7a16451a57aeb74332b87248829dad5474e201003e\"",
       "body": [
         {
           "assets": [
@@ -136593,7 +137209,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"2dfc77c6b6f7b189f0c50dd34d8c80056b376a652021a9f50052efa58bd90846\"",
+      "etag": "\"08b78494c7a6b0649b83eb1977f24bddd8521073e87ac7934ec41e457e03a245\"",
       "body": {
         "assets": [
           {
@@ -136904,7 +137520,7 @@
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"d16b5690ffefa416a212f9e95d298d4157994484bbb227ee43d53cd9531b4eb9\"",
+      "etag": "\"57b91420a9e5a576d58014517c27946fef84ae691a32a5450c39dbb8fd4a5d15\"",
       "body": [
         {
           "assets": [
