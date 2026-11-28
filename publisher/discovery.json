@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1795899368,
+      "checked_at": 1795901189,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1795899369,
+      "checked_at": 1795901190,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,7 +2350,7 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1795899370,
+      "checked_at": 1795901191,
       "latest_tag": "v0.20.1",
       "releases": [
         {
@@ -6405,7 +6405,7 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1795899371,
+      "checked_at": 1795901192,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -10894,9 +10894,317 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1795899372,
-      "latest_tag": "v0.21.1",
+      "checked_at": 1795901193,
+      "latest_tag": "v0.22.0",
       "releases": [
+        {
+          "tag_name": "v0.22.0",
+          "name": "DesignCraft v0.22.0",
+          "draft": false,
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "designcraft-0.22.0-freebsd-aarch64.tar.gz",
+              "size": 133183331,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-freebsd-aarch64.tar.gz",
+              "digest": "sha256:bd9256d847db2f747214ff93ebb5e26c4b844f2a6172d8bcc6570b49865edad9"
+            },
+            {
+              "name": "designcraft-0.22.0-freebsd-x86_64.tar.gz",
+              "size": 138408206,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-freebsd-x86_64.tar.gz",
+              "digest": "sha256:bd9692d658dbdd7d007d5f9668ff54068b5187080d4c8aca0ecbbc3870153601"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.AppImage",
+              "size": 125950472,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage",
+              "digest": "sha256:edce6504ae81846c10c4a28533cde6539ff3484cf69fe767d011dad7835efbd9"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage.asc",
+              "digest": "sha256:1e8bf6842274baacdb515577aafd36ed783ebc1528a8fc3a923182a7d790bfb4"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.AppImage.zsync",
+              "size": 215504,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:70903603715eddfdea7870d9ea2047b97adff7221565557af063de99abd6db66"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:aab32a7ffc2437afec3442eaab0deb841fdae16487d8d08cdc1e81a88315c131"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.deb",
+              "size": 136963414,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.deb",
+              "digest": "sha256:535fe2484454c603fd45c8a29a4cbbd2f1a5a843e895a55bbc6bd9019ded4da8"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.deb.asc",
+              "digest": "sha256:d5046175eed4bd2f21b083bd8e0b6949cda02e052add2b26a6e1060d69310704"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.flatpak",
+              "size": 90027856,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.flatpak",
+              "digest": "sha256:95e9538e11138f40cbe909a1f7173e7a1b42672ec3553e68e3bd4761e94527cc"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.flatpak.asc",
+              "digest": "sha256:4600a279a7c51b8103e7ab8dbceda85d368b88417c898c95272d2153c1d76769"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:82d920791c01fb29d071a7d57806c2c4e430dccd743d4b0a8e01654b6b72bfcf"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.oci.sig",
+              "size": 383,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.oci.sig",
+              "digest": "sha256:b54611bf2cc2c9374340ce5afd1634cef5fe4329dd6980262c77dce90c68b91b"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.pkg.tar.zst",
+              "size": 99194729,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:affde1531e15d84cc478450551526d83be385908caf99164b70dfcd1281d00f3"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:9302a3230288b70c5f3a2a50235a10ee0a4667007422ab50982ca52d0c60470a"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.rpm",
+              "size": 135993045,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.rpm",
+              "digest": "sha256:17637abbd3650203494035d10cf6a5eba1a3c7fa4ce42fcd6377b3bd958cbfe5"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.rpm.asc",
+              "digest": "sha256:3c16e31fb4e4e73b508e33a5824493025ddf6e3dd65ba6a8d642d40d6b980920"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.tar.gz",
+              "size": 133719163,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.tar.gz",
+              "digest": "sha256:a560d4197e153dbcccc2ed69ac448db7f54a2f615aa31ef0ae4a5b2ce9b03a04"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-aarch64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:d6a6b2e2cc0ccd150cdcc89fdc88058056f1529155203cb6accc883083926785"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-riscv64.deb",
+              "size": 140013838,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.deb",
+              "digest": "sha256:eaa8962e240aa780c7e4ca21d0f7671bb0353d241b56e78609b7c9b45fe905a9"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-riscv64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.deb.asc",
+              "digest": "sha256:6ddd0c6cbc2eb1be8c900b4d8d2582821092e5cca3b9f4592d64c5a790e3e292"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-riscv64.rpm",
+              "size": 139518724,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.rpm",
+              "digest": "sha256:4a87d2ed4fc3f7ff0fa6df2c7cfb30a97bba5bf2c277eed1c840f0d83f2c88a4"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-riscv64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.rpm.asc",
+              "digest": "sha256:7c18095fc5037527f654d3ff4f317f758cb166ebf8c9cef90d922568ec4d9ebb"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-riscv64.tar.gz",
+              "size": 138310352,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.tar.gz",
+              "digest": "sha256:c17854d1f7e5d9212accdae9e6f9405cbec118f1394fcaf77604af9648b42a3b"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-riscv64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:1c4214c601a2ad0affcc93809613469fd670adeb526c3a38d843ac94b0021093"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.AppImage",
+              "size": 130800120,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage",
+              "digest": "sha256:f848d467e462c408dcab166d70f4c1b4a847cc0d2975e593441f03d752a7efa4"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage.asc",
+              "digest": "sha256:46048b2aaa183a909b689cb24bea7bc3f9b91aea46cdf6f0a699e26e6bf8f19d"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.AppImage.zsync",
+              "size": 223790,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:7a139132b5a57ac6815be3e15030c01c88a2e9cd5ba4a5a5f57c6cf2ea219224"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:2172b90895292c157806f123971226c624dd139b593d9638f3995773424d6221"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.deb",
+              "size": 140833028,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.deb",
+              "digest": "sha256:f8f15868641670ca866fa065e2d414d50b9d9c452ddea4ac2a892043c242d4c7"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.deb.asc",
+              "digest": "sha256:ec916ad911b322f7937ce29fe751b39edb4f7df066be44c2771923246751d00e"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.flatpak",
+              "size": 95840040,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.flatpak",
+              "digest": "sha256:aa7cbaa959f03d619679ced45266c9f1615088f866a038ea217f2b70e391ef58"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.flatpak.asc",
+              "digest": "sha256:670b0b21fc5d5732196595588a23048fa641948aec68f7bf5cbb807addbbfa83"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:f95d2db8624e2d071d8e2449c8172b027c58b3b9061d84fdf3cfd8895878c486"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.oci.sig",
+              "size": 378,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.oci.sig",
+              "digest": "sha256:975574938ce5264ebc700c2c33c691095b11b0de2ee0c45caf92f7941b1ecbe6"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.pkg.tar.zst",
+              "size": 102482040,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:f8c411aeceb168de3b4a4c70250ab41acb179675fa562ea6a6c752f19fa430e0"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:48790a855a689d190d722647e87a1aa6c8efe6771e237b3007ee3e771cb39c8e"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.rpm",
+              "size": 140027940,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.rpm",
+              "digest": "sha256:9024f97743922f747bd0a422551eddaaf4a8ac062c6044e0dae50c2d311c4239"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.rpm.asc",
+              "digest": "sha256:0a0442212ccc03d88c7b68157bf87e238ee0fb0b7b513cf8ff83674cfc881006"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.tar.gz",
+              "size": 138845703,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.tar.gz",
+              "digest": "sha256:cef3956cbbd4df1087bc845200e59e5c478666a40b1829d4b96592e007fd9ba6"
+            },
+            {
+              "name": "designcraft-0.22.0-linux-x86_64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:e7b8e4b25c3cc9a5f924e215e0f5a5480037ae2a6905ae6553fa1fe0d84f933e"
+            },
+            {
+              "name": "designcraft-0.22.0-macos-universal.dmg",
+              "size": 277520533,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg",
+              "digest": "sha256:46ad9c9826ec5915d4682d22b5add6dab96e34b4b1ae77bdaec2284412dd3443"
+            },
+            {
+              "name": "designcraft-0.22.0-windows-arm64-portable.zip",
+              "size": 134165834,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-arm64-portable.zip",
+              "digest": "sha256:81528edbc2f425605ef0cbc7510ccd61d2124070d945babf07712468d9294cf2"
+            },
+            {
+              "name": "designcraft-0.22.0-windows-arm64.msi",
+              "size": 103137280,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-arm64.msi",
+              "digest": "sha256:9370b339a7d6291cbed7b675b42498513c23869b952763a3d6034f1cf58a0cfc"
+            },
+            {
+              "name": "designcraft-0.22.0-windows-x64-portable.zip",
+              "size": 140102135,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64-portable.zip",
+              "digest": "sha256:975b67734e1c8f681d31ee070811d30655d7443ece5dafa2598783af818c2b9c"
+            },
+            {
+              "name": "designcraft-0.22.0-windows-x64.msi",
+              "size": 108568576,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64.msi",
+              "digest": "sha256:f6d3c2f84b63fe16a543b4b8c93b7f2426d7037501a6e1d14f75c768586d177c"
+            },
+            {
+              "name": "designcraft-cli-0.22.0-macos-universal.zip",
+              "size": 124500957,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-cli-0.22.0-macos-universal.zip",
+              "digest": "sha256:f960151bfabac87b6aa413a7ebe92722127db3c9ce2d02b2b6353627ef0e5680"
+            },
+            {
+              "name": "designcraft-web-0.22.0.zip",
+              "size": 32451081,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-web-0.22.0.zip",
+              "digest": "sha256:8c7359147ee37299e06c3b3a1bac14bdae28abe1f69f6c0a05522358959ddaa9"
+            },
+            {
+              "name": "release-signing-key.asc",
+              "size": 803,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 5170,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/SHA256SUMS.txt",
+              "digest": "sha256:39fb574756da35547a5482b36bea672fe3386930215f06c74f5b29bfc0660919"
+            },
+            {
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/SHA256SUMS.txt.asc",
+              "digest": "sha256:0fe292336fdd155042560b94fcb587cace133df197981428d0390135504fc1d3"
+            }
+          ]
+        },
         {
           "tag_name": "v0.21.1",
           "name": "DesignCraft v0.21.1",
@@ -15763,7 +16071,7 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1795899373,
+      "checked_at": 1795901194,
       "latest_tag": "v0.25.1",
       "releases": [
         {
@@ -21124,7 +21432,7 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1795899374,
+      "checked_at": 1795901195,
       "latest_tag": "v0.18.1",
       "releases": [
         {
@@ -25473,7 +25781,7 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1795899375,
+      "checked_at": 1795901196,
       "latest_tag": "v0.20.1",
       "releases": [
         {
@@ -29822,7 +30130,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1795899376,
+      "checked_at": 1795901197,
       "latest_tag": "v0.19.1",
       "releases": [
         {
@@ -33883,7 +34191,7 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1795899377,
+      "checked_at": 1795901198,
       "latest_tag": "v0.21.1",
       "releases": [
         {
@@ -38384,7 +38692,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1795899377,
+      "checked_at": 1795901199,
       "latest_tag": "v0.4.1",
       "releases": [
         {
@@ -40457,7 +40765,7 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1795899378,
+      "checked_at": 1795901200,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -45820,7 +46128,7 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1795899379,
+      "checked_at": 1795901201,
       "latest_tag": "v0.23.1",
       "releases": [
         {
@@ -50927,7 +51235,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1795899380,
+      "checked_at": 1795901202,
       "latest_tag": "v0.20.1",
       "releases": [
         {
@@ -54866,7 +55174,7 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1795899381,
+      "checked_at": 1795901202,
       "latest_tag": "v0.6.1",
       "releases": [
         {
@@ -57141,7 +57449,7 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1795899382,
+      "checked_at": 1795901203,
       "latest_tag": "v0.24.1",
       "releases": [
         {
@@ -62124,7 +62432,7 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1795899383,
+      "checked_at": 1795901204,
       "latest_tag": "v0.19.1",
       "releases": [
         {
@@ -66519,7 +66827,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"aecd726ac05a03d0b3dbefe40b08c7a7f9c3c7aaa203695dd94c1f5d3e457b0c\"",
+      "etag": "\"a06af7ff8439d9528969fe706537e15d1e2bad761765a7eb4971f751707d58d5\"",
       "body": {
         "assets": [
           {
@@ -66836,7 +67144,7 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"31fcbf48f01b4ced9b414c6df5f35bbb4ea853c0c65d67c6996bce791480d41b\"",
+      "etag": "\"53863a65205176059b41b83935b83e1f4453c24add3fba1536848d7646e0cf17\"",
       "body": [
         {
           "assets": [
@@ -68141,7 +68449,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"3a9cf7e05a8459782252ad02eed03a2cb9730ada2c964f95415b4fd8c061f439\"",
+      "etag": "\"33849f0bf72052932daf7252752b411657c750c91bb398b2c2ab7da26543cc1d\"",
       "body": {
         "assets": [
           {
@@ -68422,7 +68730,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"16e2f3258e9b613604ec3014ed166ffa04e7c71427919fbccf4443fbab13366b\"",
+      "etag": "\"505d34bfa8d5374ae5f896a9cbd1b7f4e39b4c369a104b5410e02d25e5f7e174\"",
       "body": [
         {
           "assets": [
@@ -69505,7 +69813,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"ff0c68827c83cc37e374c7cdf81313360a483789ec1078d718b2cc49100043f1\"",
+      "etag": "\"a4c3e2374b657deb2bc32038b8eb1effdebe884e3c8eb44da1efc12b19c2353c\"",
       "body": {
         "assets": [
           {
@@ -69816,7 +70124,7 @@
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"88a4e311d6afcce7f58b205bb0f93930a6314d6b34627c06b7840bf888441608\"",
+      "etag": "\"abce5b7248245db9d9d4364d8457a8ad9348edc9abdc539ad091301153c6d317\"",
       "body": [
         {
           "assets": [
@@ -73957,7 +74265,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"32d0f916cd0148164e35f1a4e654710abc564b52189881f82b36d7823bd21ab9\"",
+      "etag": "\"5fa4f0fb30fb4c2593c82fd94341ce211d92277468aa81beda646f7178e8af28\"",
       "body": {
         "assets": [
           {
@@ -74268,7 +74576,7 @@
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"1a31784f5b9fbb109c28fbd3a84bcb2724f4bab88571a23226c0c4801d32c056\"",
+      "etag": "\"794205e5d42818ea8a37d7bb102f4680323cae9e981df7051fdf95ce2dac2b3d\"",
       "body": [
         {
           "assets": [
@@ -78799,319 +79107,627 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"4594a53ac43dbf83b3a0acfec6f947c04c3827869f8495eb4e978241450bf376\"",
+      "etag": "\"4773bc19c3b3774173d1f59525918260069cf93e5c752933c46008c9152bf772\"",
       "body": {
         "assets": [
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-freebsd-aarch64.tar.gz",
-            "digest": "sha256:fca026ba4eb1d873d65f694a5a4de61969d4333643611c182878632cc721ddcc",
-            "name": "designcraft-0.21.1-freebsd-aarch64.tar.gz",
-            "size": 132909350
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-freebsd-aarch64.tar.gz",
+            "digest": "sha256:bd9256d847db2f747214ff93ebb5e26c4b844f2a6172d8bcc6570b49865edad9",
+            "name": "designcraft-0.22.0-freebsd-aarch64.tar.gz",
+            "size": 133183331
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-freebsd-x86_64.tar.gz",
-            "digest": "sha256:99d07fb69f6b9dd0e281f3b50643d04cb98ca0060649a93c733b8e6bd5b9cd1a",
-            "name": "designcraft-0.21.1-freebsd-x86_64.tar.gz",
-            "size": 138083419
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-freebsd-x86_64.tar.gz",
+            "digest": "sha256:bd9692d658dbdd7d007d5f9668ff54068b5187080d4c8aca0ecbbc3870153601",
+            "name": "designcraft-0.22.0-freebsd-x86_64.tar.gz",
+            "size": 138408206
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.AppImage",
-            "digest": "sha256:513bef6d184c2e78330d26490be7f7c495504caaf88fa8b61490192a8fb03e79",
-            "name": "designcraft-0.21.1-linux-aarch64.AppImage",
-            "size": 125676040
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage",
+            "digest": "sha256:edce6504ae81846c10c4a28533cde6539ff3484cf69fe767d011dad7835efbd9",
+            "name": "designcraft-0.22.0-linux-aarch64.AppImage",
+            "size": 125950472
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.AppImage.asc",
-            "digest": "sha256:684dbe7dfdcb1da7ce1c1ef0d5ed50f12da7ee3c77b9b5c25a8cee571deefca7",
-            "name": "designcraft-0.21.1-linux-aarch64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage.asc",
+            "digest": "sha256:1e8bf6842274baacdb515577aafd36ed783ebc1528a8fc3a923182a7d790bfb4",
+            "name": "designcraft-0.22.0-linux-aarch64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.AppImage.zsync",
-            "digest": "sha256:065e930824cae8164ddd3403edabd663447cb36900fdf518ec92dc5b5f44d36b",
-            "name": "designcraft-0.21.1-linux-aarch64.AppImage.zsync",
-            "size": 215035
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage.zsync",
+            "digest": "sha256:70903603715eddfdea7870d9ea2047b97adff7221565557af063de99abd6db66",
+            "name": "designcraft-0.22.0-linux-aarch64.AppImage.zsync",
+            "size": 215504
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.AppImage.zsync.asc",
-            "digest": "sha256:2ca59f410eab03854d8d9bb1f99769e269fb08e1225df47d25081315d2231d96",
-            "name": "designcraft-0.21.1-linux-aarch64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage.zsync.asc",
+            "digest": "sha256:aab32a7ffc2437afec3442eaab0deb841fdae16487d8d08cdc1e81a88315c131",
+            "name": "designcraft-0.22.0-linux-aarch64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.deb",
-            "digest": "sha256:9902e21d8510402384148e42c91f85a71b1c90724fb2f3c4ccb5f6baa6a8c34a",
-            "name": "designcraft-0.21.1-linux-aarch64.deb",
-            "size": 136679924
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.deb",
+            "digest": "sha256:535fe2484454c603fd45c8a29a4cbbd2f1a5a843e895a55bbc6bd9019ded4da8",
+            "name": "designcraft-0.22.0-linux-aarch64.deb",
+            "size": 136963414
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.deb.asc",
-            "digest": "sha256:d02b26a2758206eaee7c97c5e2034954a5928b47eac0cb9f3f614fb775f0847c",
-            "name": "designcraft-0.21.1-linux-aarch64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.deb.asc",
+            "digest": "sha256:d5046175eed4bd2f21b083bd8e0b6949cda02e052add2b26a6e1060d69310704",
+            "name": "designcraft-0.22.0-linux-aarch64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.flatpak",
-            "digest": "sha256:1ed0044d0eb4e16794a7315fab801b74fd0b06116ed875e882c2b9d0cd8c3a7e",
-            "name": "designcraft-0.21.1-linux-aarch64.flatpak",
-            "size": 89824744
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.flatpak",
+            "digest": "sha256:95e9538e11138f40cbe909a1f7173e7a1b42672ec3553e68e3bd4761e94527cc",
+            "name": "designcraft-0.22.0-linux-aarch64.flatpak",
+            "size": 90027856
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.flatpak.asc",
-            "digest": "sha256:8b61c614dee75234c59a2e3a4a342e6dea85e772fb406cea33ef17f0cc6107e7",
-            "name": "designcraft-0.21.1-linux-aarch64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.flatpak.asc",
+            "digest": "sha256:4600a279a7c51b8103e7ab8dbceda85d368b88417c898c95272d2153c1d76769",
+            "name": "designcraft-0.22.0-linux-aarch64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.oci-manifest.json",
-            "digest": "sha256:93536467ca76b71a1f1faa32dfa4da4ab29c359c9b1fa11326ddb7723c3eea15",
-            "name": "designcraft-0.21.1-linux-aarch64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.oci-manifest.json",
+            "digest": "sha256:82d920791c01fb29d071a7d57806c2c4e430dccd743d4b0a8e01654b6b72bfcf",
+            "name": "designcraft-0.22.0-linux-aarch64.oci-manifest.json",
             "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.oci.sig",
-            "digest": "sha256:2794aef5514d36c90df0ff229e990dd65b1faa45250f604469bc36263f56566f",
-            "name": "designcraft-0.21.1-linux-aarch64.oci.sig",
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.oci.sig",
+            "digest": "sha256:b54611bf2cc2c9374340ce5afd1634cef5fe4329dd6980262c77dce90c68b91b",
+            "name": "designcraft-0.22.0-linux-aarch64.oci.sig",
+            "size": 383
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.pkg.tar.zst",
+            "digest": "sha256:affde1531e15d84cc478450551526d83be385908caf99164b70dfcd1281d00f3",
+            "name": "designcraft-0.22.0-linux-aarch64.pkg.tar.zst",
+            "size": 99194729
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.pkg.tar.zst.sig",
+            "digest": "sha256:9302a3230288b70c5f3a2a50235a10ee0a4667007422ab50982ca52d0c60470a",
+            "name": "designcraft-0.22.0-linux-aarch64.pkg.tar.zst.sig",
+            "size": 119
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.rpm",
+            "digest": "sha256:17637abbd3650203494035d10cf6a5eba1a3c7fa4ce42fcd6377b3bd958cbfe5",
+            "name": "designcraft-0.22.0-linux-aarch64.rpm",
+            "size": 135993045
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.rpm.asc",
+            "digest": "sha256:3c16e31fb4e4e73b508e33a5824493025ddf6e3dd65ba6a8d642d40d6b980920",
+            "name": "designcraft-0.22.0-linux-aarch64.rpm.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.tar.gz",
+            "digest": "sha256:a560d4197e153dbcccc2ed69ac448db7f54a2f615aa31ef0ae4a5b2ce9b03a04",
+            "name": "designcraft-0.22.0-linux-aarch64.tar.gz",
+            "size": 133719163
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.tar.gz.asc",
+            "digest": "sha256:d6a6b2e2cc0ccd150cdcc89fdc88058056f1529155203cb6accc883083926785",
+            "name": "designcraft-0.22.0-linux-aarch64.tar.gz.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.deb",
+            "digest": "sha256:eaa8962e240aa780c7e4ca21d0f7671bb0353d241b56e78609b7c9b45fe905a9",
+            "name": "designcraft-0.22.0-linux-riscv64.deb",
+            "size": 140013838
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.deb.asc",
+            "digest": "sha256:6ddd0c6cbc2eb1be8c900b4d8d2582821092e5cca3b9f4592d64c5a790e3e292",
+            "name": "designcraft-0.22.0-linux-riscv64.deb.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.rpm",
+            "digest": "sha256:4a87d2ed4fc3f7ff0fa6df2c7cfb30a97bba5bf2c277eed1c840f0d83f2c88a4",
+            "name": "designcraft-0.22.0-linux-riscv64.rpm",
+            "size": 139518724
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.rpm.asc",
+            "digest": "sha256:7c18095fc5037527f654d3ff4f317f758cb166ebf8c9cef90d922568ec4d9ebb",
+            "name": "designcraft-0.22.0-linux-riscv64.rpm.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.tar.gz",
+            "digest": "sha256:c17854d1f7e5d9212accdae9e6f9405cbec118f1394fcaf77604af9648b42a3b",
+            "name": "designcraft-0.22.0-linux-riscv64.tar.gz",
+            "size": 138310352
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.tar.gz.asc",
+            "digest": "sha256:1c4214c601a2ad0affcc93809613469fd670adeb526c3a38d843ac94b0021093",
+            "name": "designcraft-0.22.0-linux-riscv64.tar.gz.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage",
+            "digest": "sha256:f848d467e462c408dcab166d70f4c1b4a847cc0d2975e593441f03d752a7efa4",
+            "name": "designcraft-0.22.0-linux-x86_64.AppImage",
+            "size": 130800120
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage.asc",
+            "digest": "sha256:46048b2aaa183a909b689cb24bea7bc3f9b91aea46cdf6f0a699e26e6bf8f19d",
+            "name": "designcraft-0.22.0-linux-x86_64.AppImage.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage.zsync",
+            "digest": "sha256:7a139132b5a57ac6815be3e15030c01c88a2e9cd5ba4a5a5f57c6cf2ea219224",
+            "name": "designcraft-0.22.0-linux-x86_64.AppImage.zsync",
+            "size": 223790
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage.zsync.asc",
+            "digest": "sha256:2172b90895292c157806f123971226c624dd139b593d9638f3995773424d6221",
+            "name": "designcraft-0.22.0-linux-x86_64.AppImage.zsync.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.deb",
+            "digest": "sha256:f8f15868641670ca866fa065e2d414d50b9d9c452ddea4ac2a892043c242d4c7",
+            "name": "designcraft-0.22.0-linux-x86_64.deb",
+            "size": 140833028
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.deb.asc",
+            "digest": "sha256:ec916ad911b322f7937ce29fe751b39edb4f7df066be44c2771923246751d00e",
+            "name": "designcraft-0.22.0-linux-x86_64.deb.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.flatpak",
+            "digest": "sha256:aa7cbaa959f03d619679ced45266c9f1615088f866a038ea217f2b70e391ef58",
+            "name": "designcraft-0.22.0-linux-x86_64.flatpak",
+            "size": 95840040
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.flatpak.asc",
+            "digest": "sha256:670b0b21fc5d5732196595588a23048fa641948aec68f7bf5cbb807addbbfa83",
+            "name": "designcraft-0.22.0-linux-x86_64.flatpak.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.oci-manifest.json",
+            "digest": "sha256:f95d2db8624e2d071d8e2449c8172b027c58b3b9061d84fdf3cfd8895878c486",
+            "name": "designcraft-0.22.0-linux-x86_64.oci-manifest.json",
+            "size": 494
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.oci.sig",
+            "digest": "sha256:975574938ce5264ebc700c2c33c691095b11b0de2ee0c45caf92f7941b1ecbe6",
+            "name": "designcraft-0.22.0-linux-x86_64.oci.sig",
             "size": 378
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.pkg.tar.zst",
-            "digest": "sha256:4f44d4007d633dbe668e6d8a15eead371397b334bb3e1a3339dcb7f5c1bff516",
-            "name": "designcraft-0.21.1-linux-aarch64.pkg.tar.zst",
-            "size": 98973847
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.pkg.tar.zst",
+            "digest": "sha256:f8c411aeceb168de3b4a4c70250ab41acb179675fa562ea6a6c752f19fa430e0",
+            "name": "designcraft-0.22.0-linux-x86_64.pkg.tar.zst",
+            "size": 102482040
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.pkg.tar.zst.sig",
-            "digest": "sha256:ff09d29a3d0a19a06585a25aeb2c0288c83880814797360896a44fd1894809db",
-            "name": "designcraft-0.21.1-linux-aarch64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.pkg.tar.zst.sig",
+            "digest": "sha256:48790a855a689d190d722647e87a1aa6c8efe6771e237b3007ee3e771cb39c8e",
+            "name": "designcraft-0.22.0-linux-x86_64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.rpm",
-            "digest": "sha256:134cbf3501604ceeaf8e91313f140e4b2b8251b3110695a8f262f01f5a25b92c",
-            "name": "designcraft-0.21.1-linux-aarch64.rpm",
-            "size": 135712898
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.rpm",
+            "digest": "sha256:9024f97743922f747bd0a422551eddaaf4a8ac062c6044e0dae50c2d311c4239",
+            "name": "designcraft-0.22.0-linux-x86_64.rpm",
+            "size": 140027940
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.rpm.asc",
-            "digest": "sha256:6eabd91e1c2e4faa90cffb0ec84dfc5f8c7fba1660d69ead5a184c948c4d8504",
-            "name": "designcraft-0.21.1-linux-aarch64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.rpm.asc",
+            "digest": "sha256:0a0442212ccc03d88c7b68157bf87e238ee0fb0b7b513cf8ff83674cfc881006",
+            "name": "designcraft-0.22.0-linux-x86_64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.tar.gz",
-            "digest": "sha256:0accf303da25b0e1ad2b00a4d812de9207a45fec236c19421d9a404c9d291dd6",
-            "name": "designcraft-0.21.1-linux-aarch64.tar.gz",
-            "size": 133439918
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.tar.gz",
+            "digest": "sha256:cef3956cbbd4df1087bc845200e59e5c478666a40b1829d4b96592e007fd9ba6",
+            "name": "designcraft-0.22.0-linux-x86_64.tar.gz",
+            "size": 138845703
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.tar.gz.asc",
-            "digest": "sha256:8f180a87c99c58b01818dc8eae735f4424386458d71fad5256911f41a41dbc84",
-            "name": "designcraft-0.21.1-linux-aarch64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.tar.gz.asc",
+            "digest": "sha256:e7b8e4b25c3cc9a5f924e215e0f5a5480037ae2a6905ae6553fa1fe0d84f933e",
+            "name": "designcraft-0.22.0-linux-x86_64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-riscv64.deb",
-            "digest": "sha256:c2dc8f87e0a2cee43bace257c792986bf11595a9963aaf8360e8cc71467194cc",
-            "name": "designcraft-0.21.1-linux-riscv64.deb",
-            "size": 139743562
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg",
+            "digest": "sha256:46ad9c9826ec5915d4682d22b5add6dab96e34b4b1ae77bdaec2284412dd3443",
+            "name": "designcraft-0.22.0-macos-universal.dmg",
+            "size": 277520533
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-riscv64.deb.asc",
-            "digest": "sha256:d61527b0295c237a6f54dbccd9227454a27307c189d1618a58dd45c8baa3c0de",
-            "name": "designcraft-0.21.1-linux-riscv64.deb.asc",
-            "size": 228
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-arm64-portable.zip",
+            "digest": "sha256:81528edbc2f425605ef0cbc7510ccd61d2124070d945babf07712468d9294cf2",
+            "name": "designcraft-0.22.0-windows-arm64-portable.zip",
+            "size": 134165834
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-riscv64.rpm",
-            "digest": "sha256:0b8eee7191ff2920d281c26139d4e017e96b06ceb608b1a5b70d68531ffea093",
-            "name": "designcraft-0.21.1-linux-riscv64.rpm",
-            "size": 139231045
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-arm64.msi",
+            "digest": "sha256:9370b339a7d6291cbed7b675b42498513c23869b952763a3d6034f1cf58a0cfc",
+            "name": "designcraft-0.22.0-windows-arm64.msi",
+            "size": 103137280
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-riscv64.rpm.asc",
-            "digest": "sha256:a5af87033aa573482841a848f0378d2ebc091a7044ef8b36cad94d7bc280825f",
-            "name": "designcraft-0.21.1-linux-riscv64.rpm.asc",
-            "size": 228
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64-portable.zip",
+            "digest": "sha256:975b67734e1c8f681d31ee070811d30655d7443ece5dafa2598783af818c2b9c",
+            "name": "designcraft-0.22.0-windows-x64-portable.zip",
+            "size": 140102135
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-riscv64.tar.gz",
-            "digest": "sha256:280ec85a53fd6f71b727d1de5a52f6558ac66bb726520be872cbd22f4556cf4e",
-            "name": "designcraft-0.21.1-linux-riscv64.tar.gz",
-            "size": 138047713
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64.msi",
+            "digest": "sha256:f6d3c2f84b63fe16a543b4b8c93b7f2426d7037501a6e1d14f75c768586d177c",
+            "name": "designcraft-0.22.0-windows-x64.msi",
+            "size": 108568576
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-riscv64.tar.gz.asc",
-            "digest": "sha256:2327bd01b0f698bfadf2004d70d00fd8bd178212be93874e2654de5cc2825440",
-            "name": "designcraft-0.21.1-linux-riscv64.tar.gz.asc",
-            "size": 228
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-cli-0.22.0-macos-universal.zip",
+            "digest": "sha256:f960151bfabac87b6aa413a7ebe92722127db3c9ce2d02b2b6353627ef0e5680",
+            "name": "designcraft-cli-0.22.0-macos-universal.zip",
+            "size": 124500957
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.AppImage",
-            "digest": "sha256:bb08f639ca036da0d271aca1f1f4c9bd711415c4f7e085bc1bf42d7b1f6e0c03",
-            "name": "designcraft-0.21.1-linux-x86_64.AppImage",
-            "size": 130423288
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-web-0.22.0.zip",
+            "digest": "sha256:8c7359147ee37299e06c3b3a1bac14bdae28abe1f69f6c0a05522358959ddaa9",
+            "name": "designcraft-web-0.22.0.zip",
+            "size": 32451081
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.AppImage.asc",
-            "digest": "sha256:15b88a543278906db0a7b3086c99b5e286bd6cfe9c8eeaffdd8d4c5b1e326ce4",
-            "name": "designcraft-0.21.1-linux-x86_64.AppImage.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.AppImage.zsync",
-            "digest": "sha256:17135e86510b98c889eabc5246250d45f54b7f39640816681c996b064c2bff55",
-            "name": "designcraft-0.21.1-linux-x86_64.AppImage.zsync",
-            "size": 223146
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.AppImage.zsync.asc",
-            "digest": "sha256:64919d67f21b95d4996ca14e7f131e6520ceb8c258b59fb21e43f8ed92eede04",
-            "name": "designcraft-0.21.1-linux-x86_64.AppImage.zsync.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.deb",
-            "digest": "sha256:29e1d9656ac49b8e87ec0b675c89c1357b44657705e347d5e006a26f9ee6a2e6",
-            "name": "designcraft-0.21.1-linux-x86_64.deb",
-            "size": 140461238
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.deb.asc",
-            "digest": "sha256:baec60adfadd62adeeda623c24fcd4a0dc58cb9205be2ea78fb9f2b8fc093c19",
-            "name": "designcraft-0.21.1-linux-x86_64.deb.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.flatpak",
-            "digest": "sha256:3223d722c93ea2921965afc3507022a5ee214cd02464c451abe83757e03997e3",
-            "name": "designcraft-0.21.1-linux-x86_64.flatpak",
-            "size": 95252104
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.flatpak.asc",
-            "digest": "sha256:b1bf512ddeee3f8fd1cb6a168068b626fae7935bb9aca1d0cadb88deb1ea0fe5",
-            "name": "designcraft-0.21.1-linux-x86_64.flatpak.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.oci-manifest.json",
-            "digest": "sha256:d35762c366a89c7cac1f130644d8cb1656999a06baa7be578b877386bb1a4445",
-            "name": "designcraft-0.21.1-linux-x86_64.oci-manifest.json",
-            "size": 494
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.oci.sig",
-            "digest": "sha256:f71cfd0e26eddd7dd5e6d50c9694ad7182a1b27dc7ff2946f8d6ae8305343490",
-            "name": "designcraft-0.21.1-linux-x86_64.oci.sig",
-            "size": 388
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.pkg.tar.zst",
-            "digest": "sha256:4be739a87993ec20054e63677175f29538f8f5d537ef98bde4ddc2bdd253e1dd",
-            "name": "designcraft-0.21.1-linux-x86_64.pkg.tar.zst",
-            "size": 102183900
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.pkg.tar.zst.sig",
-            "digest": "sha256:b4c2fc0ff90387f615da2914aeafee8682896581ad4939ec88335746e710e896",
-            "name": "designcraft-0.21.1-linux-x86_64.pkg.tar.zst.sig",
-            "size": 119
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.rpm",
-            "digest": "sha256:ffd2e5a762e13ec513c75675a3f82ed9ec192512bcd82b18e47c5d7fd51d6ffe",
-            "name": "designcraft-0.21.1-linux-x86_64.rpm",
-            "size": 139664729
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.rpm.asc",
-            "digest": "sha256:e1cade2674cc5cc3123281deccbb6ce99f68df9c06c4fc954755856c153856b0",
-            "name": "designcraft-0.21.1-linux-x86_64.rpm.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.tar.gz",
-            "digest": "sha256:211e74b9f5cee5bfc3cdb46983d0bdb1fdbd09164bfd807f4ff70706935d40ae",
-            "name": "designcraft-0.21.1-linux-x86_64.tar.gz",
-            "size": 138474586
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.tar.gz.asc",
-            "digest": "sha256:b056b56d6c81908945edc1e44c8ff26249e2fbbbcf7e1a67ac94cfdc97a1596e",
-            "name": "designcraft-0.21.1-linux-x86_64.tar.gz.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-macos-universal.dmg",
-            "digest": "sha256:9964d13556c7e0f03abf6f4ab20bde8a9d6c9db744d4d3cc6c67753862064f00",
-            "name": "designcraft-0.21.1-macos-universal.dmg",
-            "size": 276940818
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-windows-arm64-portable.zip",
-            "digest": "sha256:2c34c6bbf8add24d6e5b63ab5e4ff2e27728d0a2d1bda44c907e62cdfeb70117",
-            "name": "designcraft-0.21.1-windows-arm64-portable.zip",
-            "size": 133833324
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-windows-arm64.msi",
-            "digest": "sha256:1eabf4ccee3e811fab391594cf45486e8cd22da16135348835f8ac22bf13ce9a",
-            "name": "designcraft-0.21.1-windows-arm64.msi",
-            "size": 102875136
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-windows-x64-portable.zip",
-            "digest": "sha256:f1eaa551ade4a5494a43fd6b63b5eb3762e89361533752ef2695c9a320bcaf74",
-            "name": "designcraft-0.21.1-windows-x64-portable.zip",
-            "size": 139618585
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-windows-x64.msi",
-            "digest": "sha256:204c0fdc89fcd101f550b2bbd4bcf22b775939fffb255e0c0be0dbff76a45676",
-            "name": "designcraft-0.21.1-windows-x64.msi",
-            "size": 108253184
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-cli-0.21.1-macos-universal.zip",
-            "digest": "sha256:8148a42e293ba9a83351568ad938410b8868495952679648f7018ad5cd245cf3",
-            "name": "designcraft-cli-0.21.1-macos-universal.zip",
-            "size": 124288184
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-web-0.21.1.zip",
-            "digest": "sha256:d6167008a1e8f1ca25558e00df096c49c02879e866e74c1e6e355e5305cf9e4e",
-            "name": "designcraft-web-0.21.1.zip",
-            "size": 32173938
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/release-signing-key.asc",
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/release-signing-key.asc",
             "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
             "name": "release-signing-key.asc",
             "size": 803
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/SHA256SUMS.txt",
-            "digest": "sha256:a493f8622ce422d48970c31aae30db580646d5d308824d0c0a70177490c5fd01",
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/SHA256SUMS.txt",
+            "digest": "sha256:39fb574756da35547a5482b36bea672fe3386930215f06c74f5b29bfc0660919",
             "name": "SHA256SUMS.txt",
             "size": 5170
           },
           {
-            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/SHA256SUMS.txt.asc",
-            "digest": "sha256:eaa1a1878b864ada7ea145a487bdd8da954be1e8f11fc29d233ab9f1bcfd348c",
+            "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/SHA256SUMS.txt.asc",
+            "digest": "sha256:0fe292336fdd155042560b94fcb587cace133df197981428d0390135504fc1d3",
             "name": "SHA256SUMS.txt.asc",
             "size": 228
           }
         ],
         "draft": false,
-        "name": "DesignCraft v0.21.1",
+        "name": "DesignCraft v0.22.0",
         "prerelease": false,
-        "tag_name": "v0.21.1"
+        "tag_name": "v0.22.0"
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"dc3ccd1fda2be73b1eff28c44ba1b1999eb36fa76b5fd2b8717e963a0cb0e48c\"",
+      "etag": "\"9cc598bbec59f84616d60a5ec21a7775c9bcb436aeaae84844863f2cd7a8f912\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-freebsd-aarch64.tar.gz",
+              "digest": "sha256:bd9256d847db2f747214ff93ebb5e26c4b844f2a6172d8bcc6570b49865edad9",
+              "name": "designcraft-0.22.0-freebsd-aarch64.tar.gz",
+              "size": 133183331
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-freebsd-x86_64.tar.gz",
+              "digest": "sha256:bd9692d658dbdd7d007d5f9668ff54068b5187080d4c8aca0ecbbc3870153601",
+              "name": "designcraft-0.22.0-freebsd-x86_64.tar.gz",
+              "size": 138408206
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage",
+              "digest": "sha256:edce6504ae81846c10c4a28533cde6539ff3484cf69fe767d011dad7835efbd9",
+              "name": "designcraft-0.22.0-linux-aarch64.AppImage",
+              "size": 125950472
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage.asc",
+              "digest": "sha256:1e8bf6842274baacdb515577aafd36ed783ebc1528a8fc3a923182a7d790bfb4",
+              "name": "designcraft-0.22.0-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:70903603715eddfdea7870d9ea2047b97adff7221565557af063de99abd6db66",
+              "name": "designcraft-0.22.0-linux-aarch64.AppImage.zsync",
+              "size": 215504
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:aab32a7ffc2437afec3442eaab0deb841fdae16487d8d08cdc1e81a88315c131",
+              "name": "designcraft-0.22.0-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.deb",
+              "digest": "sha256:535fe2484454c603fd45c8a29a4cbbd2f1a5a843e895a55bbc6bd9019ded4da8",
+              "name": "designcraft-0.22.0-linux-aarch64.deb",
+              "size": 136963414
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.deb.asc",
+              "digest": "sha256:d5046175eed4bd2f21b083bd8e0b6949cda02e052add2b26a6e1060d69310704",
+              "name": "designcraft-0.22.0-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.flatpak",
+              "digest": "sha256:95e9538e11138f40cbe909a1f7173e7a1b42672ec3553e68e3bd4761e94527cc",
+              "name": "designcraft-0.22.0-linux-aarch64.flatpak",
+              "size": 90027856
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.flatpak.asc",
+              "digest": "sha256:4600a279a7c51b8103e7ab8dbceda85d368b88417c898c95272d2153c1d76769",
+              "name": "designcraft-0.22.0-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:82d920791c01fb29d071a7d57806c2c4e430dccd743d4b0a8e01654b6b72bfcf",
+              "name": "designcraft-0.22.0-linux-aarch64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.oci.sig",
+              "digest": "sha256:b54611bf2cc2c9374340ce5afd1634cef5fe4329dd6980262c77dce90c68b91b",
+              "name": "designcraft-0.22.0-linux-aarch64.oci.sig",
+              "size": 383
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:affde1531e15d84cc478450551526d83be385908caf99164b70dfcd1281d00f3",
+              "name": "designcraft-0.22.0-linux-aarch64.pkg.tar.zst",
+              "size": 99194729
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:9302a3230288b70c5f3a2a50235a10ee0a4667007422ab50982ca52d0c60470a",
+              "name": "designcraft-0.22.0-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.rpm",
+              "digest": "sha256:17637abbd3650203494035d10cf6a5eba1a3c7fa4ce42fcd6377b3bd958cbfe5",
+              "name": "designcraft-0.22.0-linux-aarch64.rpm",
+              "size": 135993045
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.rpm.asc",
+              "digest": "sha256:3c16e31fb4e4e73b508e33a5824493025ddf6e3dd65ba6a8d642d40d6b980920",
+              "name": "designcraft-0.22.0-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.tar.gz",
+              "digest": "sha256:a560d4197e153dbcccc2ed69ac448db7f54a2f615aa31ef0ae4a5b2ce9b03a04",
+              "name": "designcraft-0.22.0-linux-aarch64.tar.gz",
+              "size": 133719163
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:d6a6b2e2cc0ccd150cdcc89fdc88058056f1529155203cb6accc883083926785",
+              "name": "designcraft-0.22.0-linux-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.deb",
+              "digest": "sha256:eaa8962e240aa780c7e4ca21d0f7671bb0353d241b56e78609b7c9b45fe905a9",
+              "name": "designcraft-0.22.0-linux-riscv64.deb",
+              "size": 140013838
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.deb.asc",
+              "digest": "sha256:6ddd0c6cbc2eb1be8c900b4d8d2582821092e5cca3b9f4592d64c5a790e3e292",
+              "name": "designcraft-0.22.0-linux-riscv64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.rpm",
+              "digest": "sha256:4a87d2ed4fc3f7ff0fa6df2c7cfb30a97bba5bf2c277eed1c840f0d83f2c88a4",
+              "name": "designcraft-0.22.0-linux-riscv64.rpm",
+              "size": 139518724
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.rpm.asc",
+              "digest": "sha256:7c18095fc5037527f654d3ff4f317f758cb166ebf8c9cef90d922568ec4d9ebb",
+              "name": "designcraft-0.22.0-linux-riscv64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.tar.gz",
+              "digest": "sha256:c17854d1f7e5d9212accdae9e6f9405cbec118f1394fcaf77604af9648b42a3b",
+              "name": "designcraft-0.22.0-linux-riscv64.tar.gz",
+              "size": 138310352
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:1c4214c601a2ad0affcc93809613469fd670adeb526c3a38d843ac94b0021093",
+              "name": "designcraft-0.22.0-linux-riscv64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage",
+              "digest": "sha256:f848d467e462c408dcab166d70f4c1b4a847cc0d2975e593441f03d752a7efa4",
+              "name": "designcraft-0.22.0-linux-x86_64.AppImage",
+              "size": 130800120
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage.asc",
+              "digest": "sha256:46048b2aaa183a909b689cb24bea7bc3f9b91aea46cdf6f0a699e26e6bf8f19d",
+              "name": "designcraft-0.22.0-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:7a139132b5a57ac6815be3e15030c01c88a2e9cd5ba4a5a5f57c6cf2ea219224",
+              "name": "designcraft-0.22.0-linux-x86_64.AppImage.zsync",
+              "size": 223790
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:2172b90895292c157806f123971226c624dd139b593d9638f3995773424d6221",
+              "name": "designcraft-0.22.0-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.deb",
+              "digest": "sha256:f8f15868641670ca866fa065e2d414d50b9d9c452ddea4ac2a892043c242d4c7",
+              "name": "designcraft-0.22.0-linux-x86_64.deb",
+              "size": 140833028
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.deb.asc",
+              "digest": "sha256:ec916ad911b322f7937ce29fe751b39edb4f7df066be44c2771923246751d00e",
+              "name": "designcraft-0.22.0-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.flatpak",
+              "digest": "sha256:aa7cbaa959f03d619679ced45266c9f1615088f866a038ea217f2b70e391ef58",
+              "name": "designcraft-0.22.0-linux-x86_64.flatpak",
+              "size": 95840040
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.flatpak.asc",
+              "digest": "sha256:670b0b21fc5d5732196595588a23048fa641948aec68f7bf5cbb807addbbfa83",
+              "name": "designcraft-0.22.0-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:f95d2db8624e2d071d8e2449c8172b027c58b3b9061d84fdf3cfd8895878c486",
+              "name": "designcraft-0.22.0-linux-x86_64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.oci.sig",
+              "digest": "sha256:975574938ce5264ebc700c2c33c691095b11b0de2ee0c45caf92f7941b1ecbe6",
+              "name": "designcraft-0.22.0-linux-x86_64.oci.sig",
+              "size": 378
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:f8c411aeceb168de3b4a4c70250ab41acb179675fa562ea6a6c752f19fa430e0",
+              "name": "designcraft-0.22.0-linux-x86_64.pkg.tar.zst",
+              "size": 102482040
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:48790a855a689d190d722647e87a1aa6c8efe6771e237b3007ee3e771cb39c8e",
+              "name": "designcraft-0.22.0-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.rpm",
+              "digest": "sha256:9024f97743922f747bd0a422551eddaaf4a8ac062c6044e0dae50c2d311c4239",
+              "name": "designcraft-0.22.0-linux-x86_64.rpm",
+              "size": 140027940
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.rpm.asc",
+              "digest": "sha256:0a0442212ccc03d88c7b68157bf87e238ee0fb0b7b513cf8ff83674cfc881006",
+              "name": "designcraft-0.22.0-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.tar.gz",
+              "digest": "sha256:cef3956cbbd4df1087bc845200e59e5c478666a40b1829d4b96592e007fd9ba6",
+              "name": "designcraft-0.22.0-linux-x86_64.tar.gz",
+              "size": 138845703
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:e7b8e4b25c3cc9a5f924e215e0f5a5480037ae2a6905ae6553fa1fe0d84f933e",
+              "name": "designcraft-0.22.0-linux-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg",
+              "digest": "sha256:46ad9c9826ec5915d4682d22b5add6dab96e34b4b1ae77bdaec2284412dd3443",
+              "name": "designcraft-0.22.0-macos-universal.dmg",
+              "size": 277520533
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-arm64-portable.zip",
+              "digest": "sha256:81528edbc2f425605ef0cbc7510ccd61d2124070d945babf07712468d9294cf2",
+              "name": "designcraft-0.22.0-windows-arm64-portable.zip",
+              "size": 134165834
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-arm64.msi",
+              "digest": "sha256:9370b339a7d6291cbed7b675b42498513c23869b952763a3d6034f1cf58a0cfc",
+              "name": "designcraft-0.22.0-windows-arm64.msi",
+              "size": 103137280
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64-portable.zip",
+              "digest": "sha256:975b67734e1c8f681d31ee070811d30655d7443ece5dafa2598783af818c2b9c",
+              "name": "designcraft-0.22.0-windows-x64-portable.zip",
+              "size": 140102135
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64.msi",
+              "digest": "sha256:f6d3c2f84b63fe16a543b4b8c93b7f2426d7037501a6e1d14f75c768586d177c",
+              "name": "designcraft-0.22.0-windows-x64.msi",
+              "size": 108568576
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-cli-0.22.0-macos-universal.zip",
+              "digest": "sha256:f960151bfabac87b6aa413a7ebe92722127db3c9ce2d02b2b6353627ef0e5680",
+              "name": "designcraft-cli-0.22.0-macos-universal.zip",
+              "size": 124500957
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-web-0.22.0.zip",
+              "digest": "sha256:8c7359147ee37299e06c3b3a1bac14bdae28abe1f69f6c0a05522358959ddaa9",
+              "name": "designcraft-web-0.22.0.zip",
+              "size": 32451081
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
+              "name": "release-signing-key.asc",
+              "size": 803
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/SHA256SUMS.txt",
+              "digest": "sha256:39fb574756da35547a5482b36bea672fe3386930215f06c74f5b29bfc0660919",
+              "name": "SHA256SUMS.txt",
+              "size": 5170
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/SHA256SUMS.txt.asc",
+              "digest": "sha256:0fe292336fdd155042560b94fcb587cace133df197981428d0390135504fc1d3",
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228
+            }
+          ],
+          "draft": false,
+          "name": "DesignCraft v0.22.0",
+          "prerelease": false,
+          "tag_name": "v0.22.0"
+        },
         {
           "assets": [
             {
@@ -84021,7 +84637,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"c7515f9a9adb3f60172004bb241df906bcf26064b2ca1bdc2fcf5e51d33c4cfc\"",
+      "etag": "\"9072bb97d972f5aee4184f74aa4b9766533a48580e2be5ac80e8fdb1df18d75f\"",
       "body": {
         "assets": [
           {
@@ -84332,7 +84948,7 @@
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"b7e84c2ed7a3dea7bd5181794f7c4a7e45a15b4790aa3da24f8a152594ed7223\"",
+      "etag": "\"abe505cfa17b06bbda0f6b8e9aa20686fc8feb685ad2f4ceca2226ab49685ec0\"",
       "body": [
         {
           "assets": [
@@ -89735,7 +90351,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"a5b17d3f1e204a99edce4ee9a6e039e1db0cbc110b399e04fc5bcc142fe7f2de\"",
+      "etag": "\"10cdde560ee763651e1dea676b8edb3aab9a1736157e221343d068993862d134\"",
       "body": {
         "assets": [
           {
@@ -90070,7 +90686,7 @@
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"57aae8a2acf5ab2ea253328f3a7fcd78a847170bc0c5a09a09efd4c1ddcb7092\"",
+      "etag": "\"4321059d13d3a8bd92e0dc4ae8b88d5759762f6825d716cb18d83b9c684ee022\"",
       "body": [
         {
           "assets": [
@@ -94461,7 +95077,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"a80c80c68dee686a47936aeaa086282730aadf9006b25a87955e7abead5f9aa7\"",
+      "etag": "\"a649a1adb5f090900e2a7236a1124cafe1da20fb6ffe20c9f3c946f1c33bd986\"",
       "body": {
         "assets": [
           {
@@ -94772,7 +95388,7 @@
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"77f1052f5614f5620635f3a370cf50d54a9c4a899ade084a34d5392cd76c9784\"",
+      "etag": "\"ee84a3ddf59dc890240a883f556a9d8d1d13301365de1953164a0760a7e696f1\"",
       "body": [
         {
           "assets": [
@@ -99163,7 +99779,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"bbce7cfc9f4a79e9eb3a3f54e7d8a7eff7af832f4c007c8db7f53de957d3361d\"",
+      "etag": "\"d6f25594c2446ec84959dd3825a6cc9e1c604be7b6278c263ae474d95c64f2b1\"",
       "body": {
         "assets": [
           {
@@ -99474,7 +100090,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"44adf31e8e607be4d1d008e28f90431be0233c61ede85b28d2df9b20dc6e2b87\"",
+      "etag": "\"83d50a92bb07f32f11eb6ff6498a8fb7a670646e19a5721d36ece8f5408dd040\"",
       "body": [
         {
           "assets": [
@@ -103665,7 +104281,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"c4e028262d1014fb9c45d3bc7d4f605a023b0b9be4b5a79d3b89c30454a7a68e\"",
+      "etag": "\"51e3139f7f204991715b616d9c7cccaf8fc8230960a8105d75a0d02d683b67b4\"",
       "body": {
         "assets": [
           {
@@ -103976,7 +104592,7 @@
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"e1118803216d6f0eef8459aa9a7838ff5c565c6f9619e8f0abf08677fbc3a9b2\"",
+      "etag": "\"174084cdb85ffad6e184d6dc31db28f70190f46eea3c9666543a28f285016681\"",
       "body": [
         {
           "assets": [
@@ -108475,7 +109091,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"1f5319b898ea49bafb66baa6434cbb01723d94037c5d1586b503f2417bb6139a\"",
+      "etag": "\"2670e89858870a16fea9b633f8e4f763df7991c7f08a3601a32ed80c9d2f24a0\"",
       "body": {
         "assets": [
           {
@@ -108786,7 +109402,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"3270e22a54aa63e4331e55845ff349c08f080f143ccb7d8f9846c8937910004d\"",
+      "etag": "\"9c873c9bf790cb78d9d66c2d9d8811210a0a5ff4d53380e38f2287ceebea790d\"",
       "body": [
         {
           "assets": [
@@ -110901,7 +111517,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"cdaf2416b0e0257b2bda6f2466cae86a80f3ae71622857c78c6e3a8c13ba9f2a\"",
+      "etag": "\"697085abfee0656978b4cdb958e9ab8441490e2c77a5b9c9d0d75cdf9bc81b32\"",
       "body": {
         "assets": [
           {
@@ -111236,7 +111852,7 @@
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"81bc81787b16cf434138caa77faf6c199d6e3df8722076f8c54ce9918ea655f9\"",
+      "etag": "\"68c61a7c5084d29148e75a3dc9815a85d4bddf3e692ad9a88a5c36eb806dbad1\"",
       "body": [
         {
           "assets": [
@@ -116597,7 +117213,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"949680284c5c841284df704e8ac1f7679b90334fab0d38e2cd7b1cc44807d233\"",
+      "etag": "\"78c31a96e2826ff13bfb419d31d0b852c707454fc54cae2cdf873bf903ce23bf\"",
       "body": {
         "assets": [
           {
@@ -116920,7 +117536,7 @@
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"b271981894369afaefb823edc4106f1fea077c56edcfc10b290c70037bfe1912\"",
+      "etag": "\"2b8f84c3046b5196944c92280df4efb4365af63f3dabc0b605a752ad24825bbc\"",
       "body": [
         {
           "assets": [
@@ -122533,7 +123149,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"6a97df8bfe1e16632800869805b0ba08582dda32b16486f64bb805f7221ed90a\"",
+      "etag": "\"2ac9af16b09ef76e6a8f91101fed565860463aa81324db8b17c834fa0778d0c4\"",
       "body": {
         "assets": [
           {
@@ -122844,7 +123460,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"01db966c7e04a487f08376c95ee4eb9d4baa3852bd9b27c180258fef5c8d0595\"",
+      "etag": "\"6b19b3879d941baa9c2c955dbcff4bde7c5d0c3590010cae46725813872f34e8\"",
       "body": [
         {
           "assets": [
@@ -126825,7 +127441,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"35b5d53c7472ed22f82c254ebb0844a52956ed16e846382e6b75f4b09dd96e19\"",
+      "etag": "\"d44ebe8afd9e34aeff15c24befc32fa863e3fbb09a4bcbdc18bfa9e57b33a2f5\"",
       "body": {
         "assets": [
           {
@@ -127136,7 +127752,7 @@
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"a086e0957a556ef58b0f2d71f37d30f311bd1c24d141111c556e20fb362b989a\"",
+      "etag": "\"c1dcf4647bdcd3f2195f5a1bf5749ee36acc7a4d0fdaac395ee90b0beb2b8f42\"",
       "body": [
         {
           "assets": [
@@ -129453,7 +130069,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"e125ad46545d28b5a4d94347fa087db60ce4374fb880f55f209e8cffb133881e\"",
+      "etag": "\"8aad38eddebe2317fff2b4f344510381d8d1ad3bfb64ff2bbf14366881ee330f\"",
       "body": {
         "assets": [
           {
@@ -129764,7 +130380,7 @@
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"2c58f4b3bfbf635be87d93e06ed00a759a08aa7767b8c5adaea3046d143597a7\"",
+      "etag": "\"ad928c7a854beea7f7d496af1b2ee73c3c0e20d9227935e9f7c96116687e2860\"",
       "body": [
         {
           "assets": [
@@ -134745,7 +135361,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"7b347428a57aa355371698fc3f32dcddf0a51f87aed4cf0e6474c8d0d4a86eb3\"",
+      "etag": "\"4c15a55e074d55290bb2aafb0d8f83510912c7ee0517e0c2a30b90a62227710c\"",
       "body": {
         "assets": [
           {
@@ -135056,7 +135672,7 @@
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"b3bc1f47c2475cf920191fac463e0f88762dc7a87728b37ea4f2ace991fbacb8\"",
+      "etag": "\"9a7e34029631ac29d62661c1f174fca37340a5d6a41399f33f4285aec97faa9a\"",
       "body": [
         {
           "assets": [
