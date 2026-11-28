@@ -18046,6 +18046,62 @@
         "inspector_version": 1
       },
       "used": 1795901212
+    },
+    {
+      "repository": "storytold/cadcraft",
+      "evidence": {
+        "tag": "v0.21.0",
+        "asset_name": "cadcraft-0.21.0-windows-arm64.msi",
+        "digest": "sha256:c0625193b0268274a2c6c4583ce9ec8afcb54413a61c302e7b0bbe9b519d6a3d",
+        "size": 66772992,
+        "os": "windows",
+        "architecture": "arm64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1795903026
+    },
+    {
+      "repository": "storytold/cadcraft",
+      "evidence": {
+        "tag": "v0.21.0",
+        "asset_name": "cadcraft-0.21.0-windows-x64.msi",
+        "digest": "sha256:164177a89e6237b848aaf0a10064b33b2f14a28dca6a9ffb277bb7aaa8792d92",
+        "size": 71856128,
+        "os": "windows",
+        "architecture": "x64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1795903027
+    },
+    {
+      "repository": "storytold/lightcraft",
+      "evidence": {
+        "tag": "v0.22.0",
+        "asset_name": "lightcraft-0.22.0-windows-arm64.msi",
+        "digest": "sha256:7bcd0ea63b5b57cc196803e5048fac4185bf5bd5df181be7b527dc5929623b44",
+        "size": 103284736,
+        "os": "windows",
+        "architecture": "arm64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1795903027
+    },
+    {
+      "repository": "storytold/lightcraft",
+      "evidence": {
+        "tag": "v0.22.0",
+        "asset_name": "lightcraft-0.22.0-windows-x64.msi",
+        "digest": "sha256:4b5aac051e096b1fd61951ab193b9223f3699cccc9f4d024bb8af8ee691effff",
+        "size": 108363776,
+        "os": "windows",
+        "architecture": "x64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1795903028
     }
   ],
   "attempts": {
@@ -18121,6 +18177,8 @@
     "storytold/cadcraft:v0.20.0:cadcraft-0.20.0-windows-x64.msi:sha256:14101fe317298afda535bab21cbfbf8e4e62a73f0a75af20f5aebf29bca1b1ea": 1794416315,
     "storytold/cadcraft:v0.20.1:cadcraft-0.20.1-windows-arm64.msi:sha256:57f63a97d952eae240a2633926e53aaa135d67dd0c0ddf846a9785490aa5b471": 1794444848,
     "storytold/cadcraft:v0.20.1:cadcraft-0.20.1-windows-x64.msi:sha256:a2a179eba42b72f77eb0714fbf5570470a173fb913bc7443dabd536c0f08253c": 1794444848,
+    "storytold/cadcraft:v0.21.0:cadcraft-0.21.0-windows-arm64.msi:sha256:c0625193b0268274a2c6c4583ce9ec8afcb54413a61c302e7b0bbe9b519d6a3d": 1795903025,
+    "storytold/cadcraft:v0.21.0:cadcraft-0.21.0-windows-x64.msi:sha256:164177a89e6237b848aaf0a10064b33b2f14a28dca6a9ffb277bb7aaa8792d92": 1795903026,
     "storytold/cadcraft:v0.3.0:cadcraft-0.3.0-windows-arm64.msi:sha256:246eb1d5f7c1884e268fcaef299c42baeffc2cd9972d88991c4486458d8c89a3": 1793539859,
     "storytold/cadcraft:v0.3.0:cadcraft-0.3.0-windows-x64.msi:sha256:c89c35736a36358617d687ebb356c4d9231937c3b322fc524d2737ea425c0973": 1793536089,
     "storytold/cadcraft:v0.3.0:cadcraft-0.3.0-windows-x86.msi:sha256:92db2365544308e54d5ac843030c88d0da0375790c054904cbfc3a4fbc945d14": 1793536089,
@@ -18560,6 +18618,8 @@
     "storytold/lightcraft:v0.21.0:lightcraft-0.21.0-windows-x64.msi:sha256:e900ac8e70b2212c71b85190e4e1f75111e48c4f776b28d93963eac5c807d7ef": 1794433291,
     "storytold/lightcraft:v0.21.1:lightcraft-0.21.1-windows-arm64.msi:sha256:0b5ffa35171b8433af7d9112b2e1be7e87996b8e4222eb10859541f336061459": 1794460618,
     "storytold/lightcraft:v0.21.1:lightcraft-0.21.1-windows-x64.msi:sha256:16b8f4e12c93120b2db5a5f567798d1d1f33e2f55ddee901f1c8c0f072558a25": 1794460619,
+    "storytold/lightcraft:v0.22.0:lightcraft-0.22.0-windows-arm64.msi:sha256:7bcd0ea63b5b57cc196803e5048fac4185bf5bd5df181be7b527dc5929623b44": 1795903027,
+    "storytold/lightcraft:v0.22.0:lightcraft-0.22.0-windows-x64.msi:sha256:4b5aac051e096b1fd61951ab193b9223f3699cccc9f4d024bb8af8ee691effff": 1795903027,
     "storytold/lightcraft:v0.4.0:lightcraft-0.4.0-windows-arm64.msi:sha256:d2b4c72014cbf75bfb5e832c42c8903f61c739e91792fc523b188102ae0c7e5b": 1793539942,
     "storytold/lightcraft:v0.4.0:lightcraft-0.4.0-windows-x64.msi:sha256:7b404524fefd87f109f5f59ea21208bfa62f2437726cf578be4e448526762103": 1793536455,
     "storytold/lightcraft:v0.4.0:lightcraft-0.4.0-windows-x86.msi:sha256:576586742ff44e4fc629062ef404e9697db803d41e2d3fe56b9357397521f7a8": 1793536456,

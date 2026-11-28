@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1795901189,
+      "checked_at": 1795903008,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1795901190,
+      "checked_at": 1795903009,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,9 +2350,317 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1795901191,
-      "latest_tag": "v0.20.1",
+      "checked_at": 1795903009,
+      "latest_tag": "v0.21.0",
       "releases": [
+        {
+          "tag_name": "v0.21.0",
+          "name": "CADCraft v0.21.0",
+          "draft": false,
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "cadcraft-0.21.0-freebsd-aarch64.tar.gz",
+              "size": 77890765,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-freebsd-aarch64.tar.gz",
+              "digest": "sha256:723b03f6e6847bacc1af02b2363901b5f2ab2d1bbdf9f1267ae32f58f21590e4"
+            },
+            {
+              "name": "cadcraft-0.21.0-freebsd-x86_64.tar.gz",
+              "size": 91123405,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-freebsd-x86_64.tar.gz",
+              "digest": "sha256:9969c2fda8ee9624fec44362af61dfb50d16e52de0c57f607bb28c6f7005b387"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.AppImage",
+              "size": 81693192,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.AppImage",
+              "digest": "sha256:12c8971398bc005475dd618bd87cba99dad4f78cb90c694325d52efa3b7613df"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.AppImage.asc",
+              "digest": "sha256:07000c939aa9a80c1e909aac2d000f55e5b6f0e813c8d22cad770cc3a3684720"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.AppImage.zsync",
+              "size": 279477,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:1b6056968be801729fe722618aec97d0f3721631fd4f53cff7d603d40e27b9de"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:b560285d9660a3d5ae043c292ef8a1e97aca03200807a75d570fe60eefef9882"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.deb",
+              "size": 89870014,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.deb",
+              "digest": "sha256:94bcf265c5276c7032f5b459008463e8c53e7df9e233c032b9c6d932c105d09f"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.deb.asc",
+              "digest": "sha256:121816b8fe4b7167f2377c761a54a92d9aa9899408beb0f686f2bf88a26a802a"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.flatpak",
+              "size": 58858776,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.flatpak",
+              "digest": "sha256:a164e83b57d394d86a9216899d356c828732ef54e78d22c3af002c53d03885c6"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.flatpak.asc",
+              "digest": "sha256:eda66709683d80d56195c3338af84c1215a374a5d2ad875f6808e23572ab0e5d"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.oci-manifest.json",
+              "size": 493,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:dba53126e719ff4c37b4e8cbd3044ce0462f898949452feb0d69b2b7c12d1c1d"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.oci.sig",
+              "size": 382,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.oci.sig",
+              "digest": "sha256:340fa362b2ebbb199b3542b0537a259804f2400bcb603bed84a43949a7ac1f2a"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.pkg.tar.zst",
+              "size": 65246542,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:8525d3c3bab309d6c73e82e96b5a32e2f454f54726d1c945716417600e7fbdf9"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:6225d296956090f47d6a9e1564da47b38a0847d8b3abf16d492b8ec508fd6e3d"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.rpm",
+              "size": 89139646,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.rpm",
+              "digest": "sha256:fda047d7073965a8138c10cbe39901fbaea073c1eeb623962c0c5eee2e44e8dc"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.rpm.asc",
+              "digest": "sha256:f0393409e780c4c9be4622c632c68dd91676fff8314a6b663e8b03e09f2b0a81"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.tar.gz",
+              "size": 87206344,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.tar.gz",
+              "digest": "sha256:30bef41575004048383aaa0c41009aadc2413dc34ae816d288262d5fb3a515f7"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-aarch64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:2b66f25694aabc5f0b7769173bcef8ee6a5cfbb6ffdf45f829b5734736d866f5"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-riscv64.deb",
+              "size": 91063776,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.deb",
+              "digest": "sha256:e11e810b99876510ef71e63ba818f2500219421322dd6ad9267d3a8331a0b57c"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-riscv64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.deb.asc",
+              "digest": "sha256:a5818d19ac4a7f85ec110a6b7e23ee8d5ff11352fb6bdd4a800aaba236652232"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-riscv64.rpm",
+              "size": 90761564,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.rpm",
+              "digest": "sha256:5abaa12a4ddce24be218e99ce8b053a8bab8793eaea38c6e85fbbfcb68e487d9"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-riscv64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.rpm.asc",
+              "digest": "sha256:3e278e3b540fdb380e9e6cd404c2e4e2ae4ede8cd07b3c35f8d58f05c4534967"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-riscv64.tar.gz",
+              "size": 89716874,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.tar.gz",
+              "digest": "sha256:2f82b77773a9178fff3ef5638b6213d3dd1e4505647ae34fb23469997f81b519"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-riscv64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:71300293ef1fe219841b52c52631607f7885a523b2b5c8c2ceeefb25c5e841ad"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.AppImage",
+              "size": 85723640,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.AppImage",
+              "digest": "sha256:ff4123478f18e5a7e9d0678c1dd9131ede72868f2bfd4201e09b89be9c5c75ee"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.AppImage.asc",
+              "digest": "sha256:85e2a260ee120f7846893577f56f932e60097f2f92579bf3cb988088cbe3c864"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.AppImage.zsync",
+              "size": 293251,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:75c73858dacd211ada6555f88f42d139b26db5a2c70afb719549786c66e3f2f5"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:8582b93506d8ca0178e3dc0816351dda57882da96013f2d1999804c63db44667"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.deb",
+              "size": 92923668,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.deb",
+              "digest": "sha256:642805540e9ba9bc92aea901e7020c0f30e0843752327f41af160c5dc79b1eba"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.deb.asc",
+              "digest": "sha256:40ab123d4e099398c45481b5feef502653bbae78abe91a1d43c43b54e8f966bf"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.flatpak",
+              "size": 63591136,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.flatpak",
+              "digest": "sha256:2444dcf35c8cc440d8723758d87932648e2d5e59948f55908710eed9bf668f3a"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.flatpak.asc",
+              "digest": "sha256:4296976dae944c61eb10edd7242d213bbf78c5bbd6573d99ee1113056506b92d"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.oci-manifest.json",
+              "size": 493,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:bc1d7992cd10cb60be10c9d7afef272a6cbf5d29694d508b9f61c4ca7f5ac26d"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.oci.sig",
+              "size": 382,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.oci.sig",
+              "digest": "sha256:46bf223130a2812c2b30e540d3079b6b8e6df858c3bbd47688278b12973eca42"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.pkg.tar.zst",
+              "size": 67992448,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:d28ab99e7638c69ea904388baf96ae6efba870ad52408c237f69d8c7366d775d"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:87423d25c6b40c49bd9ad9d1d9a16200e4bba9903a188070aa02601d3d8b355b"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.rpm",
+              "size": 92358763,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.rpm",
+              "digest": "sha256:7d6298e710ff6f3a42f7930fdb21fa3bcc44430a595bef1b30f477bbf7e913e1"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.rpm.asc",
+              "digest": "sha256:13a46837bbaa5126ba18f9b82efd47d0ce45e3ba7211103206fd75247f48cf00"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.tar.gz",
+              "size": 91398806,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.tar.gz",
+              "digest": "sha256:b636a7e7e5a417f3f3425167013b848a9829b961f21372603654a5523524dff4"
+            },
+            {
+              "name": "cadcraft-0.21.0-linux-x86_64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:ffd65ee1daaeeab1de83e03da92f71243b69c74acc4bb51ff87690b35a275700"
+            },
+            {
+              "name": "cadcraft-0.21.0-macos-universal.dmg",
+              "size": 109605795,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-macos-universal.dmg",
+              "digest": "sha256:e5b64321393ae4d2dd3a24c320e57b7d8d4977c0b1b7ec627ee11a4308019c1c"
+            },
+            {
+              "name": "cadcraft-0.21.0-windows-arm64-portable.zip",
+              "size": 86178161,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-arm64-portable.zip",
+              "digest": "sha256:54dc4c247cf8ea7dbccdbd5c454bd699a053961bcc6f9a5bad4de9f9a8a2ce6a"
+            },
+            {
+              "name": "cadcraft-0.21.0-windows-arm64.msi",
+              "size": 66772992,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-arm64.msi",
+              "digest": "sha256:c0625193b0268274a2c6c4583ce9ec8afcb54413a61c302e7b0bbe9b519d6a3d"
+            },
+            {
+              "name": "cadcraft-0.21.0-windows-x64-portable.zip",
+              "size": 91111794,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64-portable.zip",
+              "digest": "sha256:643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2"
+            },
+            {
+              "name": "cadcraft-0.21.0-windows-x64.msi",
+              "size": 71856128,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64.msi",
+              "digest": "sha256:164177a89e6237b848aaf0a10064b33b2f14a28dca6a9ffb277bb7aaa8792d92"
+            },
+            {
+              "name": "cadcraft-cli-0.21.0-macos-universal.zip",
+              "size": 71861325,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-cli-0.21.0-macos-universal.zip",
+              "digest": "sha256:18419d96cc384c04c1939c35e3e73fd1958f195440a36d67004469122ff4b202"
+            },
+            {
+              "name": "cadcraft-web-0.21.0.zip",
+              "size": 17897992,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-web-0.21.0.zip",
+              "digest": "sha256:196dcb94489b088079790378ee331765d7abf4738da262563ceb08019b408ee3"
+            },
+            {
+              "name": "release-signing-key.asc",
+              "size": 803,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 5029,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/SHA256SUMS.txt",
+              "digest": "sha256:04934884158b3a9fa2672bce9d208057522d9ad1aa2e5d9ccddd3f080a5e7801"
+            },
+            {
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/SHA256SUMS.txt.asc",
+              "digest": "sha256:75b21e4ce9dd1263dbf8671a7ab72acc1592fbfe719a19c3d863b9e6c5d52d96"
+            }
+          ]
+        },
         {
           "tag_name": "v0.20.1",
           "name": "CADCraft v0.20.1",
@@ -6405,7 +6713,7 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1795901192,
+      "checked_at": 1795903010,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -10894,7 +11202,7 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1795901193,
+      "checked_at": 1795903012,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -16071,7 +16379,7 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1795901194,
+      "checked_at": 1795903012,
       "latest_tag": "v0.25.1",
       "releases": [
         {
@@ -21432,7 +21740,7 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1795901195,
+      "checked_at": 1795903013,
       "latest_tag": "v0.18.1",
       "releases": [
         {
@@ -25781,7 +26089,7 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1795901196,
+      "checked_at": 1795903014,
       "latest_tag": "v0.20.1",
       "releases": [
         {
@@ -30130,7 +30438,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1795901197,
+      "checked_at": 1795903015,
       "latest_tag": "v0.19.1",
       "releases": [
         {
@@ -34191,9 +34499,317 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1795901198,
-      "latest_tag": "v0.21.1",
+      "checked_at": 1795903016,
+      "latest_tag": "v0.22.0",
       "releases": [
+        {
+          "tag_name": "v0.22.0",
+          "name": "LightCraft v0.22.0",
+          "draft": false,
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "lightcraft-0.22.0-freebsd-aarch64.tar.gz",
+              "size": 124995752,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-freebsd-aarch64.tar.gz",
+              "digest": "sha256:019f92355a78cbad06c6d55433e74ae274182b6052fd34274b605a7a9997e551"
+            },
+            {
+              "name": "lightcraft-0.22.0-freebsd-x86_64.tar.gz",
+              "size": 132109230,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-freebsd-x86_64.tar.gz",
+              "digest": "sha256:61048f2b93372b86949654ca37d56f4ccfb28b44aa873649a75275aea7b3645c"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.AppImage",
+              "size": 119040520,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.AppImage",
+              "digest": "sha256:c2b0249c4923b0b0c9ad7d5d102cff13c9e6690c749b62d96709a28de145744f"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.AppImage.asc",
+              "digest": "sha256:67712763aec5a01e116d866dcce23ae81ddb5d8c83a1b58fc045e08db89546ba"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.AppImage.zsync",
+              "size": 203693,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:bbd91d7745c8e94cfa63af09e45c615dfb0786b593d265a1876d6cf01b3b2894"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:337e199559a033fdbdf6dcf2cdb9e5d216545c31b0deb4a1ab67ab88888d47ae"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.deb",
+              "size": 129596882,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.deb",
+              "digest": "sha256:f82c9c997154f8b5d34b86996e26c2bc11dec08a7204952a72c547ea17cae266"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.deb.asc",
+              "digest": "sha256:78336a0ba1c2ed31e4bb26ed243f5a99aeeb15caa9b3d8cbb412bc24ea98e214"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.flatpak",
+              "size": 88287656,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.flatpak",
+              "digest": "sha256:ef4d208188f1882eeca627ba7f5119a7284de481cabc5532d1b335d71bd37356"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.flatpak.asc",
+              "digest": "sha256:71ab89c38dcef4b3c317cba15d4e44795175ece0c8052dc6d42e95acc9f48fe1"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:da43b3dad8f3e88514e0e387943fb20488cae273759b2ec552fb1dc920be8c18"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.oci.sig",
+              "size": 389,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.oci.sig",
+              "digest": "sha256:e40d8c19d797075e6c233ffe12a2847c9f7a8ce7f54e656c8e0ac98b00f1afbc"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.pkg.tar.zst",
+              "size": 98048366,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:de81b27d30fd82c178b674b06f7b52fe343f0f404d97f3ef9697f8062d37cd98"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:dbd2d9ecec22bddc9a95e6a84658155cc0557def7349c71d46835a894b6d4067"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.rpm",
+              "size": 128663664,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.rpm",
+              "digest": "sha256:9ae341fbf72351d7973de0dccc0f7e1d21dfe9f00b21a0baa793eb53076d7215"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.rpm.asc",
+              "digest": "sha256:55e9fbc944c42bbe255d6f0a238010102775022a95aaf07796e8cb7136d3d2d6"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.tar.gz",
+              "size": 126314395,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.tar.gz",
+              "digest": "sha256:41a871f04f274eb06c215f91af01efc93b6246b03cf78df6bd5617d735250368"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-aarch64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:0e8ffd5e08bd7b856cb098d1fc4883a6425f0359fbc0103ee2e3f3586cb53079"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-riscv64.deb",
+              "size": 130462580,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.deb",
+              "digest": "sha256:a2eadf569a339f6844c5cec34a13c87454b86759236e3dc97c2a05ee68b6bb63"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-riscv64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.deb.asc",
+              "digest": "sha256:7e8e83d74f7ae13ae9a4cbf6d979765ed4510e53971221a285adbde587ebc0dc"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-riscv64.rpm",
+              "size": 129961311,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.rpm",
+              "digest": "sha256:a8feea26fbb94811a29fc759b2fcc00626f8cc5625fc1463dabd89ba3cac4338"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-riscv64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.rpm.asc",
+              "digest": "sha256:49afae995c6eb2b4cbf11804b3b1b62cd396bd4261f25fc08fd35065a57f0899"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-riscv64.tar.gz",
+              "size": 128728622,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.tar.gz",
+              "digest": "sha256:5bd8ed793832117b61720282ccf4513f5a08237a1e592c5f01a6d32336fc1403"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-riscv64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:6ba307034df9f6435641194585ae865117c912309039461d0edec2db358b44a6"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.AppImage",
+              "size": 125008376,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage",
+              "digest": "sha256:ffcc2c93c821a49aea5daf3fe16e4925055d051889822e58ab115aee1aa381d3"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage.asc",
+              "digest": "sha256:4d22db01531d68947845cceba860b474b32239b4fc731bdee6092994749c7503"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.AppImage.zsync",
+              "size": 213890,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:566939f34382bffe0722b116dfc9fea702730f368e4a70a5689acfeb4e4fe9fd"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:6f820538f4c357bc1194a776a133fe14a009276778b9efd3c427ef59883174dd"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.deb",
+              "size": 134735976,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.deb",
+              "digest": "sha256:e386b65f7a064eee76441aa1894fe41e5f840e783d3a0c7ed6b5c9638bbb7b85"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.deb.asc",
+              "digest": "sha256:39c54e4eab93bca093be98ae9874db46e029147cff76caf627db54f28d802d2c"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.flatpak",
+              "size": 94351424,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.flatpak",
+              "digest": "sha256:a4b50ac0eac2978467f533e1335fd2957aeddee371e7c94f97461b2869aed7b2"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.flatpak.asc",
+              "digest": "sha256:16d3007b497f993645215d55a86fe580684573df58c6ada084a543f9a27191a5"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:1ee349e1b267cae382daabfd00942b2f3dfa1af9c3f3bc3f1f4d556d3305fcd8"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.oci.sig",
+              "size": 383,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.oci.sig",
+              "digest": "sha256:a39ac45be175f55658af5fefc830696e7f0876dc45e8ea736a8d9ad6bbaf310b"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.pkg.tar.zst",
+              "size": 102005829,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:71693a5116b454946cf1e5a215bfad1fbfef146754e1e84088e0b63129de63c8"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:2a8509519190ddcbd0c5a58ff11e74ed3bce7cd0c802d46c4ff53e8c24b7e581"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.rpm",
+              "size": 133954993,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.rpm",
+              "digest": "sha256:4055fe01968a1c2d271b60132f9984add9e2fc8586eaada201ae857d0af8ed33"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.rpm.asc",
+              "digest": "sha256:fe861b47bd09a17328cddebdaf2c2f34b14c9757995d372b81cdca5892db8b8b"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.tar.gz",
+              "size": 132750801,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.tar.gz",
+              "digest": "sha256:103b3178047be768d29f88616308604a3474c305575bd42f922103939f15246c"
+            },
+            {
+              "name": "lightcraft-0.22.0-linux-x86_64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:b3e46abbd2b5c259f592c68b9f7ce9c75c56d62e41521384dc677ca507706495"
+            },
+            {
+              "name": "lightcraft-0.22.0-macos-universal.dmg",
+              "size": 137553072,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-macos-universal.dmg",
+              "digest": "sha256:296583a9771d5c14525d32a43f70275699303a6910774f49f14e4dcaf31a8c24"
+            },
+            {
+              "name": "lightcraft-0.22.0-windows-arm64-portable.zip",
+              "size": 128116014,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-arm64-portable.zip",
+              "digest": "sha256:4da0eb4bd14138caa113fc3337b3740f5a6c7ed01afdcd7c4f2a69ac9595b0fc"
+            },
+            {
+              "name": "lightcraft-0.22.0-windows-arm64.msi",
+              "size": 103284736,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-arm64.msi",
+              "digest": "sha256:7bcd0ea63b5b57cc196803e5048fac4185bf5bd5df181be7b527dc5929623b44"
+            },
+            {
+              "name": "lightcraft-0.22.0-windows-x64-portable.zip",
+              "size": 134076804,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-x64-portable.zip",
+              "digest": "sha256:7be5bb8028fc79345483e0312a9c9114e62a211e505d4b59bf09474a61032f19"
+            },
+            {
+              "name": "lightcraft-0.22.0-windows-x64.msi",
+              "size": 108363776,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-x64.msi",
+              "digest": "sha256:4b5aac051e096b1fd61951ab193b9223f3699cccc9f4d024bb8af8ee691effff"
+            },
+            {
+              "name": "lightcraft-cli-0.22.0-macos-universal.zip",
+              "size": 131905735,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-cli-0.22.0-macos-universal.zip",
+              "digest": "sha256:ebe8f7f8f8e552d95cb46a5c698c4841e6028430882b5c30f2efed01ea4d6fb0"
+            },
+            {
+              "name": "lightcraft-web-0.22.0.zip",
+              "size": 79720557,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-web-0.22.0.zip",
+              "digest": "sha256:396e1bc37c89a9066aa11ecc7362aea3842fd9c4cb85c9f8d6e1f2143cd23d28"
+            },
+            {
+              "name": "release-signing-key.asc",
+              "size": 803,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 5123,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/SHA256SUMS.txt",
+              "digest": "sha256:945fe11a241caad6f1d748b02d5cc1630cd702d596f23597f708db502f4e1ea8"
+            },
+            {
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/SHA256SUMS.txt.asc",
+              "digest": "sha256:63409dd8bb5d5af38b44ae8f7d046110b099542934e280c8e371d0a50e251cdd"
+            }
+          ]
+        },
         {
           "tag_name": "v0.21.1",
           "name": "LightCraft v0.21.1",
@@ -38692,7 +39308,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1795901199,
+      "checked_at": 1795903017,
       "latest_tag": "v0.4.1",
       "releases": [
         {
@@ -40765,7 +41381,7 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1795901200,
+      "checked_at": 1795903018,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -46128,7 +46744,7 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1795901201,
+      "checked_at": 1795903019,
       "latest_tag": "v0.23.1",
       "releases": [
         {
@@ -51235,7 +51851,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1795901202,
+      "checked_at": 1795903020,
       "latest_tag": "v0.20.1",
       "releases": [
         {
@@ -55174,7 +55790,7 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1795901202,
+      "checked_at": 1795903020,
       "latest_tag": "v0.6.1",
       "releases": [
         {
@@ -57449,7 +58065,7 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1795901203,
+      "checked_at": 1795903021,
       "latest_tag": "v0.24.1",
       "releases": [
         {
@@ -62432,7 +63048,7 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1795901204,
+      "checked_at": 1795903022,
       "latest_tag": "v0.19.1",
       "releases": [
         {
@@ -66827,7 +67443,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"a06af7ff8439d9528969fe706537e15d1e2bad761765a7eb4971f751707d58d5\"",
+      "etag": "\"20b29f9e598f30092a32a4e3fcffb8c4d5e741821b8682e149a61a6d51ffa91d\"",
       "body": {
         "assets": [
           {
@@ -67144,7 +67760,7 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"53863a65205176059b41b83935b83e1f4453c24add3fba1536848d7646e0cf17\"",
+      "etag": "\"212906e3207b7f89ce184bcfa003b65ac0462b63f44d1335cddb0c357bf0de48\"",
       "body": [
         {
           "assets": [
@@ -68449,7 +69065,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"33849f0bf72052932daf7252752b411657c750c91bb398b2c2ab7da26543cc1d\"",
+      "etag": "\"ba2c2f6413f7ed0aaa8c2365195ca632a2b553a2978bf05fd45699234e08704e\"",
       "body": {
         "assets": [
           {
@@ -68730,7 +69346,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"505d34bfa8d5374ae5f896a9cbd1b7f4e39b4c369a104b5410e02d25e5f7e174\"",
+      "etag": "\"dfaa1d85ccacbaa332979714f9f7dd1fb1edf1e436f97d7b49d4b977d2f6b814\"",
       "body": [
         {
           "assets": [
@@ -69813,319 +70429,627 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"a4c3e2374b657deb2bc32038b8eb1effdebe884e3c8eb44da1efc12b19c2353c\"",
+      "etag": "\"6d677579dc6426c45b80fb497fb5982ed9bd8907e9b1819d1ed0360be09df591\"",
       "body": {
         "assets": [
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-freebsd-aarch64.tar.gz",
-            "digest": "sha256:2c1ecbfd47a4032dba107e8650b6dd19b014958635f14c35caf492d79e14577a",
-            "name": "cadcraft-0.20.1-freebsd-aarch64.tar.gz",
-            "size": 63610145
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-freebsd-aarch64.tar.gz",
+            "digest": "sha256:723b03f6e6847bacc1af02b2363901b5f2ab2d1bbdf9f1267ae32f58f21590e4",
+            "name": "cadcraft-0.21.0-freebsd-aarch64.tar.gz",
+            "size": 77890765
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-freebsd-x86_64.tar.gz",
-            "digest": "sha256:09a829383b1df997562bf1ad09d9c969f32c65c634498c7b499a2601937d1a9a",
-            "name": "cadcraft-0.20.1-freebsd-x86_64.tar.gz",
-            "size": 75041373
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-freebsd-x86_64.tar.gz",
+            "digest": "sha256:9969c2fda8ee9624fec44362af61dfb50d16e52de0c57f607bb28c6f7005b387",
+            "name": "cadcraft-0.21.0-freebsd-x86_64.tar.gz",
+            "size": 91123405
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.AppImage",
-            "digest": "sha256:9c725b9d8a4d2b09bad06175c51cbba4f95b718b6c70c3de35faa4a007e4a921",
-            "name": "cadcraft-0.20.1-linux-aarch64.AppImage",
-            "size": 68266504
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.AppImage",
+            "digest": "sha256:12c8971398bc005475dd618bd87cba99dad4f78cb90c694325d52efa3b7613df",
+            "name": "cadcraft-0.21.0-linux-aarch64.AppImage",
+            "size": 81693192
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.AppImage.asc",
-            "digest": "sha256:b12fccb7d24ffca4268fba04c5fcfffec727abb19169c990b4eb3e5768a878da",
-            "name": "cadcraft-0.20.1-linux-aarch64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.AppImage.asc",
+            "digest": "sha256:07000c939aa9a80c1e909aac2d000f55e5b6f0e813c8d22cad770cc3a3684720",
+            "name": "cadcraft-0.21.0-linux-aarch64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.AppImage.zsync",
-            "digest": "sha256:d82803df8397d186407ec2ff53d91d973d674a33999e3ab48db67c07bb13934b",
-            "name": "cadcraft-0.20.1-linux-aarch64.AppImage.zsync",
-            "size": 233585
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.AppImage.zsync",
+            "digest": "sha256:1b6056968be801729fe722618aec97d0f3721631fd4f53cff7d603d40e27b9de",
+            "name": "cadcraft-0.21.0-linux-aarch64.AppImage.zsync",
+            "size": 279477
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.AppImage.zsync.asc",
-            "digest": "sha256:54494035eb12240589b540319f6012aad746733fe708dc38202ddcb11af62bc7",
-            "name": "cadcraft-0.20.1-linux-aarch64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.AppImage.zsync.asc",
+            "digest": "sha256:b560285d9660a3d5ae043c292ef8a1e97aca03200807a75d570fe60eefef9882",
+            "name": "cadcraft-0.21.0-linux-aarch64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.deb",
-            "digest": "sha256:ef72fd132dd5a8b49e186c2be57807a99e93df4b43496148752ce7c50a71bcad",
-            "name": "cadcraft-0.20.1-linux-aarch64.deb",
-            "size": 74294940
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.deb",
+            "digest": "sha256:94bcf265c5276c7032f5b459008463e8c53e7df9e233c032b9c6d932c105d09f",
+            "name": "cadcraft-0.21.0-linux-aarch64.deb",
+            "size": 89870014
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.deb.asc",
-            "digest": "sha256:2349031ecefedbf2b13ad79ca30d50394d4a835b9bee3c0bbd8f015fcfe3c241",
-            "name": "cadcraft-0.20.1-linux-aarch64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.deb.asc",
+            "digest": "sha256:121816b8fe4b7167f2377c761a54a92d9aa9899408beb0f686f2bf88a26a802a",
+            "name": "cadcraft-0.21.0-linux-aarch64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.flatpak",
-            "digest": "sha256:890cf97f273ed366ded37640f3c32bebff66a82f1301fa7c846ec1bbc643b3cf",
-            "name": "cadcraft-0.20.1-linux-aarch64.flatpak",
-            "size": 49762984
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.flatpak",
+            "digest": "sha256:a164e83b57d394d86a9216899d356c828732ef54e78d22c3af002c53d03885c6",
+            "name": "cadcraft-0.21.0-linux-aarch64.flatpak",
+            "size": 58858776
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.flatpak.asc",
-            "digest": "sha256:68b57fcb7222dc807a12a58cc1a3119fa369992951c3baa84bbebfec6fd7c35e",
-            "name": "cadcraft-0.20.1-linux-aarch64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.flatpak.asc",
+            "digest": "sha256:eda66709683d80d56195c3338af84c1215a374a5d2ad875f6808e23572ab0e5d",
+            "name": "cadcraft-0.21.0-linux-aarch64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.oci-manifest.json",
-            "digest": "sha256:283e5a72488490cb054ee3c3cd8f2f9272954a6bdc1704ee867283eb16d52149",
-            "name": "cadcraft-0.20.1-linux-aarch64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.oci-manifest.json",
+            "digest": "sha256:dba53126e719ff4c37b4e8cbd3044ce0462f898949452feb0d69b2b7c12d1c1d",
+            "name": "cadcraft-0.21.0-linux-aarch64.oci-manifest.json",
             "size": 493
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.oci.sig",
-            "digest": "sha256:0504e3358d41c0eb5ce74c137453bb487aaea523e49b7cde5336ad10ba37a90f",
-            "name": "cadcraft-0.20.1-linux-aarch64.oci.sig",
-            "size": 384
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.oci.sig",
+            "digest": "sha256:340fa362b2ebbb199b3542b0537a259804f2400bcb603bed84a43949a7ac1f2a",
+            "name": "cadcraft-0.21.0-linux-aarch64.oci.sig",
+            "size": 382
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.pkg.tar.zst",
-            "digest": "sha256:ced86663a5c1e118d5aaa9a7f2bd0316ac38da112e5d926e56be70aa95b6bb00",
-            "name": "cadcraft-0.20.1-linux-aarch64.pkg.tar.zst",
-            "size": 54812793
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.pkg.tar.zst",
+            "digest": "sha256:8525d3c3bab309d6c73e82e96b5a32e2f454f54726d1c945716417600e7fbdf9",
+            "name": "cadcraft-0.21.0-linux-aarch64.pkg.tar.zst",
+            "size": 65246542
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.pkg.tar.zst.sig",
-            "digest": "sha256:9e1134d6b6535e03ccf407114c319411feb9454ebe6a58411fec6a405b436c92",
-            "name": "cadcraft-0.20.1-linux-aarch64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.pkg.tar.zst.sig",
+            "digest": "sha256:6225d296956090f47d6a9e1564da47b38a0847d8b3abf16d492b8ec508fd6e3d",
+            "name": "cadcraft-0.21.0-linux-aarch64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.rpm",
-            "digest": "sha256:9af94008c55e2fbe9db894cc1a518f1c06607c474a50026c75f0ad378998e44e",
-            "name": "cadcraft-0.20.1-linux-aarch64.rpm",
-            "size": 73691262
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.rpm",
+            "digest": "sha256:fda047d7073965a8138c10cbe39901fbaea073c1eeb623962c0c5eee2e44e8dc",
+            "name": "cadcraft-0.21.0-linux-aarch64.rpm",
+            "size": 89139646
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.rpm.asc",
-            "digest": "sha256:4918a717595cc08d3646d48451e19bb6d76eee7ad4824a85c6db197988ade037",
-            "name": "cadcraft-0.20.1-linux-aarch64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.rpm.asc",
+            "digest": "sha256:f0393409e780c4c9be4622c632c68dd91676fff8314a6b663e8b03e09f2b0a81",
+            "name": "cadcraft-0.21.0-linux-aarch64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.tar.gz",
-            "digest": "sha256:b149db4bdf61d135fcb40ce7361828c75b18d6f3f710e165ca17f30819d23212",
-            "name": "cadcraft-0.20.1-linux-aarch64.tar.gz",
-            "size": 72309231
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.tar.gz",
+            "digest": "sha256:30bef41575004048383aaa0c41009aadc2413dc34ae816d288262d5fb3a515f7",
+            "name": "cadcraft-0.21.0-linux-aarch64.tar.gz",
+            "size": 87206344
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-aarch64.tar.gz.asc",
-            "digest": "sha256:338d170a22e5d0d2d61cc63e6676137a97d93cf9e35a4f3352307310b615f157",
-            "name": "cadcraft-0.20.1-linux-aarch64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.tar.gz.asc",
+            "digest": "sha256:2b66f25694aabc5f0b7769173bcef8ee6a5cfbb6ffdf45f829b5734736d866f5",
+            "name": "cadcraft-0.21.0-linux-aarch64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-riscv64.deb",
-            "digest": "sha256:4b2f7f39e78a66bb40ad6724dcfcc9ccbf7adfeabcfb02a282c88a703480b45a",
-            "name": "cadcraft-0.20.1-linux-riscv64.deb",
-            "size": 74896626
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.deb",
+            "digest": "sha256:e11e810b99876510ef71e63ba818f2500219421322dd6ad9267d3a8331a0b57c",
+            "name": "cadcraft-0.21.0-linux-riscv64.deb",
+            "size": 91063776
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-riscv64.deb.asc",
-            "digest": "sha256:0d711c75b1d0694022dd613099e6eee2f9f0e0003292f4af0a4ac4e36f6f2e52",
-            "name": "cadcraft-0.20.1-linux-riscv64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.deb.asc",
+            "digest": "sha256:a5818d19ac4a7f85ec110a6b7e23ee8d5ff11352fb6bdd4a800aaba236652232",
+            "name": "cadcraft-0.21.0-linux-riscv64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-riscv64.rpm",
-            "digest": "sha256:8b6140a519f6e63b6ad999c062839722d628c57749d26a1576e747a8d13430e1",
-            "name": "cadcraft-0.20.1-linux-riscv64.rpm",
-            "size": 74620318
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.rpm",
+            "digest": "sha256:5abaa12a4ddce24be218e99ce8b053a8bab8793eaea38c6e85fbbfcb68e487d9",
+            "name": "cadcraft-0.21.0-linux-riscv64.rpm",
+            "size": 90761564
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-riscv64.rpm.asc",
-            "digest": "sha256:bfe8ecd6a69c6248ad0041e5cd8d5633261760f34f93b59801dfc4c9346fe91a",
-            "name": "cadcraft-0.20.1-linux-riscv64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.rpm.asc",
+            "digest": "sha256:3e278e3b540fdb380e9e6cd404c2e4e2ae4ede8cd07b3c35f8d58f05c4534967",
+            "name": "cadcraft-0.21.0-linux-riscv64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-riscv64.tar.gz",
-            "digest": "sha256:5158d96c655b87ab34cf5ea301d98928404e0ca3333fdbed83e5596d7e988942",
-            "name": "cadcraft-0.20.1-linux-riscv64.tar.gz",
-            "size": 73885307
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.tar.gz",
+            "digest": "sha256:2f82b77773a9178fff3ef5638b6213d3dd1e4505647ae34fb23469997f81b519",
+            "name": "cadcraft-0.21.0-linux-riscv64.tar.gz",
+            "size": 89716874
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-riscv64.tar.gz.asc",
-            "digest": "sha256:9772701390fd5c0637e2cfd23408772aa1c337bc609ebe7dce603f5ce98aca2c",
-            "name": "cadcraft-0.20.1-linux-riscv64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.tar.gz.asc",
+            "digest": "sha256:71300293ef1fe219841b52c52631607f7885a523b2b5c8c2ceeefb25c5e841ad",
+            "name": "cadcraft-0.21.0-linux-riscv64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.AppImage",
-            "digest": "sha256:e7a5d244500fe45ccabfa85c632c25ecda1fb03799c318d9ad541f65b150e78f",
-            "name": "cadcraft-0.20.1-linux-x86_64.AppImage",
-            "size": 71125496
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.AppImage",
+            "digest": "sha256:ff4123478f18e5a7e9d0678c1dd9131ede72868f2bfd4201e09b89be9c5c75ee",
+            "name": "cadcraft-0.21.0-linux-x86_64.AppImage",
+            "size": 85723640
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.AppImage.asc",
-            "digest": "sha256:0462e2d910ca7022f21fa7cf8eec94433a957ac02742060eda5a9f3c08d1b5c0",
-            "name": "cadcraft-0.20.1-linux-x86_64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.AppImage.asc",
+            "digest": "sha256:85e2a260ee120f7846893577f56f932e60097f2f92579bf3cb988088cbe3c864",
+            "name": "cadcraft-0.21.0-linux-x86_64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.AppImage.zsync",
-            "digest": "sha256:a2775d9da486e27b2f698445afb69bad7dec1236f966f2e2299e0dc77d5208f8",
-            "name": "cadcraft-0.20.1-linux-x86_64.AppImage.zsync",
-            "size": 243355
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.AppImage.zsync",
+            "digest": "sha256:75c73858dacd211ada6555f88f42d139b26db5a2c70afb719549786c66e3f2f5",
+            "name": "cadcraft-0.21.0-linux-x86_64.AppImage.zsync",
+            "size": 293251
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.AppImage.zsync.asc",
-            "digest": "sha256:e853f86b4cc97bc04356e9b091b881883d1c9c1816ea3699bdc8e20e3349b901",
-            "name": "cadcraft-0.20.1-linux-x86_64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.AppImage.zsync.asc",
+            "digest": "sha256:8582b93506d8ca0178e3dc0816351dda57882da96013f2d1999804c63db44667",
+            "name": "cadcraft-0.21.0-linux-x86_64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.deb",
-            "digest": "sha256:8e6ad1f487d6cd44dbcb73cd88ef1efb52252a2071094f2c23a468a641a06faa",
-            "name": "cadcraft-0.20.1-linux-x86_64.deb",
-            "size": 76474842
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.deb",
+            "digest": "sha256:642805540e9ba9bc92aea901e7020c0f30e0843752327f41af160c5dc79b1eba",
+            "name": "cadcraft-0.21.0-linux-x86_64.deb",
+            "size": 92923668
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.deb.asc",
-            "digest": "sha256:ff516728c72406beaddc6793bb10685ca6964a0ad0dfc0e0f3298be39c0366d5",
-            "name": "cadcraft-0.20.1-linux-x86_64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.deb.asc",
+            "digest": "sha256:40ab123d4e099398c45481b5feef502653bbae78abe91a1d43c43b54e8f966bf",
+            "name": "cadcraft-0.21.0-linux-x86_64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.flatpak",
-            "digest": "sha256:9d1c071b2c61700fecc1770224c1213679247844fb9ef420f42fd3b34882aab7",
-            "name": "cadcraft-0.20.1-linux-x86_64.flatpak",
-            "size": 53283824
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.flatpak",
+            "digest": "sha256:2444dcf35c8cc440d8723758d87932648e2d5e59948f55908710eed9bf668f3a",
+            "name": "cadcraft-0.21.0-linux-x86_64.flatpak",
+            "size": 63591136
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.flatpak.asc",
-            "digest": "sha256:9d5339d08c0be1b7713c45cb5784cf87a68e6a33a64297fca41064ccdca4fa7d",
-            "name": "cadcraft-0.20.1-linux-x86_64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.flatpak.asc",
+            "digest": "sha256:4296976dae944c61eb10edd7242d213bbf78c5bbd6573d99ee1113056506b92d",
+            "name": "cadcraft-0.21.0-linux-x86_64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.oci-manifest.json",
-            "digest": "sha256:b831010cd6445f709fb99261d3e2c22130f73fd2d6df47faa446acbd8b7d6b7d",
-            "name": "cadcraft-0.20.1-linux-x86_64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.oci-manifest.json",
+            "digest": "sha256:bc1d7992cd10cb60be10c9d7afef272a6cbf5d29694d508b9f61c4ca7f5ac26d",
+            "name": "cadcraft-0.21.0-linux-x86_64.oci-manifest.json",
             "size": 493
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.oci.sig",
-            "digest": "sha256:14ba35482bbf1c22d28f68ee1ea5088ebdc8fd6ba7ccba5afbbd45cf0177b2b4",
-            "name": "cadcraft-0.20.1-linux-x86_64.oci.sig",
-            "size": 386
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.oci.sig",
+            "digest": "sha256:46bf223130a2812c2b30e540d3079b6b8e6df858c3bbd47688278b12973eca42",
+            "name": "cadcraft-0.21.0-linux-x86_64.oci.sig",
+            "size": 382
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.pkg.tar.zst",
-            "digest": "sha256:856959a0bbd6f589a68a6c4a17d8f7dde2984f2f443b363519fb388da10ab0ea",
-            "name": "cadcraft-0.20.1-linux-x86_64.pkg.tar.zst",
-            "size": 56791387
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.pkg.tar.zst",
+            "digest": "sha256:d28ab99e7638c69ea904388baf96ae6efba870ad52408c237f69d8c7366d775d",
+            "name": "cadcraft-0.21.0-linux-x86_64.pkg.tar.zst",
+            "size": 67992448
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.pkg.tar.zst.sig",
-            "digest": "sha256:bf7f9c2ecfa4c8b3d1fa12d6f8fdcf0c9c9fd02aaa1f3c02a7f26502908c2038",
-            "name": "cadcraft-0.20.1-linux-x86_64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.pkg.tar.zst.sig",
+            "digest": "sha256:87423d25c6b40c49bd9ad9d1d9a16200e4bba9903a188070aa02601d3d8b355b",
+            "name": "cadcraft-0.21.0-linux-x86_64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.rpm",
-            "digest": "sha256:7bb12cd08dfff992f215e81a56cfcbd5ebf135977f32b081ce07bbf79c89e378",
-            "name": "cadcraft-0.20.1-linux-x86_64.rpm",
-            "size": 76011212
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.rpm",
+            "digest": "sha256:7d6298e710ff6f3a42f7930fdb21fa3bcc44430a595bef1b30f477bbf7e913e1",
+            "name": "cadcraft-0.21.0-linux-x86_64.rpm",
+            "size": 92358763
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.rpm.asc",
-            "digest": "sha256:5d7fbb5fc5df38727df14cb2ec9735dbf5f6272e119c41cb94b5ec63be012aed",
-            "name": "cadcraft-0.20.1-linux-x86_64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.rpm.asc",
+            "digest": "sha256:13a46837bbaa5126ba18f9b82efd47d0ce45e3ba7211103206fd75247f48cf00",
+            "name": "cadcraft-0.21.0-linux-x86_64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.tar.gz",
-            "digest": "sha256:57b6f1b41b4f3c542a82f103202ed1a779440e5ff8d25c08ef66abda1a8cb1b9",
-            "name": "cadcraft-0.20.1-linux-x86_64.tar.gz",
-            "size": 75349379
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.tar.gz",
+            "digest": "sha256:b636a7e7e5a417f3f3425167013b848a9829b961f21372603654a5523524dff4",
+            "name": "cadcraft-0.21.0-linux-x86_64.tar.gz",
+            "size": 91398806
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.tar.gz.asc",
-            "digest": "sha256:36c4795b379c53e1dea7e2896a8ea4528a3fcda7db25b5589a40477ed449c053",
-            "name": "cadcraft-0.20.1-linux-x86_64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.tar.gz.asc",
+            "digest": "sha256:ffd65ee1daaeeab1de83e03da92f71243b69c74acc4bb51ff87690b35a275700",
+            "name": "cadcraft-0.21.0-linux-x86_64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-macos-universal.dmg",
-            "digest": "sha256:c9ef1cf02234e6a5e854287a64fe314ad6d53227915c3c6664fa4161e2a1fe70",
-            "name": "cadcraft-0.20.1-macos-universal.dmg",
-            "size": 84807713
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-macos-universal.dmg",
+            "digest": "sha256:e5b64321393ae4d2dd3a24c320e57b7d8d4977c0b1b7ec627ee11a4308019c1c",
+            "name": "cadcraft-0.21.0-macos-universal.dmg",
+            "size": 109605795
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-windows-arm64-portable.zip",
-            "digest": "sha256:21db3d3d3b03c4f5ae9a8b95e22390a2a8f45ab3e3ad081275246bd58c3c54ff",
-            "name": "cadcraft-0.20.1-windows-arm64-portable.zip",
-            "size": 71317940
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-arm64-portable.zip",
+            "digest": "sha256:54dc4c247cf8ea7dbccdbd5c454bd699a053961bcc6f9a5bad4de9f9a8a2ce6a",
+            "name": "cadcraft-0.21.0-windows-arm64-portable.zip",
+            "size": 86178161
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-windows-arm64.msi",
-            "digest": "sha256:57f63a97d952eae240a2633926e53aaa135d67dd0c0ddf846a9785490aa5b471",
-            "name": "cadcraft-0.20.1-windows-arm64.msi",
-            "size": 56156160
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-arm64.msi",
+            "digest": "sha256:c0625193b0268274a2c6c4583ce9ec8afcb54413a61c302e7b0bbe9b519d6a3d",
+            "name": "cadcraft-0.21.0-windows-arm64.msi",
+            "size": 66772992
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-windows-x64-portable.zip",
-            "digest": "sha256:76904b4accff32fbc995adc9bb0137ecd982aa403cf79a281e3f10b48ca14778",
-            "name": "cadcraft-0.20.1-windows-x64-portable.zip",
-            "size": 74430553
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64-portable.zip",
+            "digest": "sha256:643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2",
+            "name": "cadcraft-0.21.0-windows-x64-portable.zip",
+            "size": 91111794
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-windows-x64.msi",
-            "digest": "sha256:a2a179eba42b72f77eb0714fbf5570470a173fb913bc7443dabd536c0f08253c",
-            "name": "cadcraft-0.20.1-windows-x64.msi",
-            "size": 59478016
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64.msi",
+            "digest": "sha256:164177a89e6237b848aaf0a10064b33b2f14a28dca6a9ffb277bb7aaa8792d92",
+            "name": "cadcraft-0.21.0-windows-x64.msi",
+            "size": 71856128
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-cli-0.20.1-macos-universal.zip",
-            "digest": "sha256:2754055a4f318d028fb9cc7aac0a98987d21c2b5c20f079ca2feb1469f28fb3b",
-            "name": "cadcraft-cli-0.20.1-macos-universal.zip",
-            "size": 62968157
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-cli-0.21.0-macos-universal.zip",
+            "digest": "sha256:18419d96cc384c04c1939c35e3e73fd1958f195440a36d67004469122ff4b202",
+            "name": "cadcraft-cli-0.21.0-macos-universal.zip",
+            "size": 71861325
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-web-0.20.1.zip",
-            "digest": "sha256:300e870c50b66d371055915ba95e3ddbfd4c45431466d5214743b5dcab95a0e1",
-            "name": "cadcraft-web-0.20.1.zip",
-            "size": 11420690
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-web-0.21.0.zip",
+            "digest": "sha256:196dcb94489b088079790378ee331765d7abf4738da262563ceb08019b408ee3",
+            "name": "cadcraft-web-0.21.0.zip",
+            "size": 17897992
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/release-signing-key.asc",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/release-signing-key.asc",
             "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
             "name": "release-signing-key.asc",
             "size": 803
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/SHA256SUMS.txt",
-            "digest": "sha256:526032421e7183f37dce680f0566bf77c1c77476b834d4ef9a748676b639cb09",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/SHA256SUMS.txt",
+            "digest": "sha256:04934884158b3a9fa2672bce9d208057522d9ad1aa2e5d9ccddd3f080a5e7801",
             "name": "SHA256SUMS.txt",
             "size": 5029
           },
           {
-            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/SHA256SUMS.txt.asc",
-            "digest": "sha256:bbccad0ad84ccf8d49fe590779f97ec6a2b9d65fdeaddf04899a2d92008de015",
+            "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/SHA256SUMS.txt.asc",
+            "digest": "sha256:75b21e4ce9dd1263dbf8671a7ab72acc1592fbfe719a19c3d863b9e6c5d52d96",
             "name": "SHA256SUMS.txt.asc",
             "size": 228
           }
         ],
         "draft": false,
-        "name": "CADCraft v0.20.1",
+        "name": "CADCraft v0.21.0",
         "prerelease": false,
-        "tag_name": "v0.20.1"
+        "tag_name": "v0.21.0"
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"abce5b7248245db9d9d4364d8457a8ad9348edc9abdc539ad091301153c6d317\"",
+      "etag": "\"48e3f1fc989bc738e1ed5a549a10f7cf35353d5761d2d9dfb969e1cf207e7f4d\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-freebsd-aarch64.tar.gz",
+              "digest": "sha256:723b03f6e6847bacc1af02b2363901b5f2ab2d1bbdf9f1267ae32f58f21590e4",
+              "name": "cadcraft-0.21.0-freebsd-aarch64.tar.gz",
+              "size": 77890765
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-freebsd-x86_64.tar.gz",
+              "digest": "sha256:9969c2fda8ee9624fec44362af61dfb50d16e52de0c57f607bb28c6f7005b387",
+              "name": "cadcraft-0.21.0-freebsd-x86_64.tar.gz",
+              "size": 91123405
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.AppImage",
+              "digest": "sha256:12c8971398bc005475dd618bd87cba99dad4f78cb90c694325d52efa3b7613df",
+              "name": "cadcraft-0.21.0-linux-aarch64.AppImage",
+              "size": 81693192
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.AppImage.asc",
+              "digest": "sha256:07000c939aa9a80c1e909aac2d000f55e5b6f0e813c8d22cad770cc3a3684720",
+              "name": "cadcraft-0.21.0-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:1b6056968be801729fe722618aec97d0f3721631fd4f53cff7d603d40e27b9de",
+              "name": "cadcraft-0.21.0-linux-aarch64.AppImage.zsync",
+              "size": 279477
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:b560285d9660a3d5ae043c292ef8a1e97aca03200807a75d570fe60eefef9882",
+              "name": "cadcraft-0.21.0-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.deb",
+              "digest": "sha256:94bcf265c5276c7032f5b459008463e8c53e7df9e233c032b9c6d932c105d09f",
+              "name": "cadcraft-0.21.0-linux-aarch64.deb",
+              "size": 89870014
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.deb.asc",
+              "digest": "sha256:121816b8fe4b7167f2377c761a54a92d9aa9899408beb0f686f2bf88a26a802a",
+              "name": "cadcraft-0.21.0-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.flatpak",
+              "digest": "sha256:a164e83b57d394d86a9216899d356c828732ef54e78d22c3af002c53d03885c6",
+              "name": "cadcraft-0.21.0-linux-aarch64.flatpak",
+              "size": 58858776
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.flatpak.asc",
+              "digest": "sha256:eda66709683d80d56195c3338af84c1215a374a5d2ad875f6808e23572ab0e5d",
+              "name": "cadcraft-0.21.0-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:dba53126e719ff4c37b4e8cbd3044ce0462f898949452feb0d69b2b7c12d1c1d",
+              "name": "cadcraft-0.21.0-linux-aarch64.oci-manifest.json",
+              "size": 493
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.oci.sig",
+              "digest": "sha256:340fa362b2ebbb199b3542b0537a259804f2400bcb603bed84a43949a7ac1f2a",
+              "name": "cadcraft-0.21.0-linux-aarch64.oci.sig",
+              "size": 382
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:8525d3c3bab309d6c73e82e96b5a32e2f454f54726d1c945716417600e7fbdf9",
+              "name": "cadcraft-0.21.0-linux-aarch64.pkg.tar.zst",
+              "size": 65246542
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:6225d296956090f47d6a9e1564da47b38a0847d8b3abf16d492b8ec508fd6e3d",
+              "name": "cadcraft-0.21.0-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.rpm",
+              "digest": "sha256:fda047d7073965a8138c10cbe39901fbaea073c1eeb623962c0c5eee2e44e8dc",
+              "name": "cadcraft-0.21.0-linux-aarch64.rpm",
+              "size": 89139646
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.rpm.asc",
+              "digest": "sha256:f0393409e780c4c9be4622c632c68dd91676fff8314a6b663e8b03e09f2b0a81",
+              "name": "cadcraft-0.21.0-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.tar.gz",
+              "digest": "sha256:30bef41575004048383aaa0c41009aadc2413dc34ae816d288262d5fb3a515f7",
+              "name": "cadcraft-0.21.0-linux-aarch64.tar.gz",
+              "size": 87206344
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:2b66f25694aabc5f0b7769173bcef8ee6a5cfbb6ffdf45f829b5734736d866f5",
+              "name": "cadcraft-0.21.0-linux-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.deb",
+              "digest": "sha256:e11e810b99876510ef71e63ba818f2500219421322dd6ad9267d3a8331a0b57c",
+              "name": "cadcraft-0.21.0-linux-riscv64.deb",
+              "size": 91063776
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.deb.asc",
+              "digest": "sha256:a5818d19ac4a7f85ec110a6b7e23ee8d5ff11352fb6bdd4a800aaba236652232",
+              "name": "cadcraft-0.21.0-linux-riscv64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.rpm",
+              "digest": "sha256:5abaa12a4ddce24be218e99ce8b053a8bab8793eaea38c6e85fbbfcb68e487d9",
+              "name": "cadcraft-0.21.0-linux-riscv64.rpm",
+              "size": 90761564
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.rpm.asc",
+              "digest": "sha256:3e278e3b540fdb380e9e6cd404c2e4e2ae4ede8cd07b3c35f8d58f05c4534967",
+              "name": "cadcraft-0.21.0-linux-riscv64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.tar.gz",
+              "digest": "sha256:2f82b77773a9178fff3ef5638b6213d3dd1e4505647ae34fb23469997f81b519",
+              "name": "cadcraft-0.21.0-linux-riscv64.tar.gz",
+              "size": 89716874
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:71300293ef1fe219841b52c52631607f7885a523b2b5c8c2ceeefb25c5e841ad",
+              "name": "cadcraft-0.21.0-linux-riscv64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.AppImage",
+              "digest": "sha256:ff4123478f18e5a7e9d0678c1dd9131ede72868f2bfd4201e09b89be9c5c75ee",
+              "name": "cadcraft-0.21.0-linux-x86_64.AppImage",
+              "size": 85723640
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.AppImage.asc",
+              "digest": "sha256:85e2a260ee120f7846893577f56f932e60097f2f92579bf3cb988088cbe3c864",
+              "name": "cadcraft-0.21.0-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:75c73858dacd211ada6555f88f42d139b26db5a2c70afb719549786c66e3f2f5",
+              "name": "cadcraft-0.21.0-linux-x86_64.AppImage.zsync",
+              "size": 293251
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:8582b93506d8ca0178e3dc0816351dda57882da96013f2d1999804c63db44667",
+              "name": "cadcraft-0.21.0-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.deb",
+              "digest": "sha256:642805540e9ba9bc92aea901e7020c0f30e0843752327f41af160c5dc79b1eba",
+              "name": "cadcraft-0.21.0-linux-x86_64.deb",
+              "size": 92923668
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.deb.asc",
+              "digest": "sha256:40ab123d4e099398c45481b5feef502653bbae78abe91a1d43c43b54e8f966bf",
+              "name": "cadcraft-0.21.0-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.flatpak",
+              "digest": "sha256:2444dcf35c8cc440d8723758d87932648e2d5e59948f55908710eed9bf668f3a",
+              "name": "cadcraft-0.21.0-linux-x86_64.flatpak",
+              "size": 63591136
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.flatpak.asc",
+              "digest": "sha256:4296976dae944c61eb10edd7242d213bbf78c5bbd6573d99ee1113056506b92d",
+              "name": "cadcraft-0.21.0-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:bc1d7992cd10cb60be10c9d7afef272a6cbf5d29694d508b9f61c4ca7f5ac26d",
+              "name": "cadcraft-0.21.0-linux-x86_64.oci-manifest.json",
+              "size": 493
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.oci.sig",
+              "digest": "sha256:46bf223130a2812c2b30e540d3079b6b8e6df858c3bbd47688278b12973eca42",
+              "name": "cadcraft-0.21.0-linux-x86_64.oci.sig",
+              "size": 382
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:d28ab99e7638c69ea904388baf96ae6efba870ad52408c237f69d8c7366d775d",
+              "name": "cadcraft-0.21.0-linux-x86_64.pkg.tar.zst",
+              "size": 67992448
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:87423d25c6b40c49bd9ad9d1d9a16200e4bba9903a188070aa02601d3d8b355b",
+              "name": "cadcraft-0.21.0-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.rpm",
+              "digest": "sha256:7d6298e710ff6f3a42f7930fdb21fa3bcc44430a595bef1b30f477bbf7e913e1",
+              "name": "cadcraft-0.21.0-linux-x86_64.rpm",
+              "size": 92358763
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.rpm.asc",
+              "digest": "sha256:13a46837bbaa5126ba18f9b82efd47d0ce45e3ba7211103206fd75247f48cf00",
+              "name": "cadcraft-0.21.0-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.tar.gz",
+              "digest": "sha256:b636a7e7e5a417f3f3425167013b848a9829b961f21372603654a5523524dff4",
+              "name": "cadcraft-0.21.0-linux-x86_64.tar.gz",
+              "size": 91398806
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:ffd65ee1daaeeab1de83e03da92f71243b69c74acc4bb51ff87690b35a275700",
+              "name": "cadcraft-0.21.0-linux-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-macos-universal.dmg",
+              "digest": "sha256:e5b64321393ae4d2dd3a24c320e57b7d8d4977c0b1b7ec627ee11a4308019c1c",
+              "name": "cadcraft-0.21.0-macos-universal.dmg",
+              "size": 109605795
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-arm64-portable.zip",
+              "digest": "sha256:54dc4c247cf8ea7dbccdbd5c454bd699a053961bcc6f9a5bad4de9f9a8a2ce6a",
+              "name": "cadcraft-0.21.0-windows-arm64-portable.zip",
+              "size": 86178161
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-arm64.msi",
+              "digest": "sha256:c0625193b0268274a2c6c4583ce9ec8afcb54413a61c302e7b0bbe9b519d6a3d",
+              "name": "cadcraft-0.21.0-windows-arm64.msi",
+              "size": 66772992
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64-portable.zip",
+              "digest": "sha256:643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2",
+              "name": "cadcraft-0.21.0-windows-x64-portable.zip",
+              "size": 91111794
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64.msi",
+              "digest": "sha256:164177a89e6237b848aaf0a10064b33b2f14a28dca6a9ffb277bb7aaa8792d92",
+              "name": "cadcraft-0.21.0-windows-x64.msi",
+              "size": 71856128
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-cli-0.21.0-macos-universal.zip",
+              "digest": "sha256:18419d96cc384c04c1939c35e3e73fd1958f195440a36d67004469122ff4b202",
+              "name": "cadcraft-cli-0.21.0-macos-universal.zip",
+              "size": 71861325
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-web-0.21.0.zip",
+              "digest": "sha256:196dcb94489b088079790378ee331765d7abf4738da262563ceb08019b408ee3",
+              "name": "cadcraft-web-0.21.0.zip",
+              "size": 17897992
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
+              "name": "release-signing-key.asc",
+              "size": 803
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/SHA256SUMS.txt",
+              "digest": "sha256:04934884158b3a9fa2672bce9d208057522d9ad1aa2e5d9ccddd3f080a5e7801",
+              "name": "SHA256SUMS.txt",
+              "size": 5029
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/SHA256SUMS.txt.asc",
+              "digest": "sha256:75b21e4ce9dd1263dbf8671a7ab72acc1592fbfe719a19c3d863b9e6c5d52d96",
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228
+            }
+          ],
+          "draft": false,
+          "name": "CADCraft v0.21.0",
+          "prerelease": false,
+          "tag_name": "v0.21.0"
+        },
         {
           "assets": [
             {
@@ -74265,7 +75189,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"5fa4f0fb30fb4c2593c82fd94341ce211d92277468aa81beda646f7178e8af28\"",
+      "etag": "\"a2258f16e1ecefdfaa48dc3e4595d80c1c2910862ab8d60e6796b0455ce12674\"",
       "body": {
         "assets": [
           {
@@ -74576,7 +75500,7 @@
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"794205e5d42818ea8a37d7bb102f4680323cae9e981df7051fdf95ce2dac2b3d\"",
+      "etag": "\"3de96311e6d65058c1706e0c8f478d564e2a7763345e7ecc9baf00ce78d6b926\"",
       "body": [
         {
           "assets": [
@@ -79107,7 +80031,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"4773bc19c3b3774173d1f59525918260069cf93e5c752933c46008c9152bf772\"",
+      "etag": "\"47d3ad5e399293b59d5f3bd2b83e058efbaecbc098ce9a64a968a7b35827d8fb\"",
       "body": {
         "assets": [
           {
@@ -79418,7 +80342,7 @@
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"9cc598bbec59f84616d60a5ec21a7775c9bcb436aeaae84844863f2cd7a8f912\"",
+      "etag": "\"d5cb7b4c7e4f805e4fe0b365b15cc766b6f0eb7ec59eb718b66af2676f30d5e0\"",
       "body": [
         {
           "assets": [
@@ -84637,7 +85561,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"9072bb97d972f5aee4184f74aa4b9766533a48580e2be5ac80e8fdb1df18d75f\"",
+      "etag": "\"a173d9bd5a115c44a8b443200b3fb32942a269b6c9e454ac98cd8fa6632f704d\"",
       "body": {
         "assets": [
           {
@@ -84948,7 +85872,7 @@
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"abe505cfa17b06bbda0f6b8e9aa20686fc8feb685ad2f4ceca2226ab49685ec0\"",
+      "etag": "\"e7e44d3f2153a4a0d14dc5976871b7391a003b6ebe39f0cb31a40672e40a0ef8\"",
       "body": [
         {
           "assets": [
@@ -90351,7 +91275,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"10cdde560ee763651e1dea676b8edb3aab9a1736157e221343d068993862d134\"",
+      "etag": "\"2b8b0e1e0b45fb4c6c970c5ad96a5c46891f8a2658cf776052ce4229aab2434f\"",
       "body": {
         "assets": [
           {
@@ -90686,7 +91610,7 @@
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"4321059d13d3a8bd92e0dc4ae8b88d5759762f6825d716cb18d83b9c684ee022\"",
+      "etag": "\"bd51a911da528271b803b536afec67b56141ad35a934d2f61ca8d51e74422bc9\"",
       "body": [
         {
           "assets": [
@@ -95077,7 +96001,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"a649a1adb5f090900e2a7236a1124cafe1da20fb6ffe20c9f3c946f1c33bd986\"",
+      "etag": "\"c974593943b3262fa35e671559c0cf0af807a4b57b51f53aa4e19cf8c6addab1\"",
       "body": {
         "assets": [
           {
@@ -95388,7 +96312,7 @@
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"ee84a3ddf59dc890240a883f556a9d8d1d13301365de1953164a0760a7e696f1\"",
+      "etag": "\"cda5a63767030e6bdabec67bf31541f208afb220e2eac3590322953d330861ca\"",
       "body": [
         {
           "assets": [
@@ -99779,7 +100703,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"d6f25594c2446ec84959dd3825a6cc9e1c604be7b6278c263ae474d95c64f2b1\"",
+      "etag": "\"89ede9b8f5eb2891aeda2087fdce0c4b8c6e92043136d9ba48af9d1c8f09db17\"",
       "body": {
         "assets": [
           {
@@ -100090,7 +101014,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"83d50a92bb07f32f11eb6ff6498a8fb7a670646e19a5721d36ece8f5408dd040\"",
+      "etag": "\"fe282baa8db10e7d62f41858ac6af2a25aeec2fa330042a432138acfef2a9391\"",
       "body": [
         {
           "assets": [
@@ -104281,319 +105205,627 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"51e3139f7f204991715b616d9c7cccaf8fc8230960a8105d75a0d02d683b67b4\"",
+      "etag": "\"7f15137b4d7f2b3bd686445c35f1b6f52fd8040a7664a6fb270ea8064152b093\"",
       "body": {
         "assets": [
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-freebsd-aarch64.tar.gz",
-            "digest": "sha256:d15851e4495a02fd4ef34be0bd8657b976a7c9f12e02d30ca3fed3319af10c9b",
-            "name": "lightcraft-0.21.1-freebsd-aarch64.tar.gz",
-            "size": 116026086
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-freebsd-aarch64.tar.gz",
+            "digest": "sha256:019f92355a78cbad06c6d55433e74ae274182b6052fd34274b605a7a9997e551",
+            "name": "lightcraft-0.22.0-freebsd-aarch64.tar.gz",
+            "size": 124995752
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-freebsd-x86_64.tar.gz",
-            "digest": "sha256:60da6d6905545c20e78632e2525ff8f543de16d45dbce6c3921ce264ee96bf56",
-            "name": "lightcraft-0.21.1-freebsd-x86_64.tar.gz",
-            "size": 121884242
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-freebsd-x86_64.tar.gz",
+            "digest": "sha256:61048f2b93372b86949654ca37d56f4ccfb28b44aa873649a75275aea7b3645c",
+            "name": "lightcraft-0.22.0-freebsd-x86_64.tar.gz",
+            "size": 132109230
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.AppImage",
-            "digest": "sha256:b446816baa6bc41501e9e705c6e757a859bc103a6348aec13e838cb376dc6e22",
-            "name": "lightcraft-0.21.1-linux-aarch64.AppImage",
-            "size": 110561800
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.AppImage",
+            "digest": "sha256:c2b0249c4923b0b0c9ad7d5d102cff13c9e6690c749b62d96709a28de145744f",
+            "name": "lightcraft-0.22.0-linux-aarch64.AppImage",
+            "size": 119040520
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.AppImage.asc",
-            "digest": "sha256:b8dcf9592284f0960de4f2f1214e2bfe6a9e22d99ae227530e5754555c6b83bd",
-            "name": "lightcraft-0.21.1-linux-aarch64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.AppImage.asc",
+            "digest": "sha256:67712763aec5a01e116d866dcce23ae81ddb5d8c83a1b58fc045e08db89546ba",
+            "name": "lightcraft-0.22.0-linux-aarch64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.AppImage.zsync",
-            "digest": "sha256:00e2dd85cc4ba5b39e5057608db718b4a445fe1b20753d422bdf1c55d37e7e49",
-            "name": "lightcraft-0.21.1-linux-aarch64.AppImage.zsync",
-            "size": 189203
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.AppImage.zsync",
+            "digest": "sha256:bbd91d7745c8e94cfa63af09e45c615dfb0786b593d265a1876d6cf01b3b2894",
+            "name": "lightcraft-0.22.0-linux-aarch64.AppImage.zsync",
+            "size": 203693
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.AppImage.zsync.asc",
-            "digest": "sha256:085526d1d23fb0a0a9c20d420bf133ed4012159fff5af0e034ec372777b53552",
-            "name": "lightcraft-0.21.1-linux-aarch64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.AppImage.zsync.asc",
+            "digest": "sha256:337e199559a033fdbdf6dcf2cdb9e5d216545c31b0deb4a1ab67ab88888d47ae",
+            "name": "lightcraft-0.22.0-linux-aarch64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.deb",
-            "digest": "sha256:815f9b7ea3fc96b2dc9cac5934f299ceab349b8ba95d7daf9c40543ae1e8437c",
-            "name": "lightcraft-0.21.1-linux-aarch64.deb",
-            "size": 119870256
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.deb",
+            "digest": "sha256:f82c9c997154f8b5d34b86996e26c2bc11dec08a7204952a72c547ea17cae266",
+            "name": "lightcraft-0.22.0-linux-aarch64.deb",
+            "size": 129596882
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.deb.asc",
-            "digest": "sha256:bb1628fe4c6af19757c93e43ab74e43432671c64c5f409ddace26a34980b821a",
-            "name": "lightcraft-0.21.1-linux-aarch64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.deb.asc",
+            "digest": "sha256:78336a0ba1c2ed31e4bb26ed243f5a99aeeb15caa9b3d8cbb412bc24ea98e214",
+            "name": "lightcraft-0.22.0-linux-aarch64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.flatpak",
-            "digest": "sha256:fe835c300dd1495a843da5529a57fbb9e6116f0e7a65828c1fdf4ae87e4e92e6",
-            "name": "lightcraft-0.21.1-linux-aarch64.flatpak",
-            "size": 82664608
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.flatpak",
+            "digest": "sha256:ef4d208188f1882eeca627ba7f5119a7284de481cabc5532d1b335d71bd37356",
+            "name": "lightcraft-0.22.0-linux-aarch64.flatpak",
+            "size": 88287656
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.flatpak.asc",
-            "digest": "sha256:d38cb0fbd067f21fa089e8e2ee2df3ceb89683aa6f6b883869414469ff146b29",
-            "name": "lightcraft-0.21.1-linux-aarch64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.flatpak.asc",
+            "digest": "sha256:71ab89c38dcef4b3c317cba15d4e44795175ece0c8052dc6d42e95acc9f48fe1",
+            "name": "lightcraft-0.22.0-linux-aarch64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.oci-manifest.json",
-            "digest": "sha256:0d7c59956d4c02728c5360599e79df29ad12957bec5f7dfb8ac28760c6f21dc9",
-            "name": "lightcraft-0.21.1-linux-aarch64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.oci-manifest.json",
+            "digest": "sha256:da43b3dad8f3e88514e0e387943fb20488cae273759b2ec552fb1dc920be8c18",
+            "name": "lightcraft-0.22.0-linux-aarch64.oci-manifest.json",
             "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.oci.sig",
-            "digest": "sha256:9a0b595a5860265bd1e055e334155d0caba9b84bc05b3ba722f683e569218aae",
-            "name": "lightcraft-0.21.1-linux-aarch64.oci.sig",
-            "size": 386
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.oci.sig",
+            "digest": "sha256:e40d8c19d797075e6c233ffe12a2847c9f7a8ce7f54e656c8e0ac98b00f1afbc",
+            "name": "lightcraft-0.22.0-linux-aarch64.oci.sig",
+            "size": 389
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.pkg.tar.zst",
-            "digest": "sha256:97b1f980cbaa0ff57519822f145bd7c31dadafd6d2d1d1970168e504af5843f9",
-            "name": "lightcraft-0.21.1-linux-aarch64.pkg.tar.zst",
-            "size": 91525499
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.pkg.tar.zst",
+            "digest": "sha256:de81b27d30fd82c178b674b06f7b52fe343f0f404d97f3ef9697f8062d37cd98",
+            "name": "lightcraft-0.22.0-linux-aarch64.pkg.tar.zst",
+            "size": 98048366
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.pkg.tar.zst.sig",
-            "digest": "sha256:adbb9efa4a8d0f8d71694987122e092c75b02dc177e7eb05619f29746e6c3ff8",
-            "name": "lightcraft-0.21.1-linux-aarch64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.pkg.tar.zst.sig",
+            "digest": "sha256:dbd2d9ecec22bddc9a95e6a84658155cc0557def7349c71d46835a894b6d4067",
+            "name": "lightcraft-0.22.0-linux-aarch64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.rpm",
-            "digest": "sha256:7cf846d291cfe0790a3b910517ca8b56bcf76e4a010d4277c99d8fc2a1dd455c",
-            "name": "lightcraft-0.21.1-linux-aarch64.rpm",
-            "size": 118997760
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.rpm",
+            "digest": "sha256:9ae341fbf72351d7973de0dccc0f7e1d21dfe9f00b21a0baa793eb53076d7215",
+            "name": "lightcraft-0.22.0-linux-aarch64.rpm",
+            "size": 128663664
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.rpm.asc",
-            "digest": "sha256:e4ae1ac513f524dfb3d870685d6c272183bb083aef0f0aeb0527be7ae441768e",
-            "name": "lightcraft-0.21.1-linux-aarch64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.rpm.asc",
+            "digest": "sha256:55e9fbc944c42bbe255d6f0a238010102775022a95aaf07796e8cb7136d3d2d6",
+            "name": "lightcraft-0.22.0-linux-aarch64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.tar.gz",
-            "digest": "sha256:ae8c557ef7028cbfaefe105c27c30cef9490d25c199803c3f1cbe072bc39d7b6",
-            "name": "lightcraft-0.21.1-linux-aarch64.tar.gz",
-            "size": 116958383
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.tar.gz",
+            "digest": "sha256:41a871f04f274eb06c215f91af01efc93b6246b03cf78df6bd5617d735250368",
+            "name": "lightcraft-0.22.0-linux-aarch64.tar.gz",
+            "size": 126314395
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.tar.gz.asc",
-            "digest": "sha256:4830224229fcdf0dc63eb9c46cedb309ab2036472eca51656e9f62e64767dd6f",
-            "name": "lightcraft-0.21.1-linux-aarch64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.tar.gz.asc",
+            "digest": "sha256:0e8ffd5e08bd7b856cb098d1fc4883a6425f0359fbc0103ee2e3f3586cb53079",
+            "name": "lightcraft-0.22.0-linux-aarch64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-riscv64.deb",
-            "digest": "sha256:fd7b41ec586f753d72e4cf7559f6f41ee59d1dc83dde75f8dea74cdbebd93343",
-            "name": "lightcraft-0.21.1-linux-riscv64.deb",
-            "size": 120788414
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.deb",
+            "digest": "sha256:a2eadf569a339f6844c5cec34a13c87454b86759236e3dc97c2a05ee68b6bb63",
+            "name": "lightcraft-0.22.0-linux-riscv64.deb",
+            "size": 130462580
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-riscv64.deb.asc",
-            "digest": "sha256:9f79d35d014b4daa63045569af871324d32c25ac79ef8cd2d210f872ba365d58",
-            "name": "lightcraft-0.21.1-linux-riscv64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.deb.asc",
+            "digest": "sha256:7e8e83d74f7ae13ae9a4cbf6d979765ed4510e53971221a285adbde587ebc0dc",
+            "name": "lightcraft-0.22.0-linux-riscv64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-riscv64.rpm",
-            "digest": "sha256:b27cd8b3e63eda945df2989534cbd9cd7cf0cd339fe8a86c3376c69128b9de15",
-            "name": "lightcraft-0.21.1-linux-riscv64.rpm",
-            "size": 120332442
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.rpm",
+            "digest": "sha256:a8feea26fbb94811a29fc759b2fcc00626f8cc5625fc1463dabd89ba3cac4338",
+            "name": "lightcraft-0.22.0-linux-riscv64.rpm",
+            "size": 129961311
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-riscv64.rpm.asc",
-            "digest": "sha256:289011a6f0e04d67899a745989ee89344c8abca63768eca63114bf4d475be3af",
-            "name": "lightcraft-0.21.1-linux-riscv64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.rpm.asc",
+            "digest": "sha256:49afae995c6eb2b4cbf11804b3b1b62cd396bd4261f25fc08fd35065a57f0899",
+            "name": "lightcraft-0.22.0-linux-riscv64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-riscv64.tar.gz",
-            "digest": "sha256:949c0d2c221a47314916c937072b4210b045bcf145d7b973459f1c26db3a42a4",
-            "name": "lightcraft-0.21.1-linux-riscv64.tar.gz",
-            "size": 119202780
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.tar.gz",
+            "digest": "sha256:5bd8ed793832117b61720282ccf4513f5a08237a1e592c5f01a6d32336fc1403",
+            "name": "lightcraft-0.22.0-linux-riscv64.tar.gz",
+            "size": 128728622
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-riscv64.tar.gz.asc",
-            "digest": "sha256:b00923db608a2362325f54fb29e653ac08da8ecd054f0abf779485977ab9ed92",
-            "name": "lightcraft-0.21.1-linux-riscv64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.tar.gz.asc",
+            "digest": "sha256:6ba307034df9f6435641194585ae865117c912309039461d0edec2db358b44a6",
+            "name": "lightcraft-0.22.0-linux-riscv64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.AppImage",
-            "digest": "sha256:c4212da22777a0000d9eb66c85b7865e9e9911f47a60207d7852b7c063ada8a9",
-            "name": "lightcraft-0.21.1-linux-x86_64.AppImage",
-            "size": 115673592
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage",
+            "digest": "sha256:ffcc2c93c821a49aea5daf3fe16e4925055d051889822e58ab115aee1aa381d3",
+            "name": "lightcraft-0.22.0-linux-x86_64.AppImage",
+            "size": 125008376
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.AppImage.asc",
-            "digest": "sha256:012748795f9e7b8dc59e74674b9a8337cdea15914cee22c123b44fcac70721dc",
-            "name": "lightcraft-0.21.1-linux-x86_64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage.asc",
+            "digest": "sha256:4d22db01531d68947845cceba860b474b32239b4fc731bdee6092994749c7503",
+            "name": "lightcraft-0.22.0-linux-x86_64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.AppImage.zsync",
-            "digest": "sha256:dbae6577e024d991dc1cde31d4709ce7231192b4adbfe82b417a68262e6c0e16",
-            "name": "lightcraft-0.21.1-linux-x86_64.AppImage.zsync",
-            "size": 197937
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage.zsync",
+            "digest": "sha256:566939f34382bffe0722b116dfc9fea702730f368e4a70a5689acfeb4e4fe9fd",
+            "name": "lightcraft-0.22.0-linux-x86_64.AppImage.zsync",
+            "size": 213890
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.AppImage.zsync.asc",
-            "digest": "sha256:ff9c04a9e09ffa8394db1bdb73b01f3c6caef3707e3d2802d0b80e35defbd734",
-            "name": "lightcraft-0.21.1-linux-x86_64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage.zsync.asc",
+            "digest": "sha256:6f820538f4c357bc1194a776a133fe14a009276778b9efd3c427ef59883174dd",
+            "name": "lightcraft-0.22.0-linux-x86_64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.deb",
-            "digest": "sha256:c91ef47bec44995d99ce58e6c748af9fa6ab1ff1c11de9e290e0b8231176dad1",
-            "name": "lightcraft-0.21.1-linux-x86_64.deb",
-            "size": 124351728
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.deb",
+            "digest": "sha256:e386b65f7a064eee76441aa1894fe41e5f840e783d3a0c7ed6b5c9638bbb7b85",
+            "name": "lightcraft-0.22.0-linux-x86_64.deb",
+            "size": 134735976
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.deb.asc",
-            "digest": "sha256:caaf246795ef7ca03c5d47b1bbd1b7e10cacdd2a950ca985491027b85def892f",
-            "name": "lightcraft-0.21.1-linux-x86_64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.deb.asc",
+            "digest": "sha256:39c54e4eab93bca093be98ae9874db46e029147cff76caf627db54f28d802d2c",
+            "name": "lightcraft-0.22.0-linux-x86_64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.flatpak",
-            "digest": "sha256:3a9aeb896dfb7b8ba1f6c86e7733912fb7aedf29b1a99eee8fe95839951f769c",
-            "name": "lightcraft-0.21.1-linux-x86_64.flatpak",
-            "size": 87712072
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.flatpak",
+            "digest": "sha256:a4b50ac0eac2978467f533e1335fd2957aeddee371e7c94f97461b2869aed7b2",
+            "name": "lightcraft-0.22.0-linux-x86_64.flatpak",
+            "size": 94351424
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.flatpak.asc",
-            "digest": "sha256:026bb86b50c6d3b32bf1d3665726f9bc860773caeef6907ae947e78f689423dc",
-            "name": "lightcraft-0.21.1-linux-x86_64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.flatpak.asc",
+            "digest": "sha256:16d3007b497f993645215d55a86fe580684573df58c6ada084a543f9a27191a5",
+            "name": "lightcraft-0.22.0-linux-x86_64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.oci-manifest.json",
-            "digest": "sha256:86bc65d80bf367aef0399876640fb78bc02bd8c743d3a9e383335345621c41f1",
-            "name": "lightcraft-0.21.1-linux-x86_64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.oci-manifest.json",
+            "digest": "sha256:1ee349e1b267cae382daabfd00942b2f3dfa1af9c3f3bc3f1f4d556d3305fcd8",
+            "name": "lightcraft-0.22.0-linux-x86_64.oci-manifest.json",
             "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.oci.sig",
-            "digest": "sha256:92982df39dc2f63dc409ceaf8e93390eba7c9bd3b57b86bf2473140f0616c1ea",
-            "name": "lightcraft-0.21.1-linux-x86_64.oci.sig",
-            "size": 382
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.oci.sig",
+            "digest": "sha256:a39ac45be175f55658af5fefc830696e7f0876dc45e8ea736a8d9ad6bbaf310b",
+            "name": "lightcraft-0.22.0-linux-x86_64.oci.sig",
+            "size": 383
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.pkg.tar.zst",
-            "digest": "sha256:84c8ac2a29611665f7e4b1078b7b1503b0564225f4ab1285448963aa92f4fec0",
-            "name": "lightcraft-0.21.1-linux-x86_64.pkg.tar.zst",
-            "size": 94672688
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.pkg.tar.zst",
+            "digest": "sha256:71693a5116b454946cf1e5a215bfad1fbfef146754e1e84088e0b63129de63c8",
+            "name": "lightcraft-0.22.0-linux-x86_64.pkg.tar.zst",
+            "size": 102005829
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.pkg.tar.zst.sig",
-            "digest": "sha256:bc328a97e2e88c973964d3b4ffc7cf2c42884b0d775b5e03ce1531ede89182a9",
-            "name": "lightcraft-0.21.1-linux-x86_64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.pkg.tar.zst.sig",
+            "digest": "sha256:2a8509519190ddcbd0c5a58ff11e74ed3bce7cd0c802d46c4ff53e8c24b7e581",
+            "name": "lightcraft-0.22.0-linux-x86_64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.rpm",
-            "digest": "sha256:7867ec9d1a6ea42aec6e2bccc5bd8119b0500bef706ff190a3da4162656f7825",
-            "name": "lightcraft-0.21.1-linux-x86_64.rpm",
-            "size": 123629139
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.rpm",
+            "digest": "sha256:4055fe01968a1c2d271b60132f9984add9e2fc8586eaada201ae857d0af8ed33",
+            "name": "lightcraft-0.22.0-linux-x86_64.rpm",
+            "size": 133954993
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.rpm.asc",
-            "digest": "sha256:0537b79c9db0842fc06c46606c9aeba1d4e0c72953c0771084f5d1da0d3ee45a",
-            "name": "lightcraft-0.21.1-linux-x86_64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.rpm.asc",
+            "digest": "sha256:fe861b47bd09a17328cddebdaf2c2f34b14c9757995d372b81cdca5892db8b8b",
+            "name": "lightcraft-0.22.0-linux-x86_64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.tar.gz",
-            "digest": "sha256:b123de16915809a79e64ba4ee3aee9e1cded6ef23b737c06f81cdc7e2f286d62",
-            "name": "lightcraft-0.21.1-linux-x86_64.tar.gz",
-            "size": 122565778
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.tar.gz",
+            "digest": "sha256:103b3178047be768d29f88616308604a3474c305575bd42f922103939f15246c",
+            "name": "lightcraft-0.22.0-linux-x86_64.tar.gz",
+            "size": 132750801
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.tar.gz.asc",
-            "digest": "sha256:3222b47d2281a67ad5f8e0780a890c5caf7bafbdcfdf9cb4fdf8b87b28691f92",
-            "name": "lightcraft-0.21.1-linux-x86_64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.tar.gz.asc",
+            "digest": "sha256:b3e46abbd2b5c259f592c68b9f7ce9c75c56d62e41521384dc677ca507706495",
+            "name": "lightcraft-0.22.0-linux-x86_64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-macos-universal.dmg",
-            "digest": "sha256:b70f46cac01390154c9adfa06822e6691b95fc270c507b0ed220a00dc588bb1e",
-            "name": "lightcraft-0.21.1-macos-universal.dmg",
-            "size": 127261345
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-macos-universal.dmg",
+            "digest": "sha256:296583a9771d5c14525d32a43f70275699303a6910774f49f14e4dcaf31a8c24",
+            "name": "lightcraft-0.22.0-macos-universal.dmg",
+            "size": 137553072
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-windows-arm64-portable.zip",
-            "digest": "sha256:ba7af25ccb555f72747c5b52c57518e57c45e846de19267a3633acabc8d5976f",
-            "name": "lightcraft-0.21.1-windows-arm64-portable.zip",
-            "size": 117844886
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-arm64-portable.zip",
+            "digest": "sha256:4da0eb4bd14138caa113fc3337b3740f5a6c7ed01afdcd7c4f2a69ac9595b0fc",
+            "name": "lightcraft-0.22.0-windows-arm64-portable.zip",
+            "size": 128116014
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-windows-arm64.msi",
-            "digest": "sha256:0b5ffa35171b8433af7d9112b2e1be7e87996b8e4222eb10859541f336061459",
-            "name": "lightcraft-0.21.1-windows-arm64.msi",
-            "size": 95531008
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-arm64.msi",
+            "digest": "sha256:7bcd0ea63b5b57cc196803e5048fac4185bf5bd5df181be7b527dc5929623b44",
+            "name": "lightcraft-0.22.0-windows-arm64.msi",
+            "size": 103284736
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-windows-x64-portable.zip",
-            "digest": "sha256:c2f195a4611bd7a314675c090b71e46e14001a232ba825edd5b6ea0ea7f616da",
-            "name": "lightcraft-0.21.1-windows-x64-portable.zip",
-            "size": 122883614
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-x64-portable.zip",
+            "digest": "sha256:7be5bb8028fc79345483e0312a9c9114e62a211e505d4b59bf09474a61032f19",
+            "name": "lightcraft-0.22.0-windows-x64-portable.zip",
+            "size": 134076804
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-windows-x64.msi",
-            "digest": "sha256:16b8f4e12c93120b2db5a5f567798d1d1f33e2f55ddee901f1c8c0f072558a25",
-            "name": "lightcraft-0.21.1-windows-x64.msi",
-            "size": 99999744
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-x64.msi",
+            "digest": "sha256:4b5aac051e096b1fd61951ab193b9223f3699cccc9f4d024bb8af8ee691effff",
+            "name": "lightcraft-0.22.0-windows-x64.msi",
+            "size": 108363776
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-cli-0.21.1-macos-universal.zip",
-            "digest": "sha256:58086b9d224d02b5ec9ed08e76da04ba1dc5d51d3c285cdea417358fa7ea06e2",
-            "name": "lightcraft-cli-0.21.1-macos-universal.zip",
-            "size": 121480540
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-cli-0.22.0-macos-universal.zip",
+            "digest": "sha256:ebe8f7f8f8e552d95cb46a5c698c4841e6028430882b5c30f2efed01ea4d6fb0",
+            "name": "lightcraft-cli-0.22.0-macos-universal.zip",
+            "size": 131905735
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-web-0.21.1.zip",
-            "digest": "sha256:57147383a46eaab3b0cc036acf9443b221450c6a19f5dc303ae165bb9678b8cb",
-            "name": "lightcraft-web-0.21.1.zip",
-            "size": 74569049
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-web-0.22.0.zip",
+            "digest": "sha256:396e1bc37c89a9066aa11ecc7362aea3842fd9c4cb85c9f8d6e1f2143cd23d28",
+            "name": "lightcraft-web-0.22.0.zip",
+            "size": 79720557
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/release-signing-key.asc",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/release-signing-key.asc",
             "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
             "name": "release-signing-key.asc",
             "size": 803
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/SHA256SUMS.txt",
-            "digest": "sha256:ae822d2f689bd1ec616895f62e32852446a4149828e858a7d35f5a4fdbd63c41",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/SHA256SUMS.txt",
+            "digest": "sha256:945fe11a241caad6f1d748b02d5cc1630cd702d596f23597f708db502f4e1ea8",
             "name": "SHA256SUMS.txt",
             "size": 5123
           },
           {
-            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/SHA256SUMS.txt.asc",
-            "digest": "sha256:2156d03d05fded2edbd01e816dae4c230300c989c738cd0d90ccb2f79ca49eca",
+            "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/SHA256SUMS.txt.asc",
+            "digest": "sha256:63409dd8bb5d5af38b44ae8f7d046110b099542934e280c8e371d0a50e251cdd",
             "name": "SHA256SUMS.txt.asc",
             "size": 228
           }
         ],
         "draft": false,
-        "name": "LightCraft v0.21.1",
+        "name": "LightCraft v0.22.0",
         "prerelease": false,
-        "tag_name": "v0.21.1"
+        "tag_name": "v0.22.0"
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"174084cdb85ffad6e184d6dc31db28f70190f46eea3c9666543a28f285016681\"",
+      "etag": "\"fde1a502a62bf132330fbecdb1d78f3268fe6e4b61ff2a3e9fb15c0cc20d72ec\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-freebsd-aarch64.tar.gz",
+              "digest": "sha256:019f92355a78cbad06c6d55433e74ae274182b6052fd34274b605a7a9997e551",
+              "name": "lightcraft-0.22.0-freebsd-aarch64.tar.gz",
+              "size": 124995752
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-freebsd-x86_64.tar.gz",
+              "digest": "sha256:61048f2b93372b86949654ca37d56f4ccfb28b44aa873649a75275aea7b3645c",
+              "name": "lightcraft-0.22.0-freebsd-x86_64.tar.gz",
+              "size": 132109230
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.AppImage",
+              "digest": "sha256:c2b0249c4923b0b0c9ad7d5d102cff13c9e6690c749b62d96709a28de145744f",
+              "name": "lightcraft-0.22.0-linux-aarch64.AppImage",
+              "size": 119040520
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.AppImage.asc",
+              "digest": "sha256:67712763aec5a01e116d866dcce23ae81ddb5d8c83a1b58fc045e08db89546ba",
+              "name": "lightcraft-0.22.0-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:bbd91d7745c8e94cfa63af09e45c615dfb0786b593d265a1876d6cf01b3b2894",
+              "name": "lightcraft-0.22.0-linux-aarch64.AppImage.zsync",
+              "size": 203693
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:337e199559a033fdbdf6dcf2cdb9e5d216545c31b0deb4a1ab67ab88888d47ae",
+              "name": "lightcraft-0.22.0-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.deb",
+              "digest": "sha256:f82c9c997154f8b5d34b86996e26c2bc11dec08a7204952a72c547ea17cae266",
+              "name": "lightcraft-0.22.0-linux-aarch64.deb",
+              "size": 129596882
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.deb.asc",
+              "digest": "sha256:78336a0ba1c2ed31e4bb26ed243f5a99aeeb15caa9b3d8cbb412bc24ea98e214",
+              "name": "lightcraft-0.22.0-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.flatpak",
+              "digest": "sha256:ef4d208188f1882eeca627ba7f5119a7284de481cabc5532d1b335d71bd37356",
+              "name": "lightcraft-0.22.0-linux-aarch64.flatpak",
+              "size": 88287656
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.flatpak.asc",
+              "digest": "sha256:71ab89c38dcef4b3c317cba15d4e44795175ece0c8052dc6d42e95acc9f48fe1",
+              "name": "lightcraft-0.22.0-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:da43b3dad8f3e88514e0e387943fb20488cae273759b2ec552fb1dc920be8c18",
+              "name": "lightcraft-0.22.0-linux-aarch64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.oci.sig",
+              "digest": "sha256:e40d8c19d797075e6c233ffe12a2847c9f7a8ce7f54e656c8e0ac98b00f1afbc",
+              "name": "lightcraft-0.22.0-linux-aarch64.oci.sig",
+              "size": 389
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:de81b27d30fd82c178b674b06f7b52fe343f0f404d97f3ef9697f8062d37cd98",
+              "name": "lightcraft-0.22.0-linux-aarch64.pkg.tar.zst",
+              "size": 98048366
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:dbd2d9ecec22bddc9a95e6a84658155cc0557def7349c71d46835a894b6d4067",
+              "name": "lightcraft-0.22.0-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.rpm",
+              "digest": "sha256:9ae341fbf72351d7973de0dccc0f7e1d21dfe9f00b21a0baa793eb53076d7215",
+              "name": "lightcraft-0.22.0-linux-aarch64.rpm",
+              "size": 128663664
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.rpm.asc",
+              "digest": "sha256:55e9fbc944c42bbe255d6f0a238010102775022a95aaf07796e8cb7136d3d2d6",
+              "name": "lightcraft-0.22.0-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.tar.gz",
+              "digest": "sha256:41a871f04f274eb06c215f91af01efc93b6246b03cf78df6bd5617d735250368",
+              "name": "lightcraft-0.22.0-linux-aarch64.tar.gz",
+              "size": 126314395
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:0e8ffd5e08bd7b856cb098d1fc4883a6425f0359fbc0103ee2e3f3586cb53079",
+              "name": "lightcraft-0.22.0-linux-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.deb",
+              "digest": "sha256:a2eadf569a339f6844c5cec34a13c87454b86759236e3dc97c2a05ee68b6bb63",
+              "name": "lightcraft-0.22.0-linux-riscv64.deb",
+              "size": 130462580
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.deb.asc",
+              "digest": "sha256:7e8e83d74f7ae13ae9a4cbf6d979765ed4510e53971221a285adbde587ebc0dc",
+              "name": "lightcraft-0.22.0-linux-riscv64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.rpm",
+              "digest": "sha256:a8feea26fbb94811a29fc759b2fcc00626f8cc5625fc1463dabd89ba3cac4338",
+              "name": "lightcraft-0.22.0-linux-riscv64.rpm",
+              "size": 129961311
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.rpm.asc",
+              "digest": "sha256:49afae995c6eb2b4cbf11804b3b1b62cd396bd4261f25fc08fd35065a57f0899",
+              "name": "lightcraft-0.22.0-linux-riscv64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.tar.gz",
+              "digest": "sha256:5bd8ed793832117b61720282ccf4513f5a08237a1e592c5f01a6d32336fc1403",
+              "name": "lightcraft-0.22.0-linux-riscv64.tar.gz",
+              "size": 128728622
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:6ba307034df9f6435641194585ae865117c912309039461d0edec2db358b44a6",
+              "name": "lightcraft-0.22.0-linux-riscv64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage",
+              "digest": "sha256:ffcc2c93c821a49aea5daf3fe16e4925055d051889822e58ab115aee1aa381d3",
+              "name": "lightcraft-0.22.0-linux-x86_64.AppImage",
+              "size": 125008376
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage.asc",
+              "digest": "sha256:4d22db01531d68947845cceba860b474b32239b4fc731bdee6092994749c7503",
+              "name": "lightcraft-0.22.0-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:566939f34382bffe0722b116dfc9fea702730f368e4a70a5689acfeb4e4fe9fd",
+              "name": "lightcraft-0.22.0-linux-x86_64.AppImage.zsync",
+              "size": 213890
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:6f820538f4c357bc1194a776a133fe14a009276778b9efd3c427ef59883174dd",
+              "name": "lightcraft-0.22.0-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.deb",
+              "digest": "sha256:e386b65f7a064eee76441aa1894fe41e5f840e783d3a0c7ed6b5c9638bbb7b85",
+              "name": "lightcraft-0.22.0-linux-x86_64.deb",
+              "size": 134735976
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.deb.asc",
+              "digest": "sha256:39c54e4eab93bca093be98ae9874db46e029147cff76caf627db54f28d802d2c",
+              "name": "lightcraft-0.22.0-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.flatpak",
+              "digest": "sha256:a4b50ac0eac2978467f533e1335fd2957aeddee371e7c94f97461b2869aed7b2",
+              "name": "lightcraft-0.22.0-linux-x86_64.flatpak",
+              "size": 94351424
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.flatpak.asc",
+              "digest": "sha256:16d3007b497f993645215d55a86fe580684573df58c6ada084a543f9a27191a5",
+              "name": "lightcraft-0.22.0-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:1ee349e1b267cae382daabfd00942b2f3dfa1af9c3f3bc3f1f4d556d3305fcd8",
+              "name": "lightcraft-0.22.0-linux-x86_64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.oci.sig",
+              "digest": "sha256:a39ac45be175f55658af5fefc830696e7f0876dc45e8ea736a8d9ad6bbaf310b",
+              "name": "lightcraft-0.22.0-linux-x86_64.oci.sig",
+              "size": 383
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:71693a5116b454946cf1e5a215bfad1fbfef146754e1e84088e0b63129de63c8",
+              "name": "lightcraft-0.22.0-linux-x86_64.pkg.tar.zst",
+              "size": 102005829
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:2a8509519190ddcbd0c5a58ff11e74ed3bce7cd0c802d46c4ff53e8c24b7e581",
+              "name": "lightcraft-0.22.0-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.rpm",
+              "digest": "sha256:4055fe01968a1c2d271b60132f9984add9e2fc8586eaada201ae857d0af8ed33",
+              "name": "lightcraft-0.22.0-linux-x86_64.rpm",
+              "size": 133954993
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.rpm.asc",
+              "digest": "sha256:fe861b47bd09a17328cddebdaf2c2f34b14c9757995d372b81cdca5892db8b8b",
+              "name": "lightcraft-0.22.0-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.tar.gz",
+              "digest": "sha256:103b3178047be768d29f88616308604a3474c305575bd42f922103939f15246c",
+              "name": "lightcraft-0.22.0-linux-x86_64.tar.gz",
+              "size": 132750801
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:b3e46abbd2b5c259f592c68b9f7ce9c75c56d62e41521384dc677ca507706495",
+              "name": "lightcraft-0.22.0-linux-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-macos-universal.dmg",
+              "digest": "sha256:296583a9771d5c14525d32a43f70275699303a6910774f49f14e4dcaf31a8c24",
+              "name": "lightcraft-0.22.0-macos-universal.dmg",
+              "size": 137553072
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-arm64-portable.zip",
+              "digest": "sha256:4da0eb4bd14138caa113fc3337b3740f5a6c7ed01afdcd7c4f2a69ac9595b0fc",
+              "name": "lightcraft-0.22.0-windows-arm64-portable.zip",
+              "size": 128116014
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-arm64.msi",
+              "digest": "sha256:7bcd0ea63b5b57cc196803e5048fac4185bf5bd5df181be7b527dc5929623b44",
+              "name": "lightcraft-0.22.0-windows-arm64.msi",
+              "size": 103284736
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-x64-portable.zip",
+              "digest": "sha256:7be5bb8028fc79345483e0312a9c9114e62a211e505d4b59bf09474a61032f19",
+              "name": "lightcraft-0.22.0-windows-x64-portable.zip",
+              "size": 134076804
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-x64.msi",
+              "digest": "sha256:4b5aac051e096b1fd61951ab193b9223f3699cccc9f4d024bb8af8ee691effff",
+              "name": "lightcraft-0.22.0-windows-x64.msi",
+              "size": 108363776
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-cli-0.22.0-macos-universal.zip",
+              "digest": "sha256:ebe8f7f8f8e552d95cb46a5c698c4841e6028430882b5c30f2efed01ea4d6fb0",
+              "name": "lightcraft-cli-0.22.0-macos-universal.zip",
+              "size": 131905735
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-web-0.22.0.zip",
+              "digest": "sha256:396e1bc37c89a9066aa11ecc7362aea3842fd9c4cb85c9f8d6e1f2143cd23d28",
+              "name": "lightcraft-web-0.22.0.zip",
+              "size": 79720557
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
+              "name": "release-signing-key.asc",
+              "size": 803
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/SHA256SUMS.txt",
+              "digest": "sha256:945fe11a241caad6f1d748b02d5cc1630cd702d596f23597f708db502f4e1ea8",
+              "name": "SHA256SUMS.txt",
+              "size": 5123
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/SHA256SUMS.txt.asc",
+              "digest": "sha256:63409dd8bb5d5af38b44ae8f7d046110b099542934e280c8e371d0a50e251cdd",
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228
+            }
+          ],
+          "draft": false,
+          "name": "LightCraft v0.22.0",
+          "prerelease": false,
+          "tag_name": "v0.22.0"
+        },
         {
           "assets": [
             {
@@ -109091,7 +110323,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"2670e89858870a16fea9b633f8e4f763df7991c7f08a3601a32ed80c9d2f24a0\"",
+      "etag": "\"b9fc970be0b97f633fe6d2d9c577ee155464f8ff95d1ae3f6eee92cd87703234\"",
       "body": {
         "assets": [
           {
@@ -109402,7 +110634,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"9c873c9bf790cb78d9d66c2d9d8811210a0a5ff4d53380e38f2287ceebea790d\"",
+      "etag": "\"96e5df8c5b333ffc308d866cd393cc1e8111d3cffabac02ffbfb3c0ea2ee63ac\"",
       "body": [
         {
           "assets": [
@@ -111517,7 +112749,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"697085abfee0656978b4cdb958e9ab8441490e2c77a5b9c9d0d75cdf9bc81b32\"",
+      "etag": "\"9499a65c7e5f3c70ced1e9e9bfe53879a52b633b1f53ff91f9bfe41e3f317b76\"",
       "body": {
         "assets": [
           {
@@ -111852,7 +113084,7 @@
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"68c61a7c5084d29148e75a3dc9815a85d4bddf3e692ad9a88a5c36eb806dbad1\"",
+      "etag": "\"3638c9843558567fe16f69a75f1edc16fd1b0e6efde3bfef7e7a1ed4b6748e20\"",
       "body": [
         {
           "assets": [
@@ -117213,7 +118445,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"78c31a96e2826ff13bfb419d31d0b852c707454fc54cae2cdf873bf903ce23bf\"",
+      "etag": "\"088ca432844c6fb50081e50d487824d621f45d89260c2a2573d94065c2789865\"",
       "body": {
         "assets": [
           {
@@ -117536,7 +118768,7 @@
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"2b8f84c3046b5196944c92280df4efb4365af63f3dabc0b605a752ad24825bbc\"",
+      "etag": "\"31d38403b1ce756a4cf9377c71d9f94e16b1ab95aff0f666c3e45d54b588a1c9\"",
       "body": [
         {
           "assets": [
@@ -123149,7 +124381,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"2ac9af16b09ef76e6a8f91101fed565860463aa81324db8b17c834fa0778d0c4\"",
+      "etag": "\"e55401cba9522493050ab53701887587600476fcd44fdd1d8cbd5a18043a2f24\"",
       "body": {
         "assets": [
           {
@@ -123460,7 +124692,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"6b19b3879d941baa9c2c955dbcff4bde7c5d0c3590010cae46725813872f34e8\"",
+      "etag": "\"07f6e9fc85fbeda5cc0f3a7b90725acb0baf288ebed7d77afdf729c24deea789\"",
       "body": [
         {
           "assets": [
@@ -127441,7 +128673,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"d44ebe8afd9e34aeff15c24befc32fa863e3fbb09a4bcbdc18bfa9e57b33a2f5\"",
+      "etag": "\"b064ea50c9ca8e3944e1a04934c4108b20844cca01782d4f56e4150881cb4cdf\"",
       "body": {
         "assets": [
           {
@@ -127752,7 +128984,7 @@
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"c1dcf4647bdcd3f2195f5a1bf5749ee36acc7a4d0fdaac395ee90b0beb2b8f42\"",
+      "etag": "\"a43dad5f44ff43a722f9dd4aa4eea1c638c42829665ff704be147822196dc471\"",
       "body": [
         {
           "assets": [
@@ -130069,7 +131301,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"8aad38eddebe2317fff2b4f344510381d8d1ad3bfb64ff2bbf14366881ee330f\"",
+      "etag": "\"b022c74d2aac54c2a0b2e31b62005730317b968f476e6119f4094ea444976556\"",
       "body": {
         "assets": [
           {
@@ -130380,7 +131612,7 @@
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"ad928c7a854beea7f7d496af1b2ee73c3c0e20d9227935e9f7c96116687e2860\"",
+      "etag": "\"9ba091a5a002c814ffa8107dbe7aa4c5660963870a366d13d06fd97aa2068bf4\"",
       "body": [
         {
           "assets": [
@@ -135361,7 +136593,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"4c15a55e074d55290bb2aafb0d8f83510912c7ee0517e0c2a30b90a62227710c\"",
+      "etag": "\"6dc470dbdfb0cf5298d60568ac560ff93610953d340ab7fb7560630d23419842\"",
       "body": {
         "assets": [
           {
@@ -135672,7 +136904,7 @@
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"9a7e34029631ac29d62661c1f174fca37340a5d6a41399f33f4285aec97faa9a\"",
+      "etag": "\"3e81fbeefc93bc6827aa5c205f8f19f2f8de08eca1c29c152e2a649d0c9c524a\"",
       "body": [
         {
           "assets": [
