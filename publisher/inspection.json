@@ -18130,6 +18130,34 @@
         "inspector_version": 1
       },
       "used": 1795906698
+    },
+    {
+      "repository": "storytold/gridcraft",
+      "evidence": {
+        "tag": "v0.20.0",
+        "asset_name": "gridcraft-0.20.0-windows-arm64.msi",
+        "digest": "sha256:841ae65abaec15cc2470b18573a0253e6db838ad9794615ddd6c9d81197f3a7e",
+        "size": 47099904,
+        "os": "windows",
+        "architecture": "arm64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1795926732
+    },
+    {
+      "repository": "storytold/gridcraft",
+      "evidence": {
+        "tag": "v0.20.0",
+        "asset_name": "gridcraft-0.20.0-windows-x64.msi",
+        "digest": "sha256:1c257edf62fad88e4bf0a737e22a635230b9181cb4452725c0aeb69c4e7e388d",
+        "size": 50204672,
+        "os": "windows",
+        "architecture": "x64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1795926732
     }
   ],
   "attempts": {
@@ -18580,6 +18608,8 @@
     "storytold/gridcraft:v0.19.0:gridcraft-0.19.0-windows-x64.msi:sha256:cdd95bbf515c0477644038d769ecab5adc8b615d2d46307c6514c459e28fa8c9": 1794416320,
     "storytold/gridcraft:v0.19.1:gridcraft-0.19.1-windows-arm64.msi:sha256:0abe35b53a9dca7a01070292cb3703ea80894c6541b77f2269b2310977ef1b98": 1794442392,
     "storytold/gridcraft:v0.19.1:gridcraft-0.19.1-windows-x64.msi:sha256:a6d8532feefeb012167b5adeda39db6ade454a732e2c5b2daf4fe30ce074609c": 1794442393,
+    "storytold/gridcraft:v0.20.0:gridcraft-0.20.0-windows-arm64.msi:sha256:841ae65abaec15cc2470b18573a0253e6db838ad9794615ddd6c9d81197f3a7e": 1795926730,
+    "storytold/gridcraft:v0.20.0:gridcraft-0.20.0-windows-x64.msi:sha256:1c257edf62fad88e4bf0a737e22a635230b9181cb4452725c0aeb69c4e7e388d": 1795926732,
     "storytold/gridcraft:v0.3.0:gridcraft-0.3.0-windows-arm64.msi:sha256:2ae9adb0009c3503ad9ac4d6fd675265bab66aac2ca9cec1a5b33befe50d4afa": 1793539926,
     "storytold/gridcraft:v0.3.0:gridcraft-0.3.0-windows-x64.msi:sha256:0764d69b1e600d49ac9eacb1ecfb0f1ac4aa416c16549b9babc28780c2fcfb84": 1793536392,
     "storytold/gridcraft:v0.3.0:gridcraft-0.3.0-windows-x86.msi:sha256:840b21d5154fe7f6251505cb7092d3981a446d36b942212a63e5c720d28a8bac": 1793536392,
