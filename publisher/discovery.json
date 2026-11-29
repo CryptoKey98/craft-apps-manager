@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1795940108,
+      "checked_at": 1795943750,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1795940108,
+      "checked_at": 1795943751,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,7 +2350,7 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1795940109,
+      "checked_at": 1795943752,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -6713,7 +6713,7 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1795940110,
+      "checked_at": 1795943753,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -11202,7 +11202,7 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1795940111,
+      "checked_at": 1795943754,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -16379,9 +16379,317 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1795940113,
-      "latest_tag": "v0.25.1",
+      "checked_at": 1795943755,
+      "latest_tag": "v0.26.0",
       "releases": [
+        {
+          "tag_name": "v0.26.0",
+          "name": "EffectCraft v0.26.0",
+          "draft": false,
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "effectcraft-0.26.0-freebsd-aarch64.tar.gz",
+              "size": 98657027,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-freebsd-aarch64.tar.gz",
+              "digest": "sha256:81e6aa48fa604fcc3295f40f1e6a239ff9720fd38505dccfb0da46878b355f15"
+            },
+            {
+              "name": "effectcraft-0.26.0-freebsd-x86_64.tar.gz",
+              "size": 107111239,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-freebsd-x86_64.tar.gz",
+              "digest": "sha256:512e22c8d443b82499a720f2f6cff80d151a8c60ce70a6344227fea8a9c5a02c"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.AppImage",
+              "size": 86702600,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage",
+              "digest": "sha256:a48eaf0d46ac5dff4f9d954dc1509a85d5b498c6c488ccc46de400c7c4096afe"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.asc",
+              "digest": "sha256:a4018545cf83610269f4f7cd99c50402479cef8392b042252076974e8157d852"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.AppImage.zsync",
+              "size": 296605,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:7cdbab7fa5ead1b68aa54963bf401634fc453e08dc0c9f6e17fb570262b4bb80"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:9e6cce75c6990f9c1d49b8237bd58b7ff6a56d6804551b486d03df2fe080859f"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.deb",
+              "size": 98942644,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.deb",
+              "digest": "sha256:7f4701cc1e2528d001ea802aad08d7709f75fbbe580ada63fce558384e6b4f71"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.deb.asc",
+              "digest": "sha256:f31945b835f73a1a8bb4c3fdc3afca334acb7db5ac686fe43f4212badbdd1afb"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.flatpak",
+              "size": 57429152,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.flatpak",
+              "digest": "sha256:ff328706e780f8ed5a3e88eeb4efd0790f402b922280327981b984345c2c4b66"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.flatpak.asc",
+              "digest": "sha256:7500d87d2f325dbd125ed1440a2522bc3a3427b7fae82b10c807dab2742d7159"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.oci-manifest.json",
+              "size": 493,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:020d61203297a32d3b627ca48d9c561a25f1ee0fab9d82f2d3b8aad2ff2456a8"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.oci.sig",
+              "size": 383,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.oci.sig",
+              "digest": "sha256:fe76531d6ce1f7c8f19652f305ac9f1a8f0ca2a9c8c04aa2826ce96ed6edb2c7"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.pkg.tar.zst",
+              "size": 66312404,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:199afd9fa5004c2916e2b015d169ba66c6d6e0cb85bd10dcb93f0af224e1c852"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:8c19d3ee6dc67c2bd34d73cc8e59e708b4a9d7e682492d6dd5bd5e416e32a817"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.rpm",
+              "size": 97904861,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.rpm",
+              "digest": "sha256:490d1eea9a38b57f9d9f8979e8d315b7949cc3ad34c938f331c2d4eccfca3a3c"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.rpm.asc",
+              "digest": "sha256:2fcc5462dcf2f307a03660f37d3191830368d8359fad9289af91caadb0e63ffe"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.tar.gz",
+              "size": 94370583,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.tar.gz",
+              "digest": "sha256:4a91cf28ab393173e5fee65db7d83b35ca0bf7ac2fa9d1294217603d12973fce"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-aarch64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:8e1f2c6c5e33f95d6996a91fa82401eff7e54bf00ad69ca134c114eab3d796b4"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-riscv64.deb",
+              "size": 101053488,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.deb",
+              "digest": "sha256:5f38a5f01aaacfd6e0d86e7c5ab4e0811630c4b0cfb7d1779f28889b84332355"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-riscv64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.deb.asc",
+              "digest": "sha256:06abd6a4ea46d5307e00abac55e712f37932dae1f15ec60fde99cc05adf52a0c"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-riscv64.rpm",
+              "size": 100742167,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.rpm",
+              "digest": "sha256:15e4bfa2e42e506b1beb20ae6276682618d81aae7d22f9f355c5b0db498174a8"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-riscv64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.rpm.asc",
+              "digest": "sha256:0e2b54f381f26c4909e33e3d396297c08a6d0fc038df1b5735cf8103886f5530"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-riscv64.tar.gz",
+              "size": 98903157,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.tar.gz",
+              "digest": "sha256:95816a73901e664ce99f5eef8944c1bf89c0587ed38413e9eccd34406adf0e5b"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-riscv64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:1454499c4c7a3dedd2ae3e3ce63bad99c423bbe4edea6039d24412d6ac6da433"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.AppImage",
+              "size": 93252088,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.AppImage",
+              "digest": "sha256:34bb3aa28e07ad910651337b56488d8f231e5e8fc643da6678279e6607b25e8b"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.AppImage.asc",
+              "digest": "sha256:3adabb3ae07ae69b1c0e15a5d141534feac86873bc0c7d49ed491aef566f77a5"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.AppImage.zsync",
+              "size": 318989,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:3572adedcab0f7c711cbb3601a1eebef3ce3db68eaec9c0f9d80b45f76ca0069"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:2ebbe38e0ff886f13392cfe7bf16571e2d54400b53ca5d3e745e02bdac15cc6d"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.deb",
+              "size": 103839392,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.deb",
+              "digest": "sha256:b14ea7e47d32d7445e0d107373528b619c49bccf3a9715e400b6f5632b5ee0d5"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.deb.asc",
+              "digest": "sha256:b9b9f28b0b5bc7fbbe4c6d37099c1eced3666acf324863426c655521a366bc31"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.flatpak",
+              "size": 65533328,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.flatpak",
+              "digest": "sha256:90649e992b064cb5c067855daccb19f3a3d832e3a4335bf43441cfae30e30e70"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.flatpak.asc",
+              "digest": "sha256:a7549a8264acabad481a0861c0b39aa36c37f6fbd67531128ae7b45babcbbc03"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:35100ce922ba8b06674851124c455487a82a66f925489ff7a29e611fd4f44178"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.oci.sig",
+              "size": 386,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.oci.sig",
+              "digest": "sha256:da8e9cae34e9f25eddc06400840a27c9a13b3ee2c13b3f9f8278430113873eab"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.pkg.tar.zst",
+              "size": 70795333,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:0bfd3f72e4a58f612a7fc9ed0139d25e7c044acacd0b728def816704751b71a3"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:7d4a18f6d633369f860e5b6ce096a2cb6fadea07b97b1364c4f2510ae2cd043c"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.rpm",
+              "size": 103113023,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.rpm",
+              "digest": "sha256:17b2ecc9e6ee434b72f30fe4423239dcba561e4a5188a6af6c1c54ae9f638ddb"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.rpm.asc",
+              "digest": "sha256:5f61dd90238fe04fc155fc3f01027f7682dad0459428589670da8439455c1b4e"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.tar.gz",
+              "size": 101442529,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.tar.gz",
+              "digest": "sha256:d176035efd5abb0a8b55e387504aa9cf71d00b4fbd562d20f68fadf6fec73757"
+            },
+            {
+              "name": "effectcraft-0.26.0-linux-x86_64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:ea6009b058f82becfc3c91a412e35a13fddfad15ac4b57bb451f98350635c72e"
+            },
+            {
+              "name": "effectcraft-0.26.0-macos-universal.dmg",
+              "size": 102578691,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-macos-universal.dmg",
+              "digest": "sha256:0e522f524168be056d575c216f8ff0c94ecf917f3b1f806e352c82af60209179"
+            },
+            {
+              "name": "effectcraft-0.26.0-windows-arm64-portable.zip",
+              "size": 97664199,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-arm64-portable.zip",
+              "digest": "sha256:16518d05ecd741c55ff09460e1837c660609457135b989b7a4abf98db1e7498c"
+            },
+            {
+              "name": "effectcraft-0.26.0-windows-arm64.msi",
+              "size": 70799360,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-arm64.msi",
+              "digest": "sha256:e7556c55d88d97a7b5f1906667d95bc847ca9f9b91f587e6d2cb0cd9bb1742a3"
+            },
+            {
+              "name": "effectcraft-0.26.0-windows-x64-portable.zip",
+              "size": 105762067,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64-portable.zip",
+              "digest": "sha256:f644a1b66f91051e338f01370fb05932f6115dbfefb197f82d8fa6afa5bea20d"
+            },
+            {
+              "name": "effectcraft-0.26.0-windows-x64.msi",
+              "size": 79441920,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64.msi",
+              "digest": "sha256:719f99df027970209265d625e45229799187b5370bf77e1274bb5bbca911c6b7"
+            },
+            {
+              "name": "effectcraft-cli-0.26.0-macos-universal.zip",
+              "size": 97277056,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-cli-0.26.0-macos-universal.zip",
+              "digest": "sha256:07bab56824ada3801cefee396beb901b275196fcbe9da80dc967744dc1703a90"
+            },
+            {
+              "name": "effectcraft-web-0.26.0.zip",
+              "size": 28492575,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-web-0.26.0.zip",
+              "digest": "sha256:90a61a506926a33ea283c4949bbb3eb0856373e91dae989dd5ce2b213e663c9a"
+            },
+            {
+              "name": "release-signing-key.asc",
+              "size": 803,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 5170,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/SHA256SUMS.txt",
+              "digest": "sha256:4dde5f22e489c323842fb0833a13999d0c212e5ef9ec49f2aa9656d153fc95ce"
+            },
+            {
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/SHA256SUMS.txt.asc",
+              "digest": "sha256:640b93da5d6afd2d925cfc50168899fe9d0e181567b9003acf7d3774e9e7b338"
+            }
+          ]
+        },
         {
           "tag_name": "v0.25.1",
           "name": "EffectCraft v0.25.1",
@@ -21740,7 +22048,7 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1795940114,
+      "checked_at": 1795943756,
       "latest_tag": "v0.18.1",
       "releases": [
         {
@@ -26089,7 +26397,7 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1795940115,
+      "checked_at": 1795943757,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -30746,7 +31054,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1795940116,
+      "checked_at": 1795943758,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -35115,7 +35423,7 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1795940117,
+      "checked_at": 1795943759,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -39924,7 +40232,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1795940118,
+      "checked_at": 1795943760,
       "latest_tag": "v0.4.1",
       "releases": [
         {
@@ -41997,7 +42305,7 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1795940119,
+      "checked_at": 1795943761,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -47360,7 +47668,7 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1795940120,
+      "checked_at": 1795943762,
       "latest_tag": "v0.23.1",
       "releases": [
         {
@@ -52467,7 +52775,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1795940121,
+      "checked_at": 1795943763,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -56714,7 +57022,7 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1795940122,
+      "checked_at": 1795943763,
       "latest_tag": "v0.6.1",
       "releases": [
         {
@@ -58989,7 +59297,7 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1795940123,
+      "checked_at": 1795943764,
       "latest_tag": "v0.24.1",
       "releases": [
         {
@@ -63972,7 +64280,7 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1795940124,
+      "checked_at": 1795943765,
       "latest_tag": "v0.19.1",
       "releases": [
         {
@@ -68367,7 +68675,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"69121e2f9164a0d10c0586ef2702e4e8fdc81cbc6c07739955fc37b3bc1aca17\"",
+      "etag": "\"4070ad5f6c81fb9de8d1a0c7d943bdda9337e3182a5f260aaa1f5beca1bd1e68\"",
       "body": {
         "assets": [
           {
@@ -68684,7 +68992,7 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"5ddc5190ca542c19d18a4d62221d07cc926bf3654f9aa7e4219f6e4a1f852c25\"",
+      "etag": "\"9e04e8ed80ee2e8b1631b2c6aeea21cc77abba7fdc435fab5da490cf261abfd8\"",
       "body": [
         {
           "assets": [
@@ -70201,7 +70509,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"f8a7c8624921b813c2e1c84fd1249dd7c1ffb379ded5a181a1a8bf66019698bb\"",
+      "etag": "\"d7fe8987f0bdc2e1cb11baf44ada08e0244f027a0aaa9f55cbacfeddd1f55177\"",
       "body": {
         "assets": [
           {
@@ -70482,7 +70790,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"b464b73496ec16a5da6b896d9c15a3b9188a4d94ac71a35c7d6a3c7f65d49859\"",
+      "etag": "\"8bae28cc6cf0228eaac953aa82a299108483b324dc6711abb8081679db9e657c\"",
       "body": [
         {
           "assets": [
@@ -71565,7 +71873,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"ec6342bc960f6207d38de77e8531ddaeda4d7912df991091c743ef21c1e7f588\"",
+      "etag": "\"bfe70b8e12b50db232e2b2fb200d98ffaaef4cf2f6b28a5eaef7bd53b9cbb0ec\"",
       "body": {
         "assets": [
           {
@@ -71876,7 +72184,7 @@
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"cc72d4dd0823012a909051ad8b7941a53358c8e5d7e177f3e429623363165cff\"",
+      "etag": "\"ad8e99195ec40f46d030bdb4d64df0d4a6958fa5d1f5bd311783e2332a9bb4bf\"",
       "body": [
         {
           "assets": [
@@ -76581,7 +76889,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"05a65dbb229b22de5a0238fec2cdf83f2def9a37eb8ad18556839a13fe4d076f\"",
+      "etag": "\"dd2a4f359579509f836b15a2e798fb568715c69ea8b87e1236cf8bc578cc0d1b\"",
       "body": {
         "assets": [
           {
@@ -76892,7 +77200,7 @@
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"84799a059f1742deb767178a4f072754e8b0a5750d7e4b8420507bea25ee0833\"",
+      "etag": "\"9c72df2efbd19f3114d6a2b245f7feccb293866f754ebf2293b577554a4b0f15\"",
       "body": [
         {
           "assets": [
@@ -81635,7 +81943,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"878f989650b157db05b70316176d668c8805afaf461bf4aa63f8c6d7a3b7854a\"",
+      "etag": "\"9e59eac862fb5256e5fc74f093ebf48b28620a008ae98ae5785c5cce2aee13c8\"",
       "body": {
         "assets": [
           {
@@ -81946,7 +82254,7 @@
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"e2b7454e186aceef3746c266ec88f91850b7419b9e3d99caa993f9d8e2dac5af\"",
+      "etag": "\"0f3d4132321fcb6e20a33c43af996e6f964e704e96877b34b44aa121172d7e87\"",
       "body": [
         {
           "assets": [
@@ -87421,319 +87729,627 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"b890d7a5f379b061852ad85caf9d3ceadd835af19b35e1cd6bee04b244be1725\"",
+      "etag": "\"05d0141506f98f7e92f4e615ae14f989a266c424175c8626d9bcd91a74d83cb0\"",
       "body": {
         "assets": [
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-freebsd-aarch64.tar.gz",
-            "digest": "sha256:70db3cd6538f95fd9da6db50434d7dae004d78cc59a3d35fea4d42191641a30b",
-            "name": "effectcraft-0.25.1-freebsd-aarch64.tar.gz",
-            "size": 86482061
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-freebsd-aarch64.tar.gz",
+            "digest": "sha256:81e6aa48fa604fcc3295f40f1e6a239ff9720fd38505dccfb0da46878b355f15",
+            "name": "effectcraft-0.26.0-freebsd-aarch64.tar.gz",
+            "size": 98657027
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-freebsd-x86_64.tar.gz",
-            "digest": "sha256:acf6556d1c4429598dbc5e3f45f8b7231fda92dbf64c697e6a1b5713c1e8f031",
-            "name": "effectcraft-0.25.1-freebsd-x86_64.tar.gz",
-            "size": 89068438
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-freebsd-x86_64.tar.gz",
+            "digest": "sha256:512e22c8d443b82499a720f2f6cff80d151a8c60ce70a6344227fea8a9c5a02c",
+            "name": "effectcraft-0.26.0-freebsd-x86_64.tar.gz",
+            "size": 107111239
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.AppImage",
-            "digest": "sha256:7ac2fb9ef37a91c7425134f1f0b8eac0791a531934925298ded03da1c87ec6cc",
-            "name": "effectcraft-0.25.1-linux-aarch64.AppImage",
-            "size": 76823048
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage",
+            "digest": "sha256:a48eaf0d46ac5dff4f9d954dc1509a85d5b498c6c488ccc46de400c7c4096afe",
+            "name": "effectcraft-0.26.0-linux-aarch64.AppImage",
+            "size": 86702600
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.AppImage.asc",
-            "digest": "sha256:f733f9faca7b1aded052e2872188de4a79e3f8f4d8e628ab9740132a1caab2f2",
-            "name": "effectcraft-0.25.1-linux-aarch64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.asc",
+            "digest": "sha256:a4018545cf83610269f4f7cd99c50402479cef8392b042252076974e8157d852",
+            "name": "effectcraft-0.26.0-linux-aarch64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.AppImage.zsync",
-            "digest": "sha256:152c98d25c2d937661c483ecdf2ad60a5eded6ed6f56111d719a2e5a2e5a702f",
-            "name": "effectcraft-0.25.1-linux-aarch64.AppImage.zsync",
-            "size": 262837
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.zsync",
+            "digest": "sha256:7cdbab7fa5ead1b68aa54963bf401634fc453e08dc0c9f6e17fb570262b4bb80",
+            "name": "effectcraft-0.26.0-linux-aarch64.AppImage.zsync",
+            "size": 296605
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.AppImage.zsync.asc",
-            "digest": "sha256:6b35f4c2f8856fc2bb281314ff1b2ce153130f805cbb28c20e994c93d4b44d09",
-            "name": "effectcraft-0.25.1-linux-aarch64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.zsync.asc",
+            "digest": "sha256:9e6cce75c6990f9c1d49b8237bd58b7ff6a56d6804551b486d03df2fe080859f",
+            "name": "effectcraft-0.26.0-linux-aarch64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.deb",
-            "digest": "sha256:b00f252832557db9d217dd5fb7a664b52482483786a35ab7d6cbf68ac8c72e53",
-            "name": "effectcraft-0.25.1-linux-aarch64.deb",
-            "size": 87390440
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.deb",
+            "digest": "sha256:7f4701cc1e2528d001ea802aad08d7709f75fbbe580ada63fce558384e6b4f71",
+            "name": "effectcraft-0.26.0-linux-aarch64.deb",
+            "size": 98942644
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.deb.asc",
-            "digest": "sha256:fc09a8a7eee0063e7be0a7ff0217dfcd8816641f609acaf2b82fef1ea2732782",
-            "name": "effectcraft-0.25.1-linux-aarch64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.deb.asc",
+            "digest": "sha256:f31945b835f73a1a8bb4c3fdc3afca334acb7db5ac686fe43f4212badbdd1afb",
+            "name": "effectcraft-0.26.0-linux-aarch64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.flatpak",
-            "digest": "sha256:99d76498763c020dfccc1ef74265be34d267df6dddbd774dbf38a6dbb448eec6",
-            "name": "effectcraft-0.25.1-linux-aarch64.flatpak",
-            "size": 50734552
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.flatpak",
+            "digest": "sha256:ff328706e780f8ed5a3e88eeb4efd0790f402b922280327981b984345c2c4b66",
+            "name": "effectcraft-0.26.0-linux-aarch64.flatpak",
+            "size": 57429152
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.flatpak.asc",
-            "digest": "sha256:3196560657c4b651673bbfc0b7648d9cfca07f4418053bc97fc3360702987be2",
-            "name": "effectcraft-0.25.1-linux-aarch64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.flatpak.asc",
+            "digest": "sha256:7500d87d2f325dbd125ed1440a2522bc3a3427b7fae82b10c807dab2742d7159",
+            "name": "effectcraft-0.26.0-linux-aarch64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.oci-manifest.json",
-            "digest": "sha256:335a205f69e8a2f86edadf24af5cb7f22ea6045ce75c26ef46bea1a2eedc4c0f",
-            "name": "effectcraft-0.25.1-linux-aarch64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.oci-manifest.json",
+            "digest": "sha256:020d61203297a32d3b627ca48d9c561a25f1ee0fab9d82f2d3b8aad2ff2456a8",
+            "name": "effectcraft-0.26.0-linux-aarch64.oci-manifest.json",
             "size": 493
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.oci.sig",
-            "digest": "sha256:a4e69af8a865b9bae46cd23c2730416ca120045b4c9ba9bbc9c5876dab0f139f",
-            "name": "effectcraft-0.25.1-linux-aarch64.oci.sig",
-            "size": 378
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.oci.sig",
+            "digest": "sha256:fe76531d6ce1f7c8f19652f305ac9f1a8f0ca2a9c8c04aa2826ce96ed6edb2c7",
+            "name": "effectcraft-0.26.0-linux-aarch64.oci.sig",
+            "size": 383
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.pkg.tar.zst",
-            "digest": "sha256:39098ebf5d1dbfc6195b228c496ad0f73dfb5b980b9c16bcd1835db7bd99ffae",
-            "name": "effectcraft-0.25.1-linux-aarch64.pkg.tar.zst",
-            "size": 58658108
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.pkg.tar.zst",
+            "digest": "sha256:199afd9fa5004c2916e2b015d169ba66c6d6e0cb85bd10dcb93f0af224e1c852",
+            "name": "effectcraft-0.26.0-linux-aarch64.pkg.tar.zst",
+            "size": 66312404
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.pkg.tar.zst.sig",
-            "digest": "sha256:59ae8fd50bafb46c9f4464f65f7fdb10892c48a29494cdd58a36474129b5666c",
-            "name": "effectcraft-0.25.1-linux-aarch64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.pkg.tar.zst.sig",
+            "digest": "sha256:8c19d3ee6dc67c2bd34d73cc8e59e708b4a9d7e682492d6dd5bd5e416e32a817",
+            "name": "effectcraft-0.26.0-linux-aarch64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.rpm",
-            "digest": "sha256:73e55b7f039f317a4e25cb01c9f2c6200695b55d722c565f2f8387971dca4192",
-            "name": "effectcraft-0.25.1-linux-aarch64.rpm",
-            "size": 86484164
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.rpm",
+            "digest": "sha256:490d1eea9a38b57f9d9f8979e8d315b7949cc3ad34c938f331c2d4eccfca3a3c",
+            "name": "effectcraft-0.26.0-linux-aarch64.rpm",
+            "size": 97904861
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.rpm.asc",
-            "digest": "sha256:7153dbcf9145fcdb31a72c8f477709b1414e77b8e442c5e719a63230df3f6fe7",
-            "name": "effectcraft-0.25.1-linux-aarch64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.rpm.asc",
+            "digest": "sha256:2fcc5462dcf2f307a03660f37d3191830368d8359fad9289af91caadb0e63ffe",
+            "name": "effectcraft-0.26.0-linux-aarch64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.tar.gz",
-            "digest": "sha256:a4a96c8db77030ab2b2c2418361aebef44edb29794b5c064b3b8c811e9eaa523",
-            "name": "effectcraft-0.25.1-linux-aarch64.tar.gz",
-            "size": 83370747
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.tar.gz",
+            "digest": "sha256:4a91cf28ab393173e5fee65db7d83b35ca0bf7ac2fa9d1294217603d12973fce",
+            "name": "effectcraft-0.26.0-linux-aarch64.tar.gz",
+            "size": 94370583
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.tar.gz.asc",
-            "digest": "sha256:b0db67a4b88240a6fbd79f50c4885087758aa94d3022b77c9fb4c8c128ad7e72",
-            "name": "effectcraft-0.25.1-linux-aarch64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.tar.gz.asc",
+            "digest": "sha256:8e1f2c6c5e33f95d6996a91fa82401eff7e54bf00ad69ca134c114eab3d796b4",
+            "name": "effectcraft-0.26.0-linux-aarch64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-riscv64.deb",
-            "digest": "sha256:ea1a5dcc005c3ad73890079fb833f31ba3b5a7ff03010f39e840770e7188a2b9",
-            "name": "effectcraft-0.25.1-linux-riscv64.deb",
-            "size": 88922174
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.deb",
+            "digest": "sha256:5f38a5f01aaacfd6e0d86e7c5ab4e0811630c4b0cfb7d1779f28889b84332355",
+            "name": "effectcraft-0.26.0-linux-riscv64.deb",
+            "size": 101053488
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-riscv64.deb.asc",
-            "digest": "sha256:337827477829124351c1fe4b23c9a03d70d73a625074bb65ad30848ef9d89792",
-            "name": "effectcraft-0.25.1-linux-riscv64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.deb.asc",
+            "digest": "sha256:06abd6a4ea46d5307e00abac55e712f37932dae1f15ec60fde99cc05adf52a0c",
+            "name": "effectcraft-0.26.0-linux-riscv64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-riscv64.rpm",
-            "digest": "sha256:1ad9b06e56c4d6131de02a26078d723d736efd44b9e8d2ce1c667af084f4e019",
-            "name": "effectcraft-0.25.1-linux-riscv64.rpm",
-            "size": 88678252
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.rpm",
+            "digest": "sha256:15e4bfa2e42e506b1beb20ae6276682618d81aae7d22f9f355c5b0db498174a8",
+            "name": "effectcraft-0.26.0-linux-riscv64.rpm",
+            "size": 100742167
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-riscv64.rpm.asc",
-            "digest": "sha256:0acdcb8113d65d172f43b2f594d6d9defa1262152c59e49a5bce043ee7ea1af7",
-            "name": "effectcraft-0.25.1-linux-riscv64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.rpm.asc",
+            "digest": "sha256:0e2b54f381f26c4909e33e3d396297c08a6d0fc038df1b5735cf8103886f5530",
+            "name": "effectcraft-0.26.0-linux-riscv64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-riscv64.tar.gz",
-            "digest": "sha256:6eef3b2f8ea049bf79da6e4b664c545db74615793c4983ad3b0fceb05f070733",
-            "name": "effectcraft-0.25.1-linux-riscv64.tar.gz",
-            "size": 87079586
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.tar.gz",
+            "digest": "sha256:95816a73901e664ce99f5eef8944c1bf89c0587ed38413e9eccd34406adf0e5b",
+            "name": "effectcraft-0.26.0-linux-riscv64.tar.gz",
+            "size": 98903157
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-riscv64.tar.gz.asc",
-            "digest": "sha256:08f039eef82cd31a5a48301486bec530dc251afae88d979df20f6856053b50bc",
-            "name": "effectcraft-0.25.1-linux-riscv64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.tar.gz.asc",
+            "digest": "sha256:1454499c4c7a3dedd2ae3e3ce63bad99c423bbe4edea6039d24412d6ac6da433",
+            "name": "effectcraft-0.26.0-linux-riscv64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.AppImage",
-            "digest": "sha256:7da14f5ca82027e2cb709dc91806c70ce41ff432adf27d2d0a37889d21b7a1ba",
-            "name": "effectcraft-0.25.1-linux-x86_64.AppImage",
-            "size": 82725368
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.AppImage",
+            "digest": "sha256:34bb3aa28e07ad910651337b56488d8f231e5e8fc643da6678279e6607b25e8b",
+            "name": "effectcraft-0.26.0-linux-x86_64.AppImage",
+            "size": 93252088
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.AppImage.asc",
-            "digest": "sha256:600bbbc48c15ee129e4646106679d1e58ce85445ae7de644014fa68b99c4391b",
-            "name": "effectcraft-0.25.1-linux-x86_64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.AppImage.asc",
+            "digest": "sha256:3adabb3ae07ae69b1c0e15a5d141534feac86873bc0c7d49ed491aef566f77a5",
+            "name": "effectcraft-0.26.0-linux-x86_64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.AppImage.zsync",
-            "digest": "sha256:d10548e888854e1b571de81572d167d397c45942e6c60b6bf9cec773c52e89f6",
-            "name": "effectcraft-0.25.1-linux-x86_64.AppImage.zsync",
-            "size": 283009
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.AppImage.zsync",
+            "digest": "sha256:3572adedcab0f7c711cbb3601a1eebef3ce3db68eaec9c0f9d80b45f76ca0069",
+            "name": "effectcraft-0.26.0-linux-x86_64.AppImage.zsync",
+            "size": 318989
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.AppImage.zsync.asc",
-            "digest": "sha256:e6b0053d11cbb7c743cc3ddccfad0a17c6f3e62954057f494c2d2cf0fe23ce28",
-            "name": "effectcraft-0.25.1-linux-x86_64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.AppImage.zsync.asc",
+            "digest": "sha256:2ebbe38e0ff886f13392cfe7bf16571e2d54400b53ca5d3e745e02bdac15cc6d",
+            "name": "effectcraft-0.26.0-linux-x86_64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.deb",
-            "digest": "sha256:78a52997f898fee7cd81e50d5768348b023b6b267d6946497d90e57cd9b62ebe",
-            "name": "effectcraft-0.25.1-linux-x86_64.deb",
-            "size": 91868438
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.deb",
+            "digest": "sha256:b14ea7e47d32d7445e0d107373528b619c49bccf3a9715e400b6f5632b5ee0d5",
+            "name": "effectcraft-0.26.0-linux-x86_64.deb",
+            "size": 103839392
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.deb.asc",
-            "digest": "sha256:7eb56261c14818911895201371314a40e396e854802a48c9de5639f25da7403e",
-            "name": "effectcraft-0.25.1-linux-x86_64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.deb.asc",
+            "digest": "sha256:b9b9f28b0b5bc7fbbe4c6d37099c1eced3666acf324863426c655521a366bc31",
+            "name": "effectcraft-0.26.0-linux-x86_64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.flatpak",
-            "digest": "sha256:a24687f39865c7ac6fdc346e222640cb4661599d4a451faac0158d73afbcad8e",
-            "name": "effectcraft-0.25.1-linux-x86_64.flatpak",
-            "size": 57751056
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.flatpak",
+            "digest": "sha256:90649e992b064cb5c067855daccb19f3a3d832e3a4335bf43441cfae30e30e70",
+            "name": "effectcraft-0.26.0-linux-x86_64.flatpak",
+            "size": 65533328
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.flatpak.asc",
-            "digest": "sha256:0e179754263c7f7410e87e4b55b6b70c74e45227d0469d2e344f911cbd7083ef",
-            "name": "effectcraft-0.25.1-linux-x86_64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.flatpak.asc",
+            "digest": "sha256:a7549a8264acabad481a0861c0b39aa36c37f6fbd67531128ae7b45babcbbc03",
+            "name": "effectcraft-0.26.0-linux-x86_64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.oci-manifest.json",
-            "digest": "sha256:7c2523b06c7a8f620671f5dc33a5593051925387c0873cba88ab5401336bcd56",
-            "name": "effectcraft-0.25.1-linux-x86_64.oci-manifest.json",
-            "size": 493
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.oci-manifest.json",
+            "digest": "sha256:35100ce922ba8b06674851124c455487a82a66f925489ff7a29e611fd4f44178",
+            "name": "effectcraft-0.26.0-linux-x86_64.oci-manifest.json",
+            "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.oci.sig",
-            "digest": "sha256:a2d8234dae7bcf127678e307e4bcd956bee0720c9b159e644e4c114acc997877",
-            "name": "effectcraft-0.25.1-linux-x86_64.oci.sig",
-            "size": 382
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.oci.sig",
+            "digest": "sha256:da8e9cae34e9f25eddc06400840a27c9a13b3ee2c13b3f9f8278430113873eab",
+            "name": "effectcraft-0.26.0-linux-x86_64.oci.sig",
+            "size": 386
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.pkg.tar.zst",
-            "digest": "sha256:3ad504e2ed230c50a6eaa1058026bf7805405c54bb001aead23ad3d1123278ba",
-            "name": "effectcraft-0.25.1-linux-x86_64.pkg.tar.zst",
-            "size": 62461265
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.pkg.tar.zst",
+            "digest": "sha256:0bfd3f72e4a58f612a7fc9ed0139d25e7c044acacd0b728def816704751b71a3",
+            "name": "effectcraft-0.26.0-linux-x86_64.pkg.tar.zst",
+            "size": 70795333
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.pkg.tar.zst.sig",
-            "digest": "sha256:c110fb4ebfce8143d825f9896c9de63bb6d9025d589f95c31f62d276eb6ca7b5",
-            "name": "effectcraft-0.25.1-linux-x86_64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.pkg.tar.zst.sig",
+            "digest": "sha256:7d4a18f6d633369f860e5b6ce096a2cb6fadea07b97b1364c4f2510ae2cd043c",
+            "name": "effectcraft-0.26.0-linux-x86_64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.rpm",
-            "digest": "sha256:d327b106797ba8015394acfcc56454e4c5e5585b1f78dc9c2cd78a326c3eef90",
-            "name": "effectcraft-0.25.1-linux-x86_64.rpm",
-            "size": 91248253
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.rpm",
+            "digest": "sha256:17b2ecc9e6ee434b72f30fe4423239dcba561e4a5188a6af6c1c54ae9f638ddb",
+            "name": "effectcraft-0.26.0-linux-x86_64.rpm",
+            "size": 103113023
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.rpm.asc",
-            "digest": "sha256:bdc086f819cf8f0e2ca0b6eff10be0743a261cd12f5bdbd2818fc650a850309d",
-            "name": "effectcraft-0.25.1-linux-x86_64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.rpm.asc",
+            "digest": "sha256:5f61dd90238fe04fc155fc3f01027f7682dad0459428589670da8439455c1b4e",
+            "name": "effectcraft-0.26.0-linux-x86_64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.tar.gz",
-            "digest": "sha256:6f29ff7e0359909fe1dbf6fd3cfd8430a0362349b612c5eb2cfc8fee7b9e2760",
-            "name": "effectcraft-0.25.1-linux-x86_64.tar.gz",
-            "size": 89799368
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.tar.gz",
+            "digest": "sha256:d176035efd5abb0a8b55e387504aa9cf71d00b4fbd562d20f68fadf6fec73757",
+            "name": "effectcraft-0.26.0-linux-x86_64.tar.gz",
+            "size": 101442529
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.tar.gz.asc",
-            "digest": "sha256:b8da910b15d590960b2448272ba42f5218d6bbbd7e9aebd2d618f2d9dd3bb8a7",
-            "name": "effectcraft-0.25.1-linux-x86_64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.tar.gz.asc",
+            "digest": "sha256:ea6009b058f82becfc3c91a412e35a13fddfad15ac4b57bb451f98350635c72e",
+            "name": "effectcraft-0.26.0-linux-x86_64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-macos-universal.dmg",
-            "digest": "sha256:c54579332a66d8b0f3b9e01d8a712039516eed9f624bde9cefe6d134b3caec28",
-            "name": "effectcraft-0.25.1-macos-universal.dmg",
-            "size": 90485479
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-macos-universal.dmg",
+            "digest": "sha256:0e522f524168be056d575c216f8ff0c94ecf917f3b1f806e352c82af60209179",
+            "name": "effectcraft-0.26.0-macos-universal.dmg",
+            "size": 102578691
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-windows-arm64-portable.zip",
-            "digest": "sha256:4fa072e036cde63cc343dc292ccfafc75b29e2007914d4b8dcc23032f0424e9f",
-            "name": "effectcraft-0.25.1-windows-arm64-portable.zip",
-            "size": 86275175
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-arm64-portable.zip",
+            "digest": "sha256:16518d05ecd741c55ff09460e1837c660609457135b989b7a4abf98db1e7498c",
+            "name": "effectcraft-0.26.0-windows-arm64-portable.zip",
+            "size": 97664199
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-windows-arm64.msi",
-            "digest": "sha256:337502d399b6a11c871398a1a78c357a4850856959c0dea0462e5080df55c635",
-            "name": "effectcraft-0.25.1-windows-arm64.msi",
-            "size": 62664704
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-arm64.msi",
+            "digest": "sha256:e7556c55d88d97a7b5f1906667d95bc847ca9f9b91f587e6d2cb0cd9bb1742a3",
+            "name": "effectcraft-0.26.0-windows-arm64.msi",
+            "size": 70799360
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-windows-x64-portable.zip",
-            "digest": "sha256:5bd2918c107962d741cabe8501886c73cb9757d1539d239e4293513edce63bae",
-            "name": "effectcraft-0.25.1-windows-x64-portable.zip",
-            "size": 93964264
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64-portable.zip",
+            "digest": "sha256:f644a1b66f91051e338f01370fb05932f6115dbfefb197f82d8fa6afa5bea20d",
+            "name": "effectcraft-0.26.0-windows-x64-portable.zip",
+            "size": 105762067
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-windows-x64.msi",
-            "digest": "sha256:6dc25ea09779707783c64d74c17234f4f937970ccc5193383ba90c39907becf2",
-            "name": "effectcraft-0.25.1-windows-x64.msi",
-            "size": 70451200
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64.msi",
+            "digest": "sha256:719f99df027970209265d625e45229799187b5370bf77e1274bb5bbca911c6b7",
+            "name": "effectcraft-0.26.0-windows-x64.msi",
+            "size": 79441920
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-cli-0.25.1-macos-universal.zip",
-            "digest": "sha256:f498e407a82f6ba08067160025301e64723706efc45c963c495a0f7fed78c8ff",
-            "name": "effectcraft-cli-0.25.1-macos-universal.zip",
-            "size": 85214080
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-cli-0.26.0-macos-universal.zip",
+            "digest": "sha256:07bab56824ada3801cefee396beb901b275196fcbe9da80dc967744dc1703a90",
+            "name": "effectcraft-cli-0.26.0-macos-universal.zip",
+            "size": 97277056
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-web-0.25.1.zip",
-            "digest": "sha256:0c11cb4f720d71a0d71e172aac21c6ccbf172d304fd64b1b400b425ee82e4f02",
-            "name": "effectcraft-web-0.25.1.zip",
-            "size": 24827875
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-web-0.26.0.zip",
+            "digest": "sha256:90a61a506926a33ea283c4949bbb3eb0856373e91dae989dd5ce2b213e663c9a",
+            "name": "effectcraft-web-0.26.0.zip",
+            "size": 28492575
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/release-signing-key.asc",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/release-signing-key.asc",
             "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
             "name": "release-signing-key.asc",
             "size": 803
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/SHA256SUMS.txt",
-            "digest": "sha256:44408fe39e396ce39e46a9c9f831d25265818977ee01be71b8c7494af316e16a",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/SHA256SUMS.txt",
+            "digest": "sha256:4dde5f22e489c323842fb0833a13999d0c212e5ef9ec49f2aa9656d153fc95ce",
             "name": "SHA256SUMS.txt",
             "size": 5170
           },
           {
-            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/SHA256SUMS.txt.asc",
-            "digest": "sha256:453a80d130d4a57bb08fa693315c8ca9be2607882b2f0935ca7f9e4d9b3958e3",
+            "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/SHA256SUMS.txt.asc",
+            "digest": "sha256:640b93da5d6afd2d925cfc50168899fe9d0e181567b9003acf7d3774e9e7b338",
             "name": "SHA256SUMS.txt.asc",
             "size": 228
           }
         ],
         "draft": false,
-        "name": "EffectCraft v0.25.1",
+        "name": "EffectCraft v0.26.0",
         "prerelease": false,
-        "tag_name": "v0.25.1"
+        "tag_name": "v0.26.0"
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"da73487ccb0537529b8b9783523ed621d046956718e1cedc2b0d15c03b3815dd\"",
+      "etag": "\"ccf69e30f66ced3ead2e5ef5c79fcf489876d17b243383740320a66f5010b71f\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-freebsd-aarch64.tar.gz",
+              "digest": "sha256:81e6aa48fa604fcc3295f40f1e6a239ff9720fd38505dccfb0da46878b355f15",
+              "name": "effectcraft-0.26.0-freebsd-aarch64.tar.gz",
+              "size": 98657027
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-freebsd-x86_64.tar.gz",
+              "digest": "sha256:512e22c8d443b82499a720f2f6cff80d151a8c60ce70a6344227fea8a9c5a02c",
+              "name": "effectcraft-0.26.0-freebsd-x86_64.tar.gz",
+              "size": 107111239
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage",
+              "digest": "sha256:a48eaf0d46ac5dff4f9d954dc1509a85d5b498c6c488ccc46de400c7c4096afe",
+              "name": "effectcraft-0.26.0-linux-aarch64.AppImage",
+              "size": 86702600
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.asc",
+              "digest": "sha256:a4018545cf83610269f4f7cd99c50402479cef8392b042252076974e8157d852",
+              "name": "effectcraft-0.26.0-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:7cdbab7fa5ead1b68aa54963bf401634fc453e08dc0c9f6e17fb570262b4bb80",
+              "name": "effectcraft-0.26.0-linux-aarch64.AppImage.zsync",
+              "size": 296605
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:9e6cce75c6990f9c1d49b8237bd58b7ff6a56d6804551b486d03df2fe080859f",
+              "name": "effectcraft-0.26.0-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.deb",
+              "digest": "sha256:7f4701cc1e2528d001ea802aad08d7709f75fbbe580ada63fce558384e6b4f71",
+              "name": "effectcraft-0.26.0-linux-aarch64.deb",
+              "size": 98942644
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.deb.asc",
+              "digest": "sha256:f31945b835f73a1a8bb4c3fdc3afca334acb7db5ac686fe43f4212badbdd1afb",
+              "name": "effectcraft-0.26.0-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.flatpak",
+              "digest": "sha256:ff328706e780f8ed5a3e88eeb4efd0790f402b922280327981b984345c2c4b66",
+              "name": "effectcraft-0.26.0-linux-aarch64.flatpak",
+              "size": 57429152
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.flatpak.asc",
+              "digest": "sha256:7500d87d2f325dbd125ed1440a2522bc3a3427b7fae82b10c807dab2742d7159",
+              "name": "effectcraft-0.26.0-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:020d61203297a32d3b627ca48d9c561a25f1ee0fab9d82f2d3b8aad2ff2456a8",
+              "name": "effectcraft-0.26.0-linux-aarch64.oci-manifest.json",
+              "size": 493
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.oci.sig",
+              "digest": "sha256:fe76531d6ce1f7c8f19652f305ac9f1a8f0ca2a9c8c04aa2826ce96ed6edb2c7",
+              "name": "effectcraft-0.26.0-linux-aarch64.oci.sig",
+              "size": 383
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:199afd9fa5004c2916e2b015d169ba66c6d6e0cb85bd10dcb93f0af224e1c852",
+              "name": "effectcraft-0.26.0-linux-aarch64.pkg.tar.zst",
+              "size": 66312404
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:8c19d3ee6dc67c2bd34d73cc8e59e708b4a9d7e682492d6dd5bd5e416e32a817",
+              "name": "effectcraft-0.26.0-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.rpm",
+              "digest": "sha256:490d1eea9a38b57f9d9f8979e8d315b7949cc3ad34c938f331c2d4eccfca3a3c",
+              "name": "effectcraft-0.26.0-linux-aarch64.rpm",
+              "size": 97904861
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.rpm.asc",
+              "digest": "sha256:2fcc5462dcf2f307a03660f37d3191830368d8359fad9289af91caadb0e63ffe",
+              "name": "effectcraft-0.26.0-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.tar.gz",
+              "digest": "sha256:4a91cf28ab393173e5fee65db7d83b35ca0bf7ac2fa9d1294217603d12973fce",
+              "name": "effectcraft-0.26.0-linux-aarch64.tar.gz",
+              "size": 94370583
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:8e1f2c6c5e33f95d6996a91fa82401eff7e54bf00ad69ca134c114eab3d796b4",
+              "name": "effectcraft-0.26.0-linux-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.deb",
+              "digest": "sha256:5f38a5f01aaacfd6e0d86e7c5ab4e0811630c4b0cfb7d1779f28889b84332355",
+              "name": "effectcraft-0.26.0-linux-riscv64.deb",
+              "size": 101053488
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.deb.asc",
+              "digest": "sha256:06abd6a4ea46d5307e00abac55e712f37932dae1f15ec60fde99cc05adf52a0c",
+              "name": "effectcraft-0.26.0-linux-riscv64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.rpm",
+              "digest": "sha256:15e4bfa2e42e506b1beb20ae6276682618d81aae7d22f9f355c5b0db498174a8",
+              "name": "effectcraft-0.26.0-linux-riscv64.rpm",
+              "size": 100742167
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.rpm.asc",
+              "digest": "sha256:0e2b54f381f26c4909e33e3d396297c08a6d0fc038df1b5735cf8103886f5530",
+              "name": "effectcraft-0.26.0-linux-riscv64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.tar.gz",
+              "digest": "sha256:95816a73901e664ce99f5eef8944c1bf89c0587ed38413e9eccd34406adf0e5b",
+              "name": "effectcraft-0.26.0-linux-riscv64.tar.gz",
+              "size": 98903157
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:1454499c4c7a3dedd2ae3e3ce63bad99c423bbe4edea6039d24412d6ac6da433",
+              "name": "effectcraft-0.26.0-linux-riscv64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.AppImage",
+              "digest": "sha256:34bb3aa28e07ad910651337b56488d8f231e5e8fc643da6678279e6607b25e8b",
+              "name": "effectcraft-0.26.0-linux-x86_64.AppImage",
+              "size": 93252088
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.AppImage.asc",
+              "digest": "sha256:3adabb3ae07ae69b1c0e15a5d141534feac86873bc0c7d49ed491aef566f77a5",
+              "name": "effectcraft-0.26.0-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:3572adedcab0f7c711cbb3601a1eebef3ce3db68eaec9c0f9d80b45f76ca0069",
+              "name": "effectcraft-0.26.0-linux-x86_64.AppImage.zsync",
+              "size": 318989
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:2ebbe38e0ff886f13392cfe7bf16571e2d54400b53ca5d3e745e02bdac15cc6d",
+              "name": "effectcraft-0.26.0-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.deb",
+              "digest": "sha256:b14ea7e47d32d7445e0d107373528b619c49bccf3a9715e400b6f5632b5ee0d5",
+              "name": "effectcraft-0.26.0-linux-x86_64.deb",
+              "size": 103839392
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.deb.asc",
+              "digest": "sha256:b9b9f28b0b5bc7fbbe4c6d37099c1eced3666acf324863426c655521a366bc31",
+              "name": "effectcraft-0.26.0-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.flatpak",
+              "digest": "sha256:90649e992b064cb5c067855daccb19f3a3d832e3a4335bf43441cfae30e30e70",
+              "name": "effectcraft-0.26.0-linux-x86_64.flatpak",
+              "size": 65533328
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.flatpak.asc",
+              "digest": "sha256:a7549a8264acabad481a0861c0b39aa36c37f6fbd67531128ae7b45babcbbc03",
+              "name": "effectcraft-0.26.0-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:35100ce922ba8b06674851124c455487a82a66f925489ff7a29e611fd4f44178",
+              "name": "effectcraft-0.26.0-linux-x86_64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.oci.sig",
+              "digest": "sha256:da8e9cae34e9f25eddc06400840a27c9a13b3ee2c13b3f9f8278430113873eab",
+              "name": "effectcraft-0.26.0-linux-x86_64.oci.sig",
+              "size": 386
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:0bfd3f72e4a58f612a7fc9ed0139d25e7c044acacd0b728def816704751b71a3",
+              "name": "effectcraft-0.26.0-linux-x86_64.pkg.tar.zst",
+              "size": 70795333
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:7d4a18f6d633369f860e5b6ce096a2cb6fadea07b97b1364c4f2510ae2cd043c",
+              "name": "effectcraft-0.26.0-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.rpm",
+              "digest": "sha256:17b2ecc9e6ee434b72f30fe4423239dcba561e4a5188a6af6c1c54ae9f638ddb",
+              "name": "effectcraft-0.26.0-linux-x86_64.rpm",
+              "size": 103113023
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.rpm.asc",
+              "digest": "sha256:5f61dd90238fe04fc155fc3f01027f7682dad0459428589670da8439455c1b4e",
+              "name": "effectcraft-0.26.0-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.tar.gz",
+              "digest": "sha256:d176035efd5abb0a8b55e387504aa9cf71d00b4fbd562d20f68fadf6fec73757",
+              "name": "effectcraft-0.26.0-linux-x86_64.tar.gz",
+              "size": 101442529
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:ea6009b058f82becfc3c91a412e35a13fddfad15ac4b57bb451f98350635c72e",
+              "name": "effectcraft-0.26.0-linux-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-macos-universal.dmg",
+              "digest": "sha256:0e522f524168be056d575c216f8ff0c94ecf917f3b1f806e352c82af60209179",
+              "name": "effectcraft-0.26.0-macos-universal.dmg",
+              "size": 102578691
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-arm64-portable.zip",
+              "digest": "sha256:16518d05ecd741c55ff09460e1837c660609457135b989b7a4abf98db1e7498c",
+              "name": "effectcraft-0.26.0-windows-arm64-portable.zip",
+              "size": 97664199
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-arm64.msi",
+              "digest": "sha256:e7556c55d88d97a7b5f1906667d95bc847ca9f9b91f587e6d2cb0cd9bb1742a3",
+              "name": "effectcraft-0.26.0-windows-arm64.msi",
+              "size": 70799360
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64-portable.zip",
+              "digest": "sha256:f644a1b66f91051e338f01370fb05932f6115dbfefb197f82d8fa6afa5bea20d",
+              "name": "effectcraft-0.26.0-windows-x64-portable.zip",
+              "size": 105762067
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64.msi",
+              "digest": "sha256:719f99df027970209265d625e45229799187b5370bf77e1274bb5bbca911c6b7",
+              "name": "effectcraft-0.26.0-windows-x64.msi",
+              "size": 79441920
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-cli-0.26.0-macos-universal.zip",
+              "digest": "sha256:07bab56824ada3801cefee396beb901b275196fcbe9da80dc967744dc1703a90",
+              "name": "effectcraft-cli-0.26.0-macos-universal.zip",
+              "size": 97277056
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-web-0.26.0.zip",
+              "digest": "sha256:90a61a506926a33ea283c4949bbb3eb0856373e91dae989dd5ce2b213e663c9a",
+              "name": "effectcraft-web-0.26.0.zip",
+              "size": 28492575
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
+              "name": "release-signing-key.asc",
+              "size": 803
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/SHA256SUMS.txt",
+              "digest": "sha256:4dde5f22e489c323842fb0833a13999d0c212e5ef9ec49f2aa9656d153fc95ce",
+              "name": "SHA256SUMS.txt",
+              "size": 5170
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/SHA256SUMS.txt.asc",
+              "digest": "sha256:640b93da5d6afd2d925cfc50168899fe9d0e181567b9003acf7d3774e9e7b338",
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228
+            }
+          ],
+          "draft": false,
+          "name": "EffectCraft v0.26.0",
+          "prerelease": false,
+          "tag_name": "v0.26.0"
+        },
         {
           "assets": [
             {
@@ -93347,7 +93963,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"ede2abc0b44d8e93ba00bf64c614d52070843ea2301e4f2b24f913ff90b10b87\"",
+      "etag": "\"638368ed39508328c641e68a371609b5f428219effa15220a3cc05300e7d3569\"",
       "body": {
         "assets": [
           {
@@ -93682,7 +94298,7 @@
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"0cabeda49871239ab4364247f28deb2cec195d14fa436637f79ed5267738bc5f\"",
+      "etag": "\"26994d0c97e6fb3e46008cb9dbbdfbb624af6cbd21c3098bbc7dd6eccea7a5cb\"",
       "body": [
         {
           "assets": [
@@ -98329,7 +98945,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"4487f3d184296b50dd0a32f36c109e76b7e9d260bf516f487623b8e5462b13dd\"",
+      "etag": "\"97a1dd664def00d0cd0cd40b72a896d58ae00b9261bce3ed4201381df910355b\"",
       "body": {
         "assets": [
           {
@@ -98640,7 +99256,7 @@
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"db10848ea1348c3ba68b7a80768caf7abd5015bd85bfed21a7ae3d234700d400\"",
+      "etag": "\"c7df3ab5190652dbb628011261101ab1852af7167f8a1ca834c347c9bcf9c1cf\"",
       "body": [
         {
           "assets": [
@@ -103551,7 +104167,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"785908cb5e89afe3bd2ce8f175b119d6f2a5dfe80fb79cc20445e5fae4e72345\"",
+      "etag": "\"668d8fda8adb90152fec01de95b8b4a4a71116aebb0df1b06760f5f4b6d28b48\"",
       "body": {
         "assets": [
           {
@@ -103862,7 +104478,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"beb3d3bb8ebb6721cf5d593892b506de6a919260b61207ba098ea1b44033f5e2\"",
+      "etag": "\"2b63cad6e89b5a5d3208abeff7519fd2bb384324844bdf2d2efbca369863fc95\"",
       "body": [
         {
           "assets": [
@@ -108573,7 +109189,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"45136c12c8ad12fa04f590315b1540ab9c05c56b1ea317307c1880c20be64966\"",
+      "etag": "\"2b5864f51c598020c5792a36743a79b529f2970dc33a780a04dbe700b22fcaf9\"",
       "body": {
         "assets": [
           {
@@ -108884,7 +109500,7 @@
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"569e70ff9173164877dfe3676ca211cbc81de22684cf22a3ef3b7b6634b40a8e\"",
+      "etag": "\"ab619ad90cb5a424e195c4100f905f9167ef56235f290d071de6b9c462432b46\"",
       "body": [
         {
           "assets": [
@@ -113903,7 +114519,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"d006327ee3b7e31b183e3c9f46fa17ac60ba212ad09e67f9bf4b9e0415d548c5\"",
+      "etag": "\"9a21c6bde033578c9557c4a49adb2c16f9c3b30d4e4e687e0582d5c42e47c9a8\"",
       "body": {
         "assets": [
           {
@@ -114214,7 +114830,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"aee42cbc2b13199f58ea5915ac2d3b447f0390ee6cf4246351b61e8b02b89c11\"",
+      "etag": "\"8bd36c72e6ca55d5292bafc847603c4760ab39ca573812d56f90e1fc43b71303\"",
       "body": [
         {
           "assets": [
@@ -116585,7 +117201,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"f281f988adf3a97ecca24c22ad7e8c000aba141bb8afdd72bcd0cfea54a8578d\"",
+      "etag": "\"fe26f1435100b731c2d22d69866cfb5f684cd973aee6b5714e15818dbda352de\"",
       "body": {
         "assets": [
           {
@@ -116920,7 +117536,7 @@
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"5da2a2e905f5d4e5a7d429432db0998b99ad93d0eceb813cd3ff80c9ea51765d\"",
+      "etag": "\"2ea254c61a6c076fdebe13a8b1ab0c3af2b3bec4f7c20c0ba3096439486feffb\"",
       "body": [
         {
           "assets": [
@@ -122281,7 +122897,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"dac51bec04ecfef16277a57dcdd3e5d24139a361d1bb1da421ee2e3a7198e321\"",
+      "etag": "\"7a07d61ee900dd33c0c959eaecf25d203e0d2280fb2af4312ebe0bb9fe429427\"",
       "body": {
         "assets": [
           {
@@ -122604,7 +123220,7 @@
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"bee9d2461c8d50f0c7cb1dfadc66e3e9e450cfee6ddd5ebda6bcc2ac68170fa9\"",
+      "etag": "\"16adbfb4498518a7692922b1b7e5a36c1150412a5bb4dd60af21fe832403d4e9\"",
       "body": [
         {
           "assets": [
@@ -128473,7 +129089,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"34aab02e245b4249c63f444ef73df5daffbc08b739f103382cae72a0df2e0165\"",
+      "etag": "\"a7c7550d8c3434e4399428c4fbf1d52a446d5e08d067ca651d19a65444a59376\"",
       "body": {
         "assets": [
           {
@@ -128784,7 +129400,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"2d502f4826714f9a02ef8e19249fb661fa0ff7dd06073ef0253312f55f64bd33\"",
+      "etag": "\"e9d60de3d6387cc9d14f0d24e20ed00ab462ed23fa3ea04ae6b66f96dca73465\"",
       "body": [
         {
           "assets": [
@@ -133285,7 +133901,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"57594f7f5bd1f9fede74cd52ded9a16dbe684f7813ff5137bc1457b01fbd9e9d\"",
+      "etag": "\"3c5dd3263068409313b876ad927cfde78e6f29a6637ff6f745838fb22935fb6e\"",
       "body": {
         "assets": [
           {
@@ -133596,7 +134212,7 @@
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"4fb3288bc187fd6058c9567b7b241d5b0c39e16a1462623901cb22b70217d519\"",
+      "etag": "\"7950008c35e59dae8c840bad8047b3183bd10e9f2171c1e7a52382f799b2a9f4\"",
       "body": [
         {
           "assets": [
@@ -136125,7 +136741,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"39f1f5ffec25ad67d3feea21d153db966fb9f86425428bdb16a2d440ea1ea5a7\"",
+      "etag": "\"db82c82a764a959e854e303f0eb1253507345b63f8143df7db452a299f1a4e10\"",
       "body": {
         "assets": [
           {
@@ -136436,7 +137052,7 @@
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"202a3b05516149a0f6d751eddb4a1953b9f75d0c929bfac96c54800f5e1f08b6\"",
+      "etag": "\"4afd82d3af83b68f5398b2fcf204893c21cfa5a8a9886a5623d7445cb5b8d6fb\"",
       "body": [
         {
           "assets": [
@@ -141417,7 +142033,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"01b722e6e748d05129a16ee07b14302cf8b082c2c3fac415674860f6217fdcb7\"",
+      "etag": "\"ba677c59ac40a70b9732fe7241ea2e82c1882872254d3fbd5154ed7c73b6f017\"",
       "body": {
         "assets": [
           {
@@ -141728,7 +142344,7 @@
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"bf42c25a314b14ddf33e6bd16edf53e9cc2fbe640211ce0d8692f01df58bfc7e\"",
+      "etag": "\"c1cbb543c2dd901cb412cb6d3b3b8179e684e2addc3d9f375f694caa91eb8dc3\"",
       "body": [
         {
           "assets": [

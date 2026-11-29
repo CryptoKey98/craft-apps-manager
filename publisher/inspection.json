@@ -18186,6 +18186,34 @@
         "inspector_version": 1
       },
       "used": 1795938296
+    },
+    {
+      "repository": "storytold/effectcraft",
+      "evidence": {
+        "tag": "v0.26.0",
+        "asset_name": "effectcraft-0.26.0-windows-arm64.msi",
+        "digest": "sha256:e7556c55d88d97a7b5f1906667d95bc847ca9f9b91f587e6d2cb0cd9bb1742a3",
+        "size": 70799360,
+        "os": "windows",
+        "architecture": "arm64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1795943769
+    },
+    {
+      "repository": "storytold/effectcraft",
+      "evidence": {
+        "tag": "v0.26.0",
+        "asset_name": "effectcraft-0.26.0-windows-x64.msi",
+        "digest": "sha256:719f99df027970209265d625e45229799187b5370bf77e1274bb5bbca911c6b7",
+        "size": 79441920,
+        "os": "windows",
+        "architecture": "x64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1795943770
     }
   ],
   "attempts": {
@@ -18462,6 +18490,8 @@
     "storytold/effectcraft:v0.24.1:effectcraft-0.24.1-windows-x64.msi:sha256:4bda68bafb4325f96e794b81819a1e6c4b2a42c012c3c82aa2ce8a668b70b295": 1794444855,
     "storytold/effectcraft:v0.25.1:effectcraft-0.25.1-windows-arm64.msi:sha256:337502d399b6a11c871398a1a78c357a4850856959c0dea0462e5080df55c635": 1795469502,
     "storytold/effectcraft:v0.25.1:effectcraft-0.25.1-windows-x64.msi:sha256:6dc25ea09779707783c64d74c17234f4f937970ccc5193383ba90c39907becf2": 1795469502,
+    "storytold/effectcraft:v0.26.0:effectcraft-0.26.0-windows-arm64.msi:sha256:e7556c55d88d97a7b5f1906667d95bc847ca9f9b91f587e6d2cb0cd9bb1742a3": 1795943769,
+    "storytold/effectcraft:v0.26.0:effectcraft-0.26.0-windows-x64.msi:sha256:719f99df027970209265d625e45229799187b5370bf77e1274bb5bbca911c6b7": 1795943769,
     "storytold/effectcraft:v0.3.0:effectcraft-0.3.0-windows-x64.msi:sha256:15542568ddfb8882a1eeda86da164171da04eb75f1095de0cc5b1ff1799f8fcb": 1793536245,
     "storytold/effectcraft:v0.3.0:effectcraft-0.3.0-windows-x86.msi:sha256:917b030c87828deb2232371bd4517f92b45fff2fecce20be252ab608e92c0074": 1793536247,
     "storytold/effectcraft:v0.3.1:effectcraft-0.3.1-windows-x64.msi:sha256:81005165a5f6143f5e655a7554d6f0de565c06025ffebab7953d04bf54b1b99b": 1793536243,
