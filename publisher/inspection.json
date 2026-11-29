@@ -18158,6 +18158,34 @@
         "inspector_version": 1
       },
       "used": 1795926732
+    },
+    {
+      "repository": "storytold/soundcraft",
+      "evidence": {
+        "tag": "v0.21.0",
+        "asset_name": "soundcraft-0.21.0-windows-arm64.msi",
+        "digest": "sha256:45809b13486cafde369c586f404633393b7324b544383431b5c4af0fe7821f32",
+        "size": 18710528,
+        "os": "windows",
+        "architecture": "arm64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1795938296
+    },
+    {
+      "repository": "storytold/soundcraft",
+      "evidence": {
+        "tag": "v0.21.0",
+        "asset_name": "soundcraft-0.21.0-windows-x64.msi",
+        "digest": "sha256:fa874765eec18bdb23ae71312e465bc4216fe7391daab25445352769f3a0dddb",
+        "size": 20967424,
+        "os": "windows",
+        "architecture": "x64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1795938296
     }
   ],
   "attempts": {
@@ -18895,6 +18923,8 @@
     "storytold/soundcraft:v0.20.0:soundcraft-0.20.0-windows-x64.msi:sha256:c55c80cc1c9ff959a49ddc69d46a025c76355340ef6e46c65c497a74a4ae0d28": 1794436336,
     "storytold/soundcraft:v0.20.1:soundcraft-0.20.1-windows-arm64.msi:sha256:b461535582cbd1a13aacf29faf497b0ed6639de619491cb344526478113f9b3d": 1794447858,
     "storytold/soundcraft:v0.20.1:soundcraft-0.20.1-windows-x64.msi:sha256:dc2d31d05fd6ccfdd2aac8651b1dcabc12032a7eab34665d48af59d40c945dfe": 1794447859,
+    "storytold/soundcraft:v0.21.0:soundcraft-0.21.0-windows-arm64.msi:sha256:45809b13486cafde369c586f404633393b7324b544383431b5c4af0fe7821f32": 1795938296,
+    "storytold/soundcraft:v0.21.0:soundcraft-0.21.0-windows-x64.msi:sha256:fa874765eec18bdb23ae71312e465bc4216fe7391daab25445352769f3a0dddb": 1795938296,
     "storytold/soundcraft:v0.3.0:soundcraft-0.3.0-windows-arm64.msi:sha256:ba77dc5e7e10250c163ee4f98b046096d9dc355ab45045f4376e382ebc54972d": 1793539980,
     "storytold/soundcraft:v0.3.0:soundcraft-0.3.0-windows-x64.msi:sha256:cb084ef5efc9be5151fa52d345656ce17ae511776e32f39ed510517dbdb0bdc8": 1793536619,
     "storytold/soundcraft:v0.3.0:soundcraft-0.3.0-windows-x86.msi:sha256:a0bb9e8e68a34270f4c08b652313abf2e797a40f3ffa72777a771f81983eaca7": 1793536619,
