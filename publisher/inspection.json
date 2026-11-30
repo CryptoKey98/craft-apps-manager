@@ -18214,6 +18214,34 @@
         "inspector_version": 1
       },
       "used": 1795943770
+    },
+    {
+      "repository": "storytold/figcraft",
+      "evidence": {
+        "tag": "v0.19.0",
+        "asset_name": "figcraft-0.19.0-windows-arm64.msi",
+        "digest": "sha256:b7bd73b9a9e2f59671d75910655102b0a9e789437297ab54d70ad5ee65c1d04b",
+        "size": 88887296,
+        "os": "windows",
+        "architecture": "arm64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1796013038
+    },
+    {
+      "repository": "storytold/figcraft",
+      "evidence": {
+        "tag": "v0.19.0",
+        "asset_name": "figcraft-0.19.0-windows-x64.msi",
+        "digest": "sha256:cb5562d3bb093b5035329b85378f35c1564062256c346fcf0eb859a287dd8764",
+        "size": 94363648,
+        "os": "windows",
+        "architecture": "x64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1796013039
     }
   ],
   "attempts": {
@@ -18541,6 +18569,8 @@
     "storytold/figcraft:v0.18.0:figcraft-0.18.0-windows-x64.msi:sha256:2cace2cd43a4a0eba989525045a4dfe6077faebfa354dce235a7c0a461993053": 1794438742,
     "storytold/figcraft:v0.18.1:figcraft-0.18.1-windows-arm64.msi:sha256:1257d6a62cd951e432b6ee37fefbfcf0d90970cdf01cdc8ba7cad5e6514a5ca7": 1794447855,
     "storytold/figcraft:v0.18.1:figcraft-0.18.1-windows-x64.msi:sha256:ac443eae9751cb129e030f2d5ee1bf5cc1fbd8c0da1650bbfe590a928a01971e": 1794447857,
+    "storytold/figcraft:v0.19.0:figcraft-0.19.0-windows-arm64.msi:sha256:b7bd73b9a9e2f59671d75910655102b0a9e789437297ab54d70ad5ee65c1d04b": 1796013036,
+    "storytold/figcraft:v0.19.0:figcraft-0.19.0-windows-x64.msi:sha256:cb5562d3bb093b5035329b85378f35c1564062256c346fcf0eb859a287dd8764": 1796013038,
     "storytold/figcraft:v0.2.0:figcraft-0.2.0-windows-arm64.msi:sha256:379eba5fed8abe5f796cff5737702930b2b37b4447bda8093384d520744069d6": 1793539908,
     "storytold/figcraft:v0.2.0:figcraft-0.2.0-windows-x64.msi:sha256:c8f2495950fe7abbe3f0f7b93e2f25133e532004e5a9dbef7876bbe1345dfdc3": 1793536313,
     "storytold/figcraft:v0.2.0:figcraft-0.2.0-windows-x86.msi:sha256:ff47cb69dc7293f789bd406fefd27299d9a58ff5490d2947319a3d7c4b7ff165": 1793536315,

@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1796011211,
+      "checked_at": 1796013015,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1796011212,
+      "checked_at": 1796013016,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,7 +2350,7 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1796011213,
+      "checked_at": 1796013017,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -6713,7 +6713,7 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1796011215,
+      "checked_at": 1796013019,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -11202,7 +11202,7 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1796011216,
+      "checked_at": 1796013020,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -16379,7 +16379,7 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1796011217,
+      "checked_at": 1796013022,
       "latest_tag": "v0.26.0",
       "releases": [
         {
@@ -22048,9 +22048,341 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1796011218,
-      "latest_tag": "v0.18.1",
+      "checked_at": 1796013023,
+      "latest_tag": "v0.19.0",
       "releases": [
+        {
+          "tag_name": "v0.19.0",
+          "name": "FigCraft v0.19.0",
+          "draft": false,
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "figcraft-0.19.0-freebsd-aarch64.tar.gz",
+              "size": 112412169,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-freebsd-aarch64.tar.gz",
+              "digest": "sha256:cfb00945b467df124b86f326d9d04efd1227b05eca620585f11a1ad12fa31ce4"
+            },
+            {
+              "name": "figcraft-0.19.0-freebsd-x86_64.tar.gz",
+              "size": 119028865,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-freebsd-x86_64.tar.gz",
+              "digest": "sha256:1b32d44390fe2c2a1c70741ecac03c13f1f7fe0a9d11878f69e4c36ea94c4e97"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.AppImage",
+              "size": 105396744,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.AppImage",
+              "digest": "sha256:eac02874f85cc8b4325948a3aa2d954be994d8c8cb594a58536f09f57ff8e716"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.AppImage.asc",
+              "digest": "sha256:c08ee4f1e1b8ad4b4e74dbcc20b9ebadc4c4bbf8c1d4105f95138bac8ef1cb3c"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.AppImage.zsync",
+              "size": 180372,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:5fc19d914b7dae99d33885a6fa21ace9514165d975f71371ee79d381277135db"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:4d05ed70f36009191f8f864073a3f8121515e7ad25df751bf219aff6545d27d8"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.deb",
+              "size": 115689404,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.deb",
+              "digest": "sha256:84f41d251f75775a480cb3a2997cf154a541cca734f1336568b3b4c578e7195d"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.deb.asc",
+              "digest": "sha256:6769ea177886fe287f97947bd396840543cd132f74b7b6c9336956df90cbb201"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.flatpak",
+              "size": 76985688,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.flatpak",
+              "digest": "sha256:6fb857dad939abf95e5074c7ea32dd17a3597eafb40acdc0e75cc8b4f8cfc5c6"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.flatpak.asc",
+              "digest": "sha256:5e98b9a0e7ee09baab50c85080095eefcb068bd5c2f230e530806ef9d2a597b0"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:0f377acbe2d6bed0a1f2577508c74e09603120c18a3d06aa4856c36de93e2958"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.oci.sig",
+              "size": 386,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.oci.sig",
+              "digest": "sha256:b5368fc99fa983335dc66f3dc28cf5e2b5f57a9e5692752c89d98511e00e169d"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.pkg.tar.zst",
+              "size": 85159154,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:a78cf70179ba5c34d8cd170ba54baca2cb3693fa939bf13bfc6558c4f1cb0a95"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:712944cf7dd535e4e6cd269197605cb90568c5b4ebdd7ba09c47bddb707d5453"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.rpm",
+              "size": 114870901,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.rpm",
+              "digest": "sha256:99956ad9c30ab149dead5058881cf58695dad3a34b7bbb150ca1244b94d44a68"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.rpm.asc",
+              "digest": "sha256:ac707abae2ff233900fcbb89ec3399d9508d16b70776125639429a5e84aefb40"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.tar.gz",
+              "size": 112543751,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.tar.gz",
+              "digest": "sha256:72bc333c62bfd53997e82a4e6ce01bbc309549b24c3da2345f48e6960eaac2e8"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-aarch64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:a175157d9f53d7f27aea7fc1d5c6600aeff5a5b6b454332305a71b36b5e95f0d"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-riscv64.deb",
+              "size": 117355982,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.deb",
+              "digest": "sha256:0da447549e48532f15a3035066fc1d3b22e740354969d70aca37a4b133594eaa"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-riscv64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.deb.asc",
+              "digest": "sha256:4946868195fe4a447b557cd64a5dd2aeb9a25f7c1e59b073872f72300a99ac18"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-riscv64.rpm",
+              "size": 117007195,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.rpm",
+              "digest": "sha256:6f179ea6b0d0e33a437e86377247e8a4b9c9344a3cebbf734aee26e8a126c3ba"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-riscv64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.rpm.asc",
+              "digest": "sha256:f637e1f6b9ffd9d507b12ed28a5053032d8faced122663d8e4796432f9f28c2e"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-riscv64.tar.gz",
+              "size": 115674342,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.tar.gz",
+              "digest": "sha256:584854db01424f9e1d60a26492fb5de0b571fbc736eb7ada2d0a66d3d0a42849"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-riscv64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:ce5ecc614bd8032384ef5c77c5b16f2376e54bc5ea050f60bb1a45ce1459c71d"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.AppImage",
+              "size": 110283256,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.AppImage",
+              "digest": "sha256:3bf567cdb376cca02ad813fe7b0bb7564e2d14eb94ffa9f87fed588e791d5b51"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.AppImage.asc",
+              "digest": "sha256:d9e0ddc6f605c9162c1316ea52d4dd93835af1e2711289d2bf8b7942ab8dc0d4"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.AppImage.zsync",
+              "size": 188721,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:797dda085f4a733ebdeeb0c3f3e0b0cffaa5f905ffb44a623a820d6f65807c17"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:14bf1a32763c0cbf22f3a95fc42886a586b11d1182a7c8045e7b5451078fe313"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.deb",
+              "size": 119565488,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.deb",
+              "digest": "sha256:17aeef0bff3105ae315d9f4b2ab793ab9dcb42cee6f634fae0c01073dc0216a5"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.deb.asc",
+              "digest": "sha256:db101b551ae31a799f8037fa844f5a6711d4b6e31814192a88225c60edc1956e"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.flatpak",
+              "size": 82712208,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.flatpak",
+              "digest": "sha256:5de5c3d18b4d44e3e9240049a95ad1029b5a650088b4d0f0449ea1bf65a387f6"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.flatpak.asc",
+              "digest": "sha256:ec61a5123818fbba7f1d82556cff07eab403e757caafb8a39e91dab575e01ea9"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:ef97f94be8f511af7bc84609acb0844372b12cfcf455feac0358f4516e5a8f9f"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.oci.sig",
+              "size": 383,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.oci.sig",
+              "digest": "sha256:690208367d13fc5957e6326b4a782f6c997946907bc36816b587409048d3eda9"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.pkg.tar.zst",
+              "size": 88703449,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:4424c2862834e1904fa8ac8212e11d881a1d57d0b8551b14b4cd0cde8973e695"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:31d190db915b0c026cee3d29c504cbf14d496ce3e57b345d1bf9164dbf85f69c"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.rpm",
+              "size": 118947422,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.rpm",
+              "digest": "sha256:1c8188b6e8e6b311cfc1c50988f3ea36757274a5a6ecbab66675072d6c1b74e1"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.rpm.asc",
+              "digest": "sha256:c08a390ac34840a7ebaac59855bc59f71e9df96e9a5c98bd7fae1f20d4e6ed2e"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.tar.gz",
+              "size": 117665252,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.tar.gz",
+              "digest": "sha256:fd640e7b3af81a5a8661c808f353ce4f0902d2e05af111f61af9e8d603433b60"
+            },
+            {
+              "name": "figcraft-0.19.0-linux-x86_64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:7a6f711236b7027aa6a9f37d2c32853beabe123f9ebc388083399e3ffd985a54"
+            },
+            {
+              "name": "figcraft-0.19.0-macos-universal.dmg",
+              "size": 133772045,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-macos-universal.dmg",
+              "digest": "sha256:42310e6653ed43124a167a566e43a0837897579f008276323eda62ab4a51448e"
+            },
+            {
+              "name": "figcraft-0.19.0-windows-arm64-portable.zip",
+              "size": 113375601,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-arm64-portable.zip",
+              "digest": "sha256:73cbe2c07ec7eab8edfb77792e851184d051e3a4f86c15d2e543ad4050076271"
+            },
+            {
+              "name": "figcraft-0.19.0-windows-arm64.msi",
+              "size": 88887296,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-arm64.msi",
+              "digest": "sha256:b7bd73b9a9e2f59671d75910655102b0a9e789437297ab54d70ad5ee65c1d04b"
+            },
+            {
+              "name": "figcraft-0.19.0-windows-x64-portable.zip",
+              "size": 118870178,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-x64-portable.zip",
+              "digest": "sha256:d7139c1cd72fc07aa48e703a0916ed89ec6df1a276e15ea034fcb45372e32e6c"
+            },
+            {
+              "name": "figcraft-0.19.0-windows-x64.msi",
+              "size": 94363648,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-x64.msi",
+              "digest": "sha256:cb5562d3bb093b5035329b85378f35c1564062256c346fcf0eb859a287dd8764"
+            },
+            {
+              "name": "figcraft-cli-0.19.0-macos-universal.zip",
+              "size": 101751434,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-cli-0.19.0-macos-universal.zip",
+              "digest": "sha256:435a282994cbcdb35d6dfbf9d52e303fce7b3ab47ed21b8759723704d1a546e7"
+            },
+            {
+              "name": "figcraft-server-0.19.0-linux-aarch64.tar.gz",
+              "size": 4787091,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-server-0.19.0-linux-aarch64.tar.gz",
+              "digest": "sha256:1fb3a04cce0187c94646cd69eb71c20d3b50f719e971c66e924d24c17a00eacf"
+            },
+            {
+              "name": "figcraft-server-0.19.0-linux-aarch64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-server-0.19.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:10bcb945a917cc8b7edd282a29e1b5f7968cd47a7ceafffeb3c7ce8699ea6262"
+            },
+            {
+              "name": "figcraft-server-0.19.0-linux-x86_64.tar.gz",
+              "size": 5215497,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-server-0.19.0-linux-x86_64.tar.gz",
+              "digest": "sha256:7458395e9ff47b2b0063d07b21b56ccf027834f7536941965667a71455921eda"
+            },
+            {
+              "name": "figcraft-server-0.19.0-linux-x86_64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-server-0.19.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:88175222b1440c348693d05c88c8e2561144efb7d973824c88a2c67ecc0da17d"
+            },
+            {
+              "name": "figcraft-web-0.19.0.zip",
+              "size": 12602506,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-web-0.19.0.zip",
+              "digest": "sha256:db0ac66af79f44a65d6f797d9687b82f0318f1d8d0e82f0ed6902d4874658302"
+            },
+            {
+              "name": "release-signing-key.asc",
+              "size": 803,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 5475,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/SHA256SUMS.txt",
+              "digest": "sha256:adc7ed5fd7d7a356342c79d3a528001093378e2bc8947409bcb10d2a2ba11b7c"
+            },
+            {
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/SHA256SUMS.txt.asc",
+              "digest": "sha256:3597258e2b66a06ab82f351a63764ebeabcef45d800d82abb509aa025d55dabb"
+            }
+          ]
+        },
         {
           "tag_name": "v0.18.1",
           "name": "FigCraft v0.18.1",
@@ -26397,7 +26729,7 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1796011219,
+      "checked_at": 1796013024,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -31054,7 +31386,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1796011221,
+      "checked_at": 1796013025,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -35423,7 +35755,7 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1796011222,
+      "checked_at": 1796013026,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -40232,7 +40564,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1796011223,
+      "checked_at": 1796013027,
       "latest_tag": "v0.4.1",
       "releases": [
         {
@@ -42305,7 +42637,7 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1796011224,
+      "checked_at": 1796013028,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -47668,7 +48000,7 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1796011226,
+      "checked_at": 1796013030,
       "latest_tag": "v0.23.1",
       "releases": [
         {
@@ -52775,7 +53107,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1796011227,
+      "checked_at": 1796013030,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -57022,7 +57354,7 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1796011227,
+      "checked_at": 1796013031,
       "latest_tag": "v0.6.1",
       "releases": [
         {
@@ -59297,7 +59629,7 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1796011229,
+      "checked_at": 1796013032,
       "latest_tag": "v0.24.1",
       "releases": [
         {
@@ -64280,7 +64612,7 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1796011230,
+      "checked_at": 1796013033,
       "latest_tag": "v0.19.1",
       "releases": [
         {
@@ -68675,7 +69007,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"3bd3b934fab93acee489eee7a0963198e0a310dd0bfc6f22ad1e4936736a0633\"",
+      "etag": "\"8bd382845c1ef64143c9c89cb58d86de79a674b0938c8fbd153ff12895b99ad6\"",
       "body": {
         "assets": [
           {
@@ -68992,7 +69324,7 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"bfae5f8e3edcdc05acbfbd88c5b8f50f004846572e06b93e15679c93c8776569\"",
+      "etag": "\"d407806ea737b548a4468a24579743f36aab7847f9b5d87a86351b6dc6ccc8e1\"",
       "body": [
         {
           "assets": [
@@ -70509,7 +70841,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"3b3f1678687cf5288bb53ac824bd25bead5c0ef0dd1439555a65c4ba982fb4f1\"",
+      "etag": "\"9198bb2e40abaa00eedca4d0fc8b0d6ef98d510d8501cf71e19f8d7f17831680\"",
       "body": {
         "assets": [
           {
@@ -70790,7 +71122,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"12262552c6861bca490b2508723c222768140626e695c27a04060a9612dccde0\"",
+      "etag": "\"02262b4966751c60ea3c4e0ddb6e9245ee6f64fe9d8a815def3359b47b301081\"",
       "body": [
         {
           "assets": [
@@ -71873,7 +72205,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"5588faec16068a4dc79b381c4cc3b3a5488ba4c31ec53eb1a426e2c6b553342f\"",
+      "etag": "\"5d0014a320642a80ccf776bf0c01fb91e0248557b3027f2d57bea7715ec02c42\"",
       "body": {
         "assets": [
           {
@@ -72184,7 +72516,7 @@
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"38d61b2cc9a1068516ea95a29015a9aa68ecb6cdd857a625f9dc7103b84592e4\"",
+      "etag": "\"b78b94e1922beefc1505c63952f9c377aeec5a69d9fe15a73f423161191905ba\"",
       "body": [
         {
           "assets": [
@@ -77101,7 +77433,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"80bb2fd97d40ed50f4fded2fbb033c9a151ea7113f0f4848379a533a5c5232f3\"",
+      "etag": "\"5725e209dfb3ce090e3c52c627958580ef53f3f380e8b676d420e3040f593fcd\"",
       "body": {
         "assets": [
           {
@@ -77412,7 +77744,7 @@
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"27721511046c0147bc4162400cd521b77f4bcb235a1cbba946e2cd27e27dce62\"",
+      "etag": "\"dd8b25ecf45b64e0332f09a8ee417365db234d6f056fb58e7fc7010444e06dc6\"",
       "body": [
         {
           "assets": [
@@ -82367,7 +82699,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"2ee509d0e2f554615ea51062a73950a04520a3b27eb005ef166e37470d7cca23\"",
+      "etag": "\"8a4a7d5ccea013c87d99d6122293a537923093aeff4e721987705056993ed4d8\"",
       "body": {
         "assets": [
           {
@@ -82678,7 +83010,7 @@
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"35e57a9db48a6ee4b74afdde7a16fea366ac7e64c46e280ad51a2c13d0ca7930\"",
+      "etag": "\"5e0a48c5597dcfa359781fbdfae268ac5bbc96ed2b24da15a72b30a1589fe1fa\"",
       "body": [
         {
           "assets": [
@@ -88365,7 +88697,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"37b166bbe37956b764d3febe6e16271316ee833b8474109751852223610f2494\"",
+      "etag": "\"8030fd0fb1e073f4561ba455ca9c6257a8f5d74c125c070fef8084752c759962\"",
       "body": {
         "assets": [
           {
@@ -88676,7 +89008,7 @@
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"156b2b5502b04f18fc65d5f1bc2f6d72ff312405951609bb183391bc2c29847a\"",
+      "etag": "\"6304c687194a5817c2d249cd296396402726e33416af7198f08ead3d1af1b0a1\"",
       "body": [
         {
           "assets": [
@@ -94811,343 +95143,675 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"cdbf4d30a129f3ef7505341e8bb8b4fd8f42f121cd7ed2e0d03806c0345cf29f\"",
+      "etag": "\"531b78700d3cef33ce48b71310dc12cced8d41ea8c1a0ee3f047667be8633d3c\"",
       "body": {
         "assets": [
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-freebsd-aarch64.tar.gz",
-            "digest": "sha256:2bde1585d56fce69f1ae2d5c5b7a24a61e4d6d19ee5bfdcc32923648e2201664",
-            "name": "figcraft-0.18.1-freebsd-aarch64.tar.gz",
-            "size": 97087926
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-freebsd-aarch64.tar.gz",
+            "digest": "sha256:cfb00945b467df124b86f326d9d04efd1227b05eca620585f11a1ad12fa31ce4",
+            "name": "figcraft-0.19.0-freebsd-aarch64.tar.gz",
+            "size": 112412169
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-freebsd-x86_64.tar.gz",
-            "digest": "sha256:a55c264e7e4978e17e6954684ef32e991a714d48c845020144b1625875d36ccf",
-            "name": "figcraft-0.18.1-freebsd-x86_64.tar.gz",
-            "size": 101735927
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-freebsd-x86_64.tar.gz",
+            "digest": "sha256:1b32d44390fe2c2a1c70741ecac03c13f1f7fe0a9d11878f69e4c36ea94c4e97",
+            "name": "figcraft-0.19.0-freebsd-x86_64.tar.gz",
+            "size": 119028865
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.AppImage",
-            "digest": "sha256:8fdd9f7f9f0e38fdef7a7c9d30498451677f481a38e1d184b18a5df85799edf7",
-            "name": "figcraft-0.18.1-linux-aarch64.AppImage",
-            "size": 92543496
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.AppImage",
+            "digest": "sha256:eac02874f85cc8b4325948a3aa2d954be994d8c8cb594a58536f09f57ff8e716",
+            "name": "figcraft-0.19.0-linux-aarch64.AppImage",
+            "size": 105396744
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.AppImage.asc",
-            "digest": "sha256:22e06a1899bb35b7b5902758679e45b2dcfc10514e34fc52c627614335b56bb3",
-            "name": "figcraft-0.18.1-linux-aarch64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.AppImage.asc",
+            "digest": "sha256:c08ee4f1e1b8ad4b4e74dbcc20b9ebadc4c4bbf8c1d4105f95138bac8ef1cb3c",
+            "name": "figcraft-0.19.0-linux-aarch64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.AppImage.zsync",
-            "digest": "sha256:156baa5e8284f7ec3e4745deaebea90851c9d08dc58fbfc46d860d128077db4c",
-            "name": "figcraft-0.18.1-linux-aarch64.AppImage.zsync",
-            "size": 316563
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.AppImage.zsync",
+            "digest": "sha256:5fc19d914b7dae99d33885a6fa21ace9514165d975f71371ee79d381277135db",
+            "name": "figcraft-0.19.0-linux-aarch64.AppImage.zsync",
+            "size": 180372
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.AppImage.zsync.asc",
-            "digest": "sha256:40288ba55c1324c2d1a50b41940e2b3a3fd11d391ca1f5c6c172d21c99e423c0",
-            "name": "figcraft-0.18.1-linux-aarch64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.AppImage.zsync.asc",
+            "digest": "sha256:4d05ed70f36009191f8f864073a3f8121515e7ad25df751bf219aff6545d27d8",
+            "name": "figcraft-0.19.0-linux-aarch64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.deb",
-            "digest": "sha256:63b3366e30f2a3bf514ee8fd182fb14140ca25ad490c52c28bdd63f3bf419338",
-            "name": "figcraft-0.18.1-linux-aarch64.deb",
-            "size": 101144582
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.deb",
+            "digest": "sha256:84f41d251f75775a480cb3a2997cf154a541cca734f1336568b3b4c578e7195d",
+            "name": "figcraft-0.19.0-linux-aarch64.deb",
+            "size": 115689404
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.deb.asc",
-            "digest": "sha256:95ee55ce6cf1f38854007cf12bd8139c3933841613e503e8d5bec78d081c7cde",
-            "name": "figcraft-0.18.1-linux-aarch64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.deb.asc",
+            "digest": "sha256:6769ea177886fe287f97947bd396840543cd132f74b7b6c9336956df90cbb201",
+            "name": "figcraft-0.19.0-linux-aarch64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.flatpak",
-            "digest": "sha256:4259b3ac48c8611854f7dde5c4be32bd12de9a9b4d7b517d78c47baeed40c8eb",
-            "name": "figcraft-0.18.1-linux-aarch64.flatpak",
-            "size": 67748784
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.flatpak",
+            "digest": "sha256:6fb857dad939abf95e5074c7ea32dd17a3597eafb40acdc0e75cc8b4f8cfc5c6",
+            "name": "figcraft-0.19.0-linux-aarch64.flatpak",
+            "size": 76985688
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.flatpak.asc",
-            "digest": "sha256:7a494a51e52ed26355febdcaa65732d1f93bd9ba1a53b0b12f26529fcc255290",
-            "name": "figcraft-0.18.1-linux-aarch64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.flatpak.asc",
+            "digest": "sha256:5e98b9a0e7ee09baab50c85080095eefcb068bd5c2f230e530806ef9d2a597b0",
+            "name": "figcraft-0.19.0-linux-aarch64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.oci-manifest.json",
-            "digest": "sha256:5ebdebd80cedc2cb9ea77de3db1802afe2d46a7b287e077506f6d6655694e794",
-            "name": "figcraft-0.18.1-linux-aarch64.oci-manifest.json",
-            "size": 493
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.oci.sig",
-            "digest": "sha256:dde1453037e6a1e7628fb01bbcb391ad2566f8b9eb318d5633e799266d2f4659",
-            "name": "figcraft-0.18.1-linux-aarch64.oci.sig",
-            "size": 384
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.pkg.tar.zst",
-            "digest": "sha256:ac05abc4fd889c0a94078c77bd4a086bca17d42f54bf90e1c57019909b6404a8",
-            "name": "figcraft-0.18.1-linux-aarch64.pkg.tar.zst",
-            "size": 74605947
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.pkg.tar.zst.sig",
-            "digest": "sha256:c60efffef443c5e7f3035f435b47b33c249ea7cca3452e07d009635cd48c10bd",
-            "name": "figcraft-0.18.1-linux-aarch64.pkg.tar.zst.sig",
-            "size": 119
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.rpm",
-            "digest": "sha256:926cdf76f942f60ae464ab654d066eb6f23ccc77255fca4b9a494ef051198c7e",
-            "name": "figcraft-0.18.1-linux-aarch64.rpm",
-            "size": 100477992
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.rpm.asc",
-            "digest": "sha256:67ec40d4f245e2338829f619c40763d56e2f2ebce4d0b3f82f592c5b9a08fc19",
-            "name": "figcraft-0.18.1-linux-aarch64.rpm.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.tar.gz",
-            "digest": "sha256:b27dee10be5db50def03dee3be470bc2f9ce508be1690e75b4765354d2b89c88",
-            "name": "figcraft-0.18.1-linux-aarch64.tar.gz",
-            "size": 98693364
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.tar.gz.asc",
-            "digest": "sha256:1365016ec4bbd6b71ac1ab08b5d0c0aea92fa68016779741d3593d60c8618419",
-            "name": "figcraft-0.18.1-linux-aarch64.tar.gz.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-riscv64.deb",
-            "digest": "sha256:c7c55d2007adb84eb6c2e9b242cfab5a932e1233800c5720c582a488a9379509",
-            "name": "figcraft-0.18.1-linux-riscv64.deb",
-            "size": 101942556
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-riscv64.deb.asc",
-            "digest": "sha256:461eca412f39b3fd96b8e3969406976c353754749fac40f8607eeab1af6236bb",
-            "name": "figcraft-0.18.1-linux-riscv64.deb.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-riscv64.rpm",
-            "digest": "sha256:37b8d84174b2e4a8d8a7ccb6bb88997216ba0485532fb0d0374869a01bbcf80d",
-            "name": "figcraft-0.18.1-linux-riscv64.rpm",
-            "size": 101627783
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-riscv64.rpm.asc",
-            "digest": "sha256:7c795e7bef89c1455c4fbda670629d0f4137e9a40a439a906209b9dcf6258243",
-            "name": "figcraft-0.18.1-linux-riscv64.rpm.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-riscv64.tar.gz",
-            "digest": "sha256:412e5206e44aed7d45e1f0b17963f201024acea9856a20ba18f0d5640972df37",
-            "name": "figcraft-0.18.1-linux-riscv64.tar.gz",
-            "size": 100604866
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-riscv64.tar.gz.asc",
-            "digest": "sha256:af331eac6c43c9d71791ec230c82ffe466c0082a21e115701500a1065b494114",
-            "name": "figcraft-0.18.1-linux-riscv64.tar.gz.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.AppImage",
-            "digest": "sha256:9586942dd631b96b4c5522988e9e80213907b8022ffafbca624a3fc11ae7a9e9",
-            "name": "figcraft-0.18.1-linux-x86_64.AppImage",
-            "size": 95914488
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.AppImage.asc",
-            "digest": "sha256:94eaa287517712768c8c438acda97247f44a430b7eb803546489c42eeba53f0e",
-            "name": "figcraft-0.18.1-linux-x86_64.AppImage.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.AppImage.zsync",
-            "digest": "sha256:371ba09eff1a91da51324060d7274e2229a113a9faa529ec24ee7a2907fca0d5",
-            "name": "figcraft-0.18.1-linux-x86_64.AppImage.zsync",
-            "size": 328083
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.AppImage.zsync.asc",
-            "digest": "sha256:f93904935a2a2ec4a6cccf9b8c02d2ac55f699f7c91ce25550d22d0e043d6c73",
-            "name": "figcraft-0.18.1-linux-x86_64.AppImage.zsync.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.deb",
-            "digest": "sha256:ed9abee9a02cf8ce1feb1a1de10e5c04148c4d1f7b9128080d7fe6cdb1f0efb4",
-            "name": "figcraft-0.18.1-linux-x86_64.deb",
-            "size": 103654584
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.deb.asc",
-            "digest": "sha256:d423df39c3b0e03256ed97fce74510146ef97577992ebc025228e7fee312c81c",
-            "name": "figcraft-0.18.1-linux-x86_64.deb.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.flatpak",
-            "digest": "sha256:2bd3b9080df4b098964eb02c25fbc2ef680b32a6aa83e3a33743890779043bc3",
-            "name": "figcraft-0.18.1-linux-x86_64.flatpak",
-            "size": 71898704
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.flatpak.asc",
-            "digest": "sha256:9a2c6fc3cd1007cdb974a86ec6c38cdf2f349bd924fcb00393ef41b92e4fffac",
-            "name": "figcraft-0.18.1-linux-x86_64.flatpak.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.oci-manifest.json",
-            "digest": "sha256:f40e017aba2d7cbc238edbd856810e4a16aac950e3c583bae5897306d14e8b7c",
-            "name": "figcraft-0.18.1-linux-x86_64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.oci-manifest.json",
+            "digest": "sha256:0f377acbe2d6bed0a1f2577508c74e09603120c18a3d06aa4856c36de93e2958",
+            "name": "figcraft-0.19.0-linux-aarch64.oci-manifest.json",
             "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.oci.sig",
-            "digest": "sha256:59b89a7784460bfc691538dc4bee18e00ed21c3ae878e72635ebb2780fc424d7",
-            "name": "figcraft-0.18.1-linux-x86_64.oci.sig",
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.oci.sig",
+            "digest": "sha256:b5368fc99fa983335dc66f3dc28cf5e2b5f57a9e5692752c89d98511e00e169d",
+            "name": "figcraft-0.19.0-linux-aarch64.oci.sig",
             "size": 386
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.pkg.tar.zst",
-            "digest": "sha256:d2b37692cd25f883dac9eb363ae319dd9de350f8e4640e7c219348d0f8eca2cf",
-            "name": "figcraft-0.18.1-linux-x86_64.pkg.tar.zst",
-            "size": 77065953
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.pkg.tar.zst",
+            "digest": "sha256:a78cf70179ba5c34d8cd170ba54baca2cb3693fa939bf13bfc6558c4f1cb0a95",
+            "name": "figcraft-0.19.0-linux-aarch64.pkg.tar.zst",
+            "size": 85159154
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.pkg.tar.zst.sig",
-            "digest": "sha256:3f7312a1f695160ad12e458a60b3ac5d984cdc9d6c2c7a725a6fa2e55b8cc922",
-            "name": "figcraft-0.18.1-linux-x86_64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.pkg.tar.zst.sig",
+            "digest": "sha256:712944cf7dd535e4e6cd269197605cb90568c5b4ebdd7ba09c47bddb707d5453",
+            "name": "figcraft-0.19.0-linux-aarch64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.rpm",
-            "digest": "sha256:8d9cfefe25f989f3050187c44ab93961926ecd67ff963c0d5135f48c11f83d69",
-            "name": "figcraft-0.18.1-linux-x86_64.rpm",
-            "size": 103120074
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.rpm",
+            "digest": "sha256:99956ad9c30ab149dead5058881cf58695dad3a34b7bbb150ca1244b94d44a68",
+            "name": "figcraft-0.19.0-linux-aarch64.rpm",
+            "size": 114870901
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.rpm.asc",
-            "digest": "sha256:a72b44c3d0fb340c360fe92da4b47fb197b110c3230486a2d5c89510b825438a",
-            "name": "figcraft-0.18.1-linux-x86_64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.rpm.asc",
+            "digest": "sha256:ac707abae2ff233900fcbb89ec3399d9508d16b70776125639429a5e84aefb40",
+            "name": "figcraft-0.19.0-linux-aarch64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.tar.gz",
-            "digest": "sha256:8276d2ac55c6f77f7af3a411a9b00415d3feb0b59607a54523311340e653fc19",
-            "name": "figcraft-0.18.1-linux-x86_64.tar.gz",
-            "size": 102146855
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.tar.gz",
+            "digest": "sha256:72bc333c62bfd53997e82a4e6ce01bbc309549b24c3da2345f48e6960eaac2e8",
+            "name": "figcraft-0.19.0-linux-aarch64.tar.gz",
+            "size": 112543751
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.tar.gz.asc",
-            "digest": "sha256:ca8707705eb8553f4541788b8ca50106fd602091f61167ca7e118179275ca8ec",
-            "name": "figcraft-0.18.1-linux-x86_64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.tar.gz.asc",
+            "digest": "sha256:a175157d9f53d7f27aea7fc1d5c6600aeff5a5b6b454332305a71b36b5e95f0d",
+            "name": "figcraft-0.19.0-linux-aarch64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-macos-universal.dmg",
-            "digest": "sha256:de7bc22fb363c57a350927f5ca009bd444b19993bdeb2863b564e99f3fbae230",
-            "name": "figcraft-0.18.1-macos-universal.dmg",
-            "size": 111559702
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.deb",
+            "digest": "sha256:0da447549e48532f15a3035066fc1d3b22e740354969d70aca37a4b133594eaa",
+            "name": "figcraft-0.19.0-linux-riscv64.deb",
+            "size": 117355982
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-windows-arm64-portable.zip",
-            "digest": "sha256:0be46bc30645d2366465d35026204cc32b5eaecde90454dbceb85781891533ac",
-            "name": "figcraft-0.18.1-windows-arm64-portable.zip",
-            "size": 98521019
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-windows-arm64.msi",
-            "digest": "sha256:1257d6a62cd951e432b6ee37fefbfcf0d90970cdf01cdc8ba7cad5e6514a5ca7",
-            "name": "figcraft-0.18.1-windows-arm64.msi",
-            "size": 77635584
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-windows-x64-portable.zip",
-            "digest": "sha256:158563f240eea42b939c328569dcf0d1b55545d89cbf035bfd5d354f351b0762",
-            "name": "figcraft-0.18.1-windows-x64-portable.zip",
-            "size": 102176915
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-windows-x64.msi",
-            "digest": "sha256:ac443eae9751cb129e030f2d5ee1bf5cc1fbd8c0da1650bbfe590a928a01971e",
-            "name": "figcraft-0.18.1-windows-x64.msi",
-            "size": 81408000
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-cli-0.18.1-macos-universal.zip",
-            "digest": "sha256:87efbca334e0925fce328ede159faef2df781b2a167d573888044127bfd4b0de",
-            "name": "figcraft-cli-0.18.1-macos-universal.zip",
-            "size": 90711341
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-server-0.18.1-linux-aarch64.tar.gz",
-            "digest": "sha256:7f99397ac3d28458fb5a0970d35d771fb5c3bb5c41e6405533196692ce1cbd7d",
-            "name": "figcraft-server-0.18.1-linux-aarch64.tar.gz",
-            "size": 4175939
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-server-0.18.1-linux-aarch64.tar.gz.asc",
-            "digest": "sha256:03c55f1d44a78f832c0e1c2276b1766c833048b69ae4f26222b170714975f1d2",
-            "name": "figcraft-server-0.18.1-linux-aarch64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.deb.asc",
+            "digest": "sha256:4946868195fe4a447b557cd64a5dd2aeb9a25f7c1e59b073872f72300a99ac18",
+            "name": "figcraft-0.19.0-linux-riscv64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-server-0.18.1-linux-x86_64.tar.gz",
-            "digest": "sha256:215b61e5b1dd5b4b4d193509b7be54010e3b929dd19b9a3a85fb1357539cdcd8",
-            "name": "figcraft-server-0.18.1-linux-x86_64.tar.gz",
-            "size": 4555600
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.rpm",
+            "digest": "sha256:6f179ea6b0d0e33a437e86377247e8a4b9c9344a3cebbf734aee26e8a126c3ba",
+            "name": "figcraft-0.19.0-linux-riscv64.rpm",
+            "size": 117007195
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-server-0.18.1-linux-x86_64.tar.gz.asc",
-            "digest": "sha256:8707eae2a7d9b01661d2a067a482afbe55bdddbb1e0108140ea80354edbe3535",
-            "name": "figcraft-server-0.18.1-linux-x86_64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.rpm.asc",
+            "digest": "sha256:f637e1f6b9ffd9d507b12ed28a5053032d8faced122663d8e4796432f9f28c2e",
+            "name": "figcraft-0.19.0-linux-riscv64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-web-0.18.1.zip",
-            "digest": "sha256:2fbeb93f5022b0a7cc9d8528f1ed7e2b54c94d213ef79e65128aa898c399f02b",
-            "name": "figcraft-web-0.18.1.zip",
-            "size": 10534024
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.tar.gz",
+            "digest": "sha256:584854db01424f9e1d60a26492fb5de0b571fbc736eb7ada2d0a66d3d0a42849",
+            "name": "figcraft-0.19.0-linux-riscv64.tar.gz",
+            "size": 115674342
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/release-signing-key.asc",
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.tar.gz.asc",
+            "digest": "sha256:ce5ecc614bd8032384ef5c77c5b16f2376e54bc5ea050f60bb1a45ce1459c71d",
+            "name": "figcraft-0.19.0-linux-riscv64.tar.gz.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.AppImage",
+            "digest": "sha256:3bf567cdb376cca02ad813fe7b0bb7564e2d14eb94ffa9f87fed588e791d5b51",
+            "name": "figcraft-0.19.0-linux-x86_64.AppImage",
+            "size": 110283256
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.AppImage.asc",
+            "digest": "sha256:d9e0ddc6f605c9162c1316ea52d4dd93835af1e2711289d2bf8b7942ab8dc0d4",
+            "name": "figcraft-0.19.0-linux-x86_64.AppImage.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.AppImage.zsync",
+            "digest": "sha256:797dda085f4a733ebdeeb0c3f3e0b0cffaa5f905ffb44a623a820d6f65807c17",
+            "name": "figcraft-0.19.0-linux-x86_64.AppImage.zsync",
+            "size": 188721
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.AppImage.zsync.asc",
+            "digest": "sha256:14bf1a32763c0cbf22f3a95fc42886a586b11d1182a7c8045e7b5451078fe313",
+            "name": "figcraft-0.19.0-linux-x86_64.AppImage.zsync.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.deb",
+            "digest": "sha256:17aeef0bff3105ae315d9f4b2ab793ab9dcb42cee6f634fae0c01073dc0216a5",
+            "name": "figcraft-0.19.0-linux-x86_64.deb",
+            "size": 119565488
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.deb.asc",
+            "digest": "sha256:db101b551ae31a799f8037fa844f5a6711d4b6e31814192a88225c60edc1956e",
+            "name": "figcraft-0.19.0-linux-x86_64.deb.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.flatpak",
+            "digest": "sha256:5de5c3d18b4d44e3e9240049a95ad1029b5a650088b4d0f0449ea1bf65a387f6",
+            "name": "figcraft-0.19.0-linux-x86_64.flatpak",
+            "size": 82712208
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.flatpak.asc",
+            "digest": "sha256:ec61a5123818fbba7f1d82556cff07eab403e757caafb8a39e91dab575e01ea9",
+            "name": "figcraft-0.19.0-linux-x86_64.flatpak.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.oci-manifest.json",
+            "digest": "sha256:ef97f94be8f511af7bc84609acb0844372b12cfcf455feac0358f4516e5a8f9f",
+            "name": "figcraft-0.19.0-linux-x86_64.oci-manifest.json",
+            "size": 494
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.oci.sig",
+            "digest": "sha256:690208367d13fc5957e6326b4a782f6c997946907bc36816b587409048d3eda9",
+            "name": "figcraft-0.19.0-linux-x86_64.oci.sig",
+            "size": 383
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.pkg.tar.zst",
+            "digest": "sha256:4424c2862834e1904fa8ac8212e11d881a1d57d0b8551b14b4cd0cde8973e695",
+            "name": "figcraft-0.19.0-linux-x86_64.pkg.tar.zst",
+            "size": 88703449
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.pkg.tar.zst.sig",
+            "digest": "sha256:31d190db915b0c026cee3d29c504cbf14d496ce3e57b345d1bf9164dbf85f69c",
+            "name": "figcraft-0.19.0-linux-x86_64.pkg.tar.zst.sig",
+            "size": 119
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.rpm",
+            "digest": "sha256:1c8188b6e8e6b311cfc1c50988f3ea36757274a5a6ecbab66675072d6c1b74e1",
+            "name": "figcraft-0.19.0-linux-x86_64.rpm",
+            "size": 118947422
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.rpm.asc",
+            "digest": "sha256:c08a390ac34840a7ebaac59855bc59f71e9df96e9a5c98bd7fae1f20d4e6ed2e",
+            "name": "figcraft-0.19.0-linux-x86_64.rpm.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.tar.gz",
+            "digest": "sha256:fd640e7b3af81a5a8661c808f353ce4f0902d2e05af111f61af9e8d603433b60",
+            "name": "figcraft-0.19.0-linux-x86_64.tar.gz",
+            "size": 117665252
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.tar.gz.asc",
+            "digest": "sha256:7a6f711236b7027aa6a9f37d2c32853beabe123f9ebc388083399e3ffd985a54",
+            "name": "figcraft-0.19.0-linux-x86_64.tar.gz.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-macos-universal.dmg",
+            "digest": "sha256:42310e6653ed43124a167a566e43a0837897579f008276323eda62ab4a51448e",
+            "name": "figcraft-0.19.0-macos-universal.dmg",
+            "size": 133772045
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-arm64-portable.zip",
+            "digest": "sha256:73cbe2c07ec7eab8edfb77792e851184d051e3a4f86c15d2e543ad4050076271",
+            "name": "figcraft-0.19.0-windows-arm64-portable.zip",
+            "size": 113375601
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-arm64.msi",
+            "digest": "sha256:b7bd73b9a9e2f59671d75910655102b0a9e789437297ab54d70ad5ee65c1d04b",
+            "name": "figcraft-0.19.0-windows-arm64.msi",
+            "size": 88887296
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-x64-portable.zip",
+            "digest": "sha256:d7139c1cd72fc07aa48e703a0916ed89ec6df1a276e15ea034fcb45372e32e6c",
+            "name": "figcraft-0.19.0-windows-x64-portable.zip",
+            "size": 118870178
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-x64.msi",
+            "digest": "sha256:cb5562d3bb093b5035329b85378f35c1564062256c346fcf0eb859a287dd8764",
+            "name": "figcraft-0.19.0-windows-x64.msi",
+            "size": 94363648
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-cli-0.19.0-macos-universal.zip",
+            "digest": "sha256:435a282994cbcdb35d6dfbf9d52e303fce7b3ab47ed21b8759723704d1a546e7",
+            "name": "figcraft-cli-0.19.0-macos-universal.zip",
+            "size": 101751434
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-server-0.19.0-linux-aarch64.tar.gz",
+            "digest": "sha256:1fb3a04cce0187c94646cd69eb71c20d3b50f719e971c66e924d24c17a00eacf",
+            "name": "figcraft-server-0.19.0-linux-aarch64.tar.gz",
+            "size": 4787091
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-server-0.19.0-linux-aarch64.tar.gz.asc",
+            "digest": "sha256:10bcb945a917cc8b7edd282a29e1b5f7968cd47a7ceafffeb3c7ce8699ea6262",
+            "name": "figcraft-server-0.19.0-linux-aarch64.tar.gz.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-server-0.19.0-linux-x86_64.tar.gz",
+            "digest": "sha256:7458395e9ff47b2b0063d07b21b56ccf027834f7536941965667a71455921eda",
+            "name": "figcraft-server-0.19.0-linux-x86_64.tar.gz",
+            "size": 5215497
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-server-0.19.0-linux-x86_64.tar.gz.asc",
+            "digest": "sha256:88175222b1440c348693d05c88c8e2561144efb7d973824c88a2c67ecc0da17d",
+            "name": "figcraft-server-0.19.0-linux-x86_64.tar.gz.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-web-0.19.0.zip",
+            "digest": "sha256:db0ac66af79f44a65d6f797d9687b82f0318f1d8d0e82f0ed6902d4874658302",
+            "name": "figcraft-web-0.19.0.zip",
+            "size": 12602506
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/release-signing-key.asc",
             "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
             "name": "release-signing-key.asc",
             "size": 803
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/SHA256SUMS.txt",
-            "digest": "sha256:75d33f6252e6c61916223cf4ef07c4f9f5a3293a1804749590f74b74a734edb8",
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/SHA256SUMS.txt",
+            "digest": "sha256:adc7ed5fd7d7a356342c79d3a528001093378e2bc8947409bcb10d2a2ba11b7c",
             "name": "SHA256SUMS.txt",
             "size": 5475
           },
           {
-            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/SHA256SUMS.txt.asc",
-            "digest": "sha256:f3817e3fa0738aa3dc5d44ce90aa601423b90a39f7d295aa357a0f1144cbd483",
+            "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/SHA256SUMS.txt.asc",
+            "digest": "sha256:3597258e2b66a06ab82f351a63764ebeabcef45d800d82abb509aa025d55dabb",
             "name": "SHA256SUMS.txt.asc",
             "size": 228
           }
         ],
         "draft": false,
-        "name": "FigCraft v0.18.1",
+        "name": "FigCraft v0.19.0",
         "prerelease": false,
-        "tag_name": "v0.18.1"
+        "tag_name": "v0.19.0"
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"8cc5593a45c551a40895c6e1303bf6c826ab8c7eb7080c0c60d7ac2fa0024b33\"",
+      "etag": "\"ce85afbdd89bcb857ec51927ff4fcc19999a89d9031c95624bd019a372cda14e\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-freebsd-aarch64.tar.gz",
+              "digest": "sha256:cfb00945b467df124b86f326d9d04efd1227b05eca620585f11a1ad12fa31ce4",
+              "name": "figcraft-0.19.0-freebsd-aarch64.tar.gz",
+              "size": 112412169
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-freebsd-x86_64.tar.gz",
+              "digest": "sha256:1b32d44390fe2c2a1c70741ecac03c13f1f7fe0a9d11878f69e4c36ea94c4e97",
+              "name": "figcraft-0.19.0-freebsd-x86_64.tar.gz",
+              "size": 119028865
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.AppImage",
+              "digest": "sha256:eac02874f85cc8b4325948a3aa2d954be994d8c8cb594a58536f09f57ff8e716",
+              "name": "figcraft-0.19.0-linux-aarch64.AppImage",
+              "size": 105396744
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.AppImage.asc",
+              "digest": "sha256:c08ee4f1e1b8ad4b4e74dbcc20b9ebadc4c4bbf8c1d4105f95138bac8ef1cb3c",
+              "name": "figcraft-0.19.0-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:5fc19d914b7dae99d33885a6fa21ace9514165d975f71371ee79d381277135db",
+              "name": "figcraft-0.19.0-linux-aarch64.AppImage.zsync",
+              "size": 180372
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:4d05ed70f36009191f8f864073a3f8121515e7ad25df751bf219aff6545d27d8",
+              "name": "figcraft-0.19.0-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.deb",
+              "digest": "sha256:84f41d251f75775a480cb3a2997cf154a541cca734f1336568b3b4c578e7195d",
+              "name": "figcraft-0.19.0-linux-aarch64.deb",
+              "size": 115689404
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.deb.asc",
+              "digest": "sha256:6769ea177886fe287f97947bd396840543cd132f74b7b6c9336956df90cbb201",
+              "name": "figcraft-0.19.0-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.flatpak",
+              "digest": "sha256:6fb857dad939abf95e5074c7ea32dd17a3597eafb40acdc0e75cc8b4f8cfc5c6",
+              "name": "figcraft-0.19.0-linux-aarch64.flatpak",
+              "size": 76985688
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.flatpak.asc",
+              "digest": "sha256:5e98b9a0e7ee09baab50c85080095eefcb068bd5c2f230e530806ef9d2a597b0",
+              "name": "figcraft-0.19.0-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:0f377acbe2d6bed0a1f2577508c74e09603120c18a3d06aa4856c36de93e2958",
+              "name": "figcraft-0.19.0-linux-aarch64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.oci.sig",
+              "digest": "sha256:b5368fc99fa983335dc66f3dc28cf5e2b5f57a9e5692752c89d98511e00e169d",
+              "name": "figcraft-0.19.0-linux-aarch64.oci.sig",
+              "size": 386
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:a78cf70179ba5c34d8cd170ba54baca2cb3693fa939bf13bfc6558c4f1cb0a95",
+              "name": "figcraft-0.19.0-linux-aarch64.pkg.tar.zst",
+              "size": 85159154
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:712944cf7dd535e4e6cd269197605cb90568c5b4ebdd7ba09c47bddb707d5453",
+              "name": "figcraft-0.19.0-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.rpm",
+              "digest": "sha256:99956ad9c30ab149dead5058881cf58695dad3a34b7bbb150ca1244b94d44a68",
+              "name": "figcraft-0.19.0-linux-aarch64.rpm",
+              "size": 114870901
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.rpm.asc",
+              "digest": "sha256:ac707abae2ff233900fcbb89ec3399d9508d16b70776125639429a5e84aefb40",
+              "name": "figcraft-0.19.0-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.tar.gz",
+              "digest": "sha256:72bc333c62bfd53997e82a4e6ce01bbc309549b24c3da2345f48e6960eaac2e8",
+              "name": "figcraft-0.19.0-linux-aarch64.tar.gz",
+              "size": 112543751
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:a175157d9f53d7f27aea7fc1d5c6600aeff5a5b6b454332305a71b36b5e95f0d",
+              "name": "figcraft-0.19.0-linux-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.deb",
+              "digest": "sha256:0da447549e48532f15a3035066fc1d3b22e740354969d70aca37a4b133594eaa",
+              "name": "figcraft-0.19.0-linux-riscv64.deb",
+              "size": 117355982
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.deb.asc",
+              "digest": "sha256:4946868195fe4a447b557cd64a5dd2aeb9a25f7c1e59b073872f72300a99ac18",
+              "name": "figcraft-0.19.0-linux-riscv64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.rpm",
+              "digest": "sha256:6f179ea6b0d0e33a437e86377247e8a4b9c9344a3cebbf734aee26e8a126c3ba",
+              "name": "figcraft-0.19.0-linux-riscv64.rpm",
+              "size": 117007195
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.rpm.asc",
+              "digest": "sha256:f637e1f6b9ffd9d507b12ed28a5053032d8faced122663d8e4796432f9f28c2e",
+              "name": "figcraft-0.19.0-linux-riscv64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.tar.gz",
+              "digest": "sha256:584854db01424f9e1d60a26492fb5de0b571fbc736eb7ada2d0a66d3d0a42849",
+              "name": "figcraft-0.19.0-linux-riscv64.tar.gz",
+              "size": 115674342
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:ce5ecc614bd8032384ef5c77c5b16f2376e54bc5ea050f60bb1a45ce1459c71d",
+              "name": "figcraft-0.19.0-linux-riscv64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.AppImage",
+              "digest": "sha256:3bf567cdb376cca02ad813fe7b0bb7564e2d14eb94ffa9f87fed588e791d5b51",
+              "name": "figcraft-0.19.0-linux-x86_64.AppImage",
+              "size": 110283256
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.AppImage.asc",
+              "digest": "sha256:d9e0ddc6f605c9162c1316ea52d4dd93835af1e2711289d2bf8b7942ab8dc0d4",
+              "name": "figcraft-0.19.0-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:797dda085f4a733ebdeeb0c3f3e0b0cffaa5f905ffb44a623a820d6f65807c17",
+              "name": "figcraft-0.19.0-linux-x86_64.AppImage.zsync",
+              "size": 188721
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:14bf1a32763c0cbf22f3a95fc42886a586b11d1182a7c8045e7b5451078fe313",
+              "name": "figcraft-0.19.0-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.deb",
+              "digest": "sha256:17aeef0bff3105ae315d9f4b2ab793ab9dcb42cee6f634fae0c01073dc0216a5",
+              "name": "figcraft-0.19.0-linux-x86_64.deb",
+              "size": 119565488
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.deb.asc",
+              "digest": "sha256:db101b551ae31a799f8037fa844f5a6711d4b6e31814192a88225c60edc1956e",
+              "name": "figcraft-0.19.0-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.flatpak",
+              "digest": "sha256:5de5c3d18b4d44e3e9240049a95ad1029b5a650088b4d0f0449ea1bf65a387f6",
+              "name": "figcraft-0.19.0-linux-x86_64.flatpak",
+              "size": 82712208
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.flatpak.asc",
+              "digest": "sha256:ec61a5123818fbba7f1d82556cff07eab403e757caafb8a39e91dab575e01ea9",
+              "name": "figcraft-0.19.0-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:ef97f94be8f511af7bc84609acb0844372b12cfcf455feac0358f4516e5a8f9f",
+              "name": "figcraft-0.19.0-linux-x86_64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.oci.sig",
+              "digest": "sha256:690208367d13fc5957e6326b4a782f6c997946907bc36816b587409048d3eda9",
+              "name": "figcraft-0.19.0-linux-x86_64.oci.sig",
+              "size": 383
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:4424c2862834e1904fa8ac8212e11d881a1d57d0b8551b14b4cd0cde8973e695",
+              "name": "figcraft-0.19.0-linux-x86_64.pkg.tar.zst",
+              "size": 88703449
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:31d190db915b0c026cee3d29c504cbf14d496ce3e57b345d1bf9164dbf85f69c",
+              "name": "figcraft-0.19.0-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.rpm",
+              "digest": "sha256:1c8188b6e8e6b311cfc1c50988f3ea36757274a5a6ecbab66675072d6c1b74e1",
+              "name": "figcraft-0.19.0-linux-x86_64.rpm",
+              "size": 118947422
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.rpm.asc",
+              "digest": "sha256:c08a390ac34840a7ebaac59855bc59f71e9df96e9a5c98bd7fae1f20d4e6ed2e",
+              "name": "figcraft-0.19.0-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.tar.gz",
+              "digest": "sha256:fd640e7b3af81a5a8661c808f353ce4f0902d2e05af111f61af9e8d603433b60",
+              "name": "figcraft-0.19.0-linux-x86_64.tar.gz",
+              "size": 117665252
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:7a6f711236b7027aa6a9f37d2c32853beabe123f9ebc388083399e3ffd985a54",
+              "name": "figcraft-0.19.0-linux-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-macos-universal.dmg",
+              "digest": "sha256:42310e6653ed43124a167a566e43a0837897579f008276323eda62ab4a51448e",
+              "name": "figcraft-0.19.0-macos-universal.dmg",
+              "size": 133772045
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-arm64-portable.zip",
+              "digest": "sha256:73cbe2c07ec7eab8edfb77792e851184d051e3a4f86c15d2e543ad4050076271",
+              "name": "figcraft-0.19.0-windows-arm64-portable.zip",
+              "size": 113375601
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-arm64.msi",
+              "digest": "sha256:b7bd73b9a9e2f59671d75910655102b0a9e789437297ab54d70ad5ee65c1d04b",
+              "name": "figcraft-0.19.0-windows-arm64.msi",
+              "size": 88887296
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-x64-portable.zip",
+              "digest": "sha256:d7139c1cd72fc07aa48e703a0916ed89ec6df1a276e15ea034fcb45372e32e6c",
+              "name": "figcraft-0.19.0-windows-x64-portable.zip",
+              "size": 118870178
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-x64.msi",
+              "digest": "sha256:cb5562d3bb093b5035329b85378f35c1564062256c346fcf0eb859a287dd8764",
+              "name": "figcraft-0.19.0-windows-x64.msi",
+              "size": 94363648
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-cli-0.19.0-macos-universal.zip",
+              "digest": "sha256:435a282994cbcdb35d6dfbf9d52e303fce7b3ab47ed21b8759723704d1a546e7",
+              "name": "figcraft-cli-0.19.0-macos-universal.zip",
+              "size": 101751434
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-server-0.19.0-linux-aarch64.tar.gz",
+              "digest": "sha256:1fb3a04cce0187c94646cd69eb71c20d3b50f719e971c66e924d24c17a00eacf",
+              "name": "figcraft-server-0.19.0-linux-aarch64.tar.gz",
+              "size": 4787091
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-server-0.19.0-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:10bcb945a917cc8b7edd282a29e1b5f7968cd47a7ceafffeb3c7ce8699ea6262",
+              "name": "figcraft-server-0.19.0-linux-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-server-0.19.0-linux-x86_64.tar.gz",
+              "digest": "sha256:7458395e9ff47b2b0063d07b21b56ccf027834f7536941965667a71455921eda",
+              "name": "figcraft-server-0.19.0-linux-x86_64.tar.gz",
+              "size": 5215497
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-server-0.19.0-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:88175222b1440c348693d05c88c8e2561144efb7d973824c88a2c67ecc0da17d",
+              "name": "figcraft-server-0.19.0-linux-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-web-0.19.0.zip",
+              "digest": "sha256:db0ac66af79f44a65d6f797d9687b82f0318f1d8d0e82f0ed6902d4874658302",
+              "name": "figcraft-web-0.19.0.zip",
+              "size": 12602506
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
+              "name": "release-signing-key.asc",
+              "size": 803
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/SHA256SUMS.txt",
+              "digest": "sha256:adc7ed5fd7d7a356342c79d3a528001093378e2bc8947409bcb10d2a2ba11b7c",
+              "name": "SHA256SUMS.txt",
+              "size": 5475
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/SHA256SUMS.txt.asc",
+              "digest": "sha256:3597258e2b66a06ab82f351a63764ebeabcef45d800d82abb509aa025d55dabb",
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228
+            }
+          ],
+          "draft": false,
+          "name": "FigCraft v0.19.0",
+          "prerelease": false,
+          "tag_name": "v0.19.0"
+        },
         {
           "assets": [
             {
@@ -100005,7 +100669,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"f07f8018fbd644f84c34d3f22f606fda35aa4b43757a2495e1c13607cd0f692e\"",
+      "etag": "\"e898f4587b292bac18299272d26b8f9d74a4411ff087676385e8f8726e62ed3c\"",
       "body": {
         "assets": [
           {
@@ -100316,7 +100980,7 @@
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"8cf20e4c2b65ecfaa6b36b3dccfbb29d8171a10dbe73f57ed76a6217f800f7c0\"",
+      "etag": "\"7b92ac3deb6650125417faa8c5ef4caa4c294c4227c90c95d701d9cbe3131203\"",
       "body": [
         {
           "assets": [
@@ -105439,7 +106103,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"a7c7d202d955801de4db17d35f07c36148d20fa1719923c71c4197f9f9656da3\"",
+      "etag": "\"7d2d1a0f55660272a65110979b4b13beb4bbf2498e429e4dc77df862e855faa1\"",
       "body": {
         "assets": [
           {
@@ -105750,7 +106414,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"8044e6f7f7f862d0dd85050aab910f08c7a6e0144e1de28be3b5e13c1574b3e2\"",
+      "etag": "\"92e567d8c30576a78896eb358f267c82d8bc04128d57daaeadb38f4329aca33c\"",
       "body": [
         {
           "assets": [
@@ -110461,7 +111125,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"f5c82e1a196b82318f93bc7bda45ae40e21a6a75095049fbb88cfbb004f1f688\"",
+      "etag": "\"1a82088b5ae45d1517ee30def34435a73188d09efab654d16258286cc1f14efa\"",
       "body": {
         "assets": [
           {
@@ -110772,7 +111436,7 @@
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"72a0181c28235acd428cc04585cdf9a2485ffba9ac79962e1f0823b1e25023da\"",
+      "etag": "\"67a8100d6e1f2337234e08441cf8d4883a84ac28fd2aac52a953573fdd6f4ffb\"",
       "body": [
         {
           "assets": [
@@ -115791,7 +116455,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"ea2b87cb68b18782ccf93379a273dc9146576ffd1fe3b20901a664545b5bc45d\"",
+      "etag": "\"46abeece784379bc090b37eaa86cb15e3f076198dc75f2e1d0c1ad181bf82f85\"",
       "body": {
         "assets": [
           {
@@ -116102,7 +116766,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"f81ee97232142ac803bf9b33af03fd9b4744660f74d9e8396282eb300adf78b1\"",
+      "etag": "\"ee664eae7f5026026eefa15c0dc120d751e81e6f75628844d7b616433f1fcb48\"",
       "body": [
         {
           "assets": [
@@ -118473,7 +119137,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"e6ca299c6f8aa0b29b761e70e91a7f30ca9736763e77da8b67a8c3c298a4ea3b\"",
+      "etag": "\"70bb358ead6585c1cf01c88e11b5a1d55a7bc1754dc62e6014a0d4d5d5b81e05\"",
       "body": {
         "assets": [
           {
@@ -118808,7 +119472,7 @@
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"d7e9094538cad91af09c317d47ae70f81556d3765def6671f8edd85406ae9ebc\"",
+      "etag": "\"d283433cd3106f57fa162a5847afbeb5f0d124cca368bdf473f2d8faaf5d6ce8\"",
       "body": [
         {
           "assets": [
@@ -124381,7 +125045,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"086d7cf0e7a6de3f40e039316dec6579a6a92b536040d9d2d01c37343ef11edf\"",
+      "etag": "\"bf2058944edd2f196852760ba16918ac2cdc8b18ed182ca4c56f9de34aabf692\"",
       "body": {
         "assets": [
           {
@@ -124704,7 +125368,7 @@
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"8607b764a10810d6c283fa90a4f58e17640ae84a44be75c8a7b710407139c91d\"",
+      "etag": "\"2bc10201115b4120997354ba36086a26d738c4c4e16507e9aca0b1ec60de509c\"",
       "body": [
         {
           "assets": [
@@ -130065,7 +130729,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"2d48637cbb9147b2b947508525cb6d222c5d74ff93643084992eea688dc3c6a4\"",
+      "etag": "\"bea186da73337836619dbb89fa5a8860f67d67a28e9df4d62b72bce97c08059d\"",
       "body": {
         "assets": [
           {
@@ -130376,7 +131040,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"3e820738267a587fb29bbbc9a8b4dcd184c11fd7c7a82a8f0a409fa6fdcef1df\"",
+      "etag": "\"eaaeb4c3ffe782010a404da1e1f326f83fa39aba62b78bcf83ef6104028844fc\"",
       "body": [
         {
           "assets": [
@@ -134877,7 +135541,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"6522cafe8c14a7ee5ab181ffd859ca1aa36a36f5006ab2ea8c4be5a7cf6ca095\"",
+      "etag": "\"00163427501e6521a73a8612f278cdfb357ba086ae6229519ef9097a22600a0f\"",
       "body": {
         "assets": [
           {
@@ -135188,7 +135852,7 @@
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"f9eb052b05ba063dcdd3d648abe8794e86db63919132f51a92bb87f84fc6aa16\"",
+      "etag": "\"43874d5e1d5902c456ffe8030028f8afa9d81964b84516be8b656769cb44bbd0\"",
       "body": [
         {
           "assets": [
@@ -137717,7 +138381,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"e3dcf43b050f8b4df098351eec3f207cd462c84d2ad0e5ea91b5bdfe6553a52f\"",
+      "etag": "\"5d5aef88734a98cf490ed6c4ccaed8b38efd59e4b6632ba5a7aa9660266e1a72\"",
       "body": {
         "assets": [
           {
@@ -138028,7 +138692,7 @@
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"a34c41ea707d4ae977ee0b8f678267afadaf9d8ca88c69e72648489cd59cc7a7\"",
+      "etag": "\"c1708e66cae8978d2f497d215be5ff52e826757551a79037b53ac9703b3fbb1d\"",
       "body": [
         {
           "assets": [
@@ -143221,7 +143885,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"449530fa2d4e76775daf0537c3bc10b48fc8904449714bd04b32c35f4cb655d0\"",
+      "etag": "\"0d78c8c59e9c4fc352469f5697e3b9856836509adf06203972cb34616678881c\"",
       "body": {
         "assets": [
           {
@@ -143532,7 +144196,7 @@
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"abac8d2f4d5d2902e3a610b6716b947b5521906aa53f172df16c62fa390899bc\"",
+      "etag": "\"0403094410e5f8a0f24f41003fcd04909d48465c3c89afaa2487ff0317670afa\"",
       "body": [
         {
           "assets": [
