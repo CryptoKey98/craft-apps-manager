@@ -18242,6 +18242,34 @@
         "inspector_version": 1
       },
       "used": 1796013039
+    },
+    {
+      "repository": "storytold/vectorcraft",
+      "evidence": {
+        "tag": "v0.25.0",
+        "asset_name": "vectorcraft-0.25.0-windows-arm64.msi",
+        "digest": "sha256:d97081ad1c795ffac30c0403d9b311fee718a9d0eacfc1a9b93813fd85a643ce",
+        "size": 169922560,
+        "os": "windows",
+        "architecture": "arm64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1796025159
+    },
+    {
+      "repository": "storytold/vectorcraft",
+      "evidence": {
+        "tag": "v0.25.0",
+        "asset_name": "vectorcraft-0.25.0-windows-x64.msi",
+        "digest": "sha256:0d238f94ca308e92ff634d3a48d5c5c66f8734e18def647f8778c816ea7f5e98",
+        "size": 184840192,
+        "os": "windows",
+        "architecture": "x64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1796025160
     }
   ],
   "attempts": {
@@ -19081,6 +19109,8 @@
     "storytold/vectorcraft:v0.24.0:vectorcraft-0.24.0-windows-x64.msi:sha256:76c02477095f5b97c56927edb24b1e04bdeb780c323f3ba532c88d933e73a7ce": 1794424185,
     "storytold/vectorcraft:v0.24.1:vectorcraft-0.24.1-windows-arm64.msi:sha256:6af622e8f8f3783f79a4b5c0ab4f6621823de6aa17c21c415d5583e56aa3102f": 1794460622,
     "storytold/vectorcraft:v0.24.1:vectorcraft-0.24.1-windows-x64.msi:sha256:72756c96d8533d7bb347f013e7f24e8be7d91dfe080849bb259fdb9d5cedee62": 1794460624,
+    "storytold/vectorcraft:v0.25.0:vectorcraft-0.25.0-windows-arm64.msi:sha256:d97081ad1c795ffac30c0403d9b311fee718a9d0eacfc1a9b93813fd85a643ce": 1796025154,
+    "storytold/vectorcraft:v0.25.0:vectorcraft-0.25.0-windows-x64.msi:sha256:0d238f94ca308e92ff634d3a48d5c5c66f8734e18def647f8778c816ea7f5e98": 1796025159,
     "storytold/vectorcraft:v0.3.0:vectorcraft-0.3.0-windows-x64.msi:sha256:23f3e4c04bbce0f3a7b6040e06b07f5e4bcf00dea744d391e0e5becb03a83df6": 1793536709,
     "storytold/vectorcraft:v0.3.0:vectorcraft-0.3.0-windows-x86.msi:sha256:80a53c2d55efde49f01010b60652857a2c7957e6d84e2dd3a976b155adf0e057": 1793536710,
     "storytold/vectorcraft:v0.3.1:vectorcraft-0.3.1-windows-x64.msi:sha256:2a20e26a9340941c34cc5a096dc8895a5628aed231ed09055ff9c873f8e9790d": 1793536706,
