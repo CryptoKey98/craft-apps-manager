@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1796118678,
+      "checked_at": 1796122307,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1796118679,
+      "checked_at": 1796122308,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,7 +2350,7 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1796118680,
+      "checked_at": 1796122309,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -6713,7 +6713,7 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1796118681,
+      "checked_at": 1796122310,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -11202,7 +11202,7 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1796118682,
+      "checked_at": 1796122311,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -16379,7 +16379,7 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1796118684,
+      "checked_at": 1796122312,
       "latest_tag": "v0.26.0",
       "releases": [
         {
@@ -22048,7 +22048,7 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1796118685,
+      "checked_at": 1796122313,
       "latest_tag": "v0.19.0",
       "releases": [
         {
@@ -26729,7 +26729,7 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1796118686,
+      "checked_at": 1796122315,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -31386,7 +31386,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1796118687,
+      "checked_at": 1796122316,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -35755,7 +35755,7 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1796118688,
+      "checked_at": 1796122317,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -40564,7 +40564,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1796118689,
+      "checked_at": 1796122317,
       "latest_tag": "v0.4.1",
       "releases": [
         {
@@ -42637,7 +42637,7 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1796118691,
+      "checked_at": 1796122319,
       "latest_tag": "v0.23.1",
       "releases": [
         {
@@ -48664,7 +48664,7 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1796118692,
+      "checked_at": 1796122320,
       "latest_tag": "v0.23.1",
       "releases": [
         {
@@ -53771,7 +53771,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1796118693,
+      "checked_at": 1796122321,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -58018,7 +58018,7 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1796118694,
+      "checked_at": 1796122322,
       "latest_tag": "v0.6.1",
       "releases": [
         {
@@ -60293,7 +60293,7 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1796118695,
+      "checked_at": 1796122323,
       "latest_tag": "v0.25.1",
       "releases": [
         {
@@ -65584,7 +65584,7 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1796118696,
+      "checked_at": 1796122324,
       "latest_tag": "v0.19.1",
       "releases": [
         {
@@ -69979,7 +69979,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"e499fbc4e0870c984dd0d173b4fcb6bc7373493a44504383ae69ecbd3ea381d4\"",
+      "etag": "\"5c395e49b528b930105999fe2cd7c3d76e5497abb293f0061243fd2a80457cc8\"",
       "body": {
         "assets": [
           {
@@ -70296,7 +70296,7 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"ec6e43db02021b174588e851f7ca67dd54b13f9b389460e332b927a222ca496b\"",
+      "etag": "\"9dbfa55dcc0b0c3bdebc7a21c26e99e6c4382be2fc892c0f6d400f56898aa5c4\"",
       "body": [
         {
           "assets": [
@@ -72025,7 +72025,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"baed2dbcd8953ab799cca96eb40f0cd0632fab76f60f582104b7ea348b3e1703\"",
+      "etag": "\"145e859b07fd5393f86799ca3ee0d68cedac20f06a9f617606a1c84ba1b405ed\"",
       "body": {
         "assets": [
           {
@@ -72306,7 +72306,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"300e9203f7daced2fb7131a296400a260ed250ed10406aa723f61d4cceb7064d\"",
+      "etag": "\"be9a3f703891a0947bd4645f203c7740874412e5dd764983f3636c533011da58\"",
       "body": [
         {
           "assets": [
@@ -73389,7 +73389,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"b346892ea4ef076dcebdb833752bbde60a041ecf0ff21a736c2441a3a97533a9\"",
+      "etag": "\"9e5e3f2c90db95e5bb240ebd45ec92ee61f3f6fd3b8b2cc11b09ac54bf87df88\"",
       "body": {
         "assets": [
           {
@@ -73700,7 +73700,7 @@
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"57c4a6c011ca100526043e1ddd27140903c9d8ec6ea83acc75f4a6fd7103a58e\"",
+      "etag": "\"2e92f2f7da43adccdf865c1b12f6b2f8a26113e20bc25636c31bb27802de0f03\"",
       "body": [
         {
           "assets": [
@@ -78829,7 +78829,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"ca700c405ea753e52ef848518bf65135954e8ed385859d0811cd30f0d6d1f18c\"",
+      "etag": "\"c2520926418617ade8790e710f4d2bf9ab8bfc59748b4201aeda1bbbced257ef\"",
       "body": {
         "assets": [
           {
@@ -79140,7 +79140,7 @@
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"253173c8638e6449cde146bfc037cda54d5bd4188f13abb32503c92f73acb33d\"",
+      "etag": "\"5cf11844301450eaf7bf81b100c75c20618cd471a1b2759e3b6ff67511ab2770\"",
       "body": [
         {
           "assets": [
@@ -84095,7 +84095,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"348bb9af71dbb9ee483a3801d50db2cb2a016bcc896a9312473f91385049d429\"",
+      "etag": "\"b63f839736a26296de0ef5cbafad28d309f652a879ec2872b7e15c80f5b69c24\"",
       "body": {
         "assets": [
           {
@@ -84406,7 +84406,7 @@
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"9bd36d89f37ac193c16995cd660690998be19e2f459ed48116fc905a0abd0a97\"",
+      "etag": "\"41b3c89ed19eeb7c8a6a17b428628a460d11324cf808cbbe2cdeba6383183e80\"",
       "body": [
         {
           "assets": [
@@ -90305,7 +90305,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"4190e9481b578f5c37c8c93713b48e491fba037f513975ffe0bcd7529fa129a0\"",
+      "etag": "\"c4b1de96620e6f542b672dcc21d0cca740b7d4ec78333a3719976d74bee27dde\"",
       "body": {
         "assets": [
           {
@@ -90616,7 +90616,7 @@
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"be38f67b6b259ab641e8ac5f158a300aa6e3bf45cf71c097f14ece09499a1a18\"",
+      "etag": "\"8a73d9e53e43dd1e1778869c67b89d79b20efc12f6dff722dc1d3e190897ea0f\"",
       "body": [
         {
           "assets": [
@@ -96751,7 +96751,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"60f1e0d20d3df12d828e3e6788c5b44a7b6631b2727b20677bd5a115f7ebd063\"",
+      "etag": "\"4b0e2feb38ac9535357c30e1dd21d9513d52ab5183d416f26000db411bf22888\"",
       "body": {
         "assets": [
           {
@@ -97086,7 +97086,7 @@
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"e18963d2f9720917191a2a1b98065499ab098648e8b9778c9ee64d84a4458d3e\"",
+      "etag": "\"5841a26f91513a04bb3af283064c313243dc3c85e38f79eff6090cbda596aefe\"",
       "body": [
         {
           "assets": [
@@ -102277,7 +102277,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"6e395621add40001505bfcb3e2386bfcbe2f98c221d0afca27a8d0ddd169dcbc\"",
+      "etag": "\"3d692cee2fc66e3b82dc5622d5df7f1972b20e2b1bddfef763234ff7bae3daed\"",
       "body": {
         "assets": [
           {
@@ -102588,7 +102588,7 @@
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"aeb49889adb51f5966bcb14106c604bdd3a07c71b719b02ccc7a920a3322d695\"",
+      "etag": "\"d9a8c64e7812e8964c7a70150f7cb15e419d87d0c445f140c6a4ffbc57f664fd\"",
       "body": [
         {
           "assets": [
@@ -107711,7 +107711,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"09323b63e7f5dc6a6d027de4f8718160f772437bd263a04cc20395c386b8e0e9\"",
+      "etag": "\"70a9accf5811231625bf93ba7ef912a7c0af26ffe1d84d8b9de7aaddd18234cf\"",
       "body": {
         "assets": [
           {
@@ -108022,7 +108022,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"0ec828abc07d826f575eec3d9a1f4fdc73cb9b84d7dfc6519f1fa1bf6df61f84\"",
+      "etag": "\"01f3a6ce27a9264f07808a74d7b3bdcb39a2f895df790a8845106392f2c1e8e8\"",
       "body": [
         {
           "assets": [
@@ -112733,7 +112733,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"509d3da83131911182547ce36f720e06594f1a2556543d93839e932cefcd72b8\"",
+      "etag": "\"ca3760f20cb16f259aaefb7ac17a4e46bca18abca661a90352679a0db1a9ff9e\"",
       "body": {
         "assets": [
           {
@@ -113044,7 +113044,7 @@
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"be140fc05d98fb4c06585e92b3e6c3fe5439b0e4ebe57e8065afd1121f14a72c\"",
+      "etag": "\"cc0ac473e69f83d86f3e52b7e109d41965596f6c574033e14daee92d388d1f6a\"",
       "body": [
         {
           "assets": [
@@ -118063,7 +118063,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"edb9d2d2d522b1b27918c49479a36993fc3129e32f08ce2750327d83d88737f2\"",
+      "etag": "\"4b8e980dd985bf873aecca225494973b1b5e52c30c8054b58df8b4310ddbecd2\"",
       "body": {
         "assets": [
           {
@@ -118374,7 +118374,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"9d9e53d3e0e15ff10c2e99d86c126d02a769e96d2522af436cbe881b120f0a02\"",
+      "etag": "\"d007de28c5e7d4bf15d16e3762d27bf3f6447940ea503c2e687d3b212dd7d5d5\"",
       "body": [
         {
           "assets": [
@@ -120957,7 +120957,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"ed42f0e42cf9d0650e2096a2bd61d38da465278d2651c12502cffe5cdb7b5f17\"",
+      "etag": "\"5700a9a21011e948422094c8e05524a3884a6aebfda02e72a37d4a6e2d22690b\"",
       "body": {
         "assets": [
           {
@@ -121292,7 +121292,7 @@
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"d53c20ce5ae08348e6ff6a3bea3f81be439c87cf6340caeaf106705c2d646ca2\"",
+      "etag": "\"ba6ba95b0d8afb2fa8b6946c1893b53cbe0ffcd518aa932af97cf9ce1e1d9aeb\"",
       "body": [
         {
           "assets": [
@@ -127529,7 +127529,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"ac612d1da9a8084bc9367277ef4747c7b9396b532f0775543ac1956f7732161c\"",
+      "etag": "\"db337768121f56f7053847d520144140b8fd8c1603c149556416acc2d7477931\"",
       "body": {
         "assets": [
           {
@@ -127852,7 +127852,7 @@
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"9b39b91e80d0366daff5f75492c781694548cb6030c1bffaa890837c5225bce1\"",
+      "etag": "\"1ba73376900367132647a5d837b704080421706ec7d871298497bcbd221ef0c3\"",
       "body": [
         {
           "assets": [
@@ -133425,7 +133425,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"e7782ea07472435e1eed7e62fba963a1876add14d1fbdcda1acc0af700198d2d\"",
+      "etag": "\"32f6a537a95e209205332bdd8cd066ea1e18580ca202609394dc25cc5e245cce\"",
       "body": {
         "assets": [
           {
@@ -133736,7 +133736,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"1e0d9ebafdd203707661ec3ea29505f74b7b72b1fab613f30faa7b7e2f5ab5a3\"",
+      "etag": "\"435725bbc7c18d4a9b9c4d1d0fae46fe637134ddc4425ba84e934407b45d226a\"",
       "body": [
         {
           "assets": [
@@ -138449,7 +138449,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"566c277e7ab8b63f1f529b4017c46bda8541f2a282e71e7951495542ed0e5d7c\"",
+      "etag": "\"7f0f1599e4f4cf992efd1bd8691e7cbf02d548f9205dda204924b7085e9e9755\"",
       "body": {
         "assets": [
           {
@@ -138760,7 +138760,7 @@
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"13c59837c5d41fb460671f3043d1cf104a30567641a9dc0b1d34a99376b466e0\"",
+      "etag": "\"af12afd9cc605c21afb20b9ae673bd7571bafb1062ea34bc23d507f197eed2bb\"",
       "body": [
         {
           "assets": [
@@ -141501,7 +141501,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"42d30541ac60d5659e0c011a6eeb966fc39b28442fd4f84fda07fa1f1d74c839\"",
+      "etag": "\"252d5aa23f51febb7e376bcab3a7fc24618edb3b0545475ebfa7112304b746f2\"",
       "body": {
         "assets": [
           {
@@ -141812,8 +141812,220 @@
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"551b29b60b30e3fab9412169cdfb8650c57da2d6559023a17ff7fa3b193a343f\"",
+      "etag": "\"1e22832d773e167c8eee92d76bb87e352e9862772b20672c0c3df163285ac538\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/NIGHTLY.json",
+              "digest": "sha256:fedc06bb834bcc74150dbbd8f4e8167663619981671738aea3341b646bf336b4",
+              "name": "NIGHTLY.json",
+              "size": 12658
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/SHA256SUMS.txt",
+              "digest": "sha256:95e113cb6ec4691cc4c9aedd87b6ed2897660e31517e12534bceb96439e0f6f4",
+              "name": "SHA256SUMS.txt",
+              "size": 5071
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.AppImage",
+              "digest": "sha256:dca5e9cea6e02b93e504b88e89f4de8c594b51c0bcc988d3ce45f7605134c292",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.AppImage",
+              "size": 204237320
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.AppImage.asc",
+              "digest": "sha256:e753e89d8c0d09cc3a29a83a2d468e6216017d0cf218b8eaa6b2de8ec6b54264",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:a767565a035a238aba27751beee657196510ba3675d1795875d548749034c7f2",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.AppImage.zsync",
+              "size": 349385
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:c757e76733c8d39d9e26ef51b62cade866fb44ee3188e2f0a329f3a371ee2b11",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.deb",
+              "digest": "sha256:274cc9e4a90949347a191095749514513b380b9bd9b813251ee7f0f4e734cf54",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.deb",
+              "size": 227092432
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.deb.asc",
+              "digest": "sha256:f21c370acaa83bf87cf8ff4cf4505db4ba67855290a925524a009070816b69c0",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.flatpak",
+              "digest": "sha256:0416e179b6cbfaf1f9a8366efca1357ba41609155a1fcc8d2b196bcbfcdec6bb",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.flatpak",
+              "size": 139630864
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.flatpak.asc",
+              "digest": "sha256:e62a5e50334963cd87cab52b0729e657a61f711013c121da0ec9fe7852d76b61",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:7d25ab85fb24ac44a061e4da3673daa5863b7f5dd1d8bc71e9b8b185a3a17882",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.oci.sig",
+              "digest": "sha256:2dbf92a37f04a5b778da519283fef992347265cf8dfa93bfc584100255cda8f7",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.oci.sig",
+              "size": 383
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:0fa81bc8b978265d968522125ec9b4dc99920e8975a100e07596ec82b43ac6f7",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.pkg.tar.zst",
+              "size": 157105974
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:1f244118b13bb7260c5ce28a665450bbc8d35ef9ac0aa0aab1d240c4b8b7948c",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.rpm",
+              "digest": "sha256:2f404b45788c7b83bc05db13f48fdc027243fdbd730a9dd9af2f959e889950cf",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.rpm",
+              "size": 224688684
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.rpm.asc",
+              "digest": "sha256:557fc21e037eeae82b80f65897fce4f6dfbf736c6f83435405e720380bf75013",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64-nightly.tar.gz",
+              "digest": "sha256:e6262b4f17f4f5a98eaece772e59d672b47752eef284274a150bfe3c70cba4bd",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64-nightly.tar.gz",
+              "size": 155202165
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64-nightly.tar.gz.asc",
+              "digest": "sha256:1715f602cb1da3cd52cad011e7fb55e38c0c7a0eb53850e16cfe667b0e1a289e",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64-nightly.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.AppImage",
+              "digest": "sha256:50c6a8370b1f2dd483aa3c569ccde5f80c5fd3a3f20f3984dd48d808fbec9952",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.AppImage",
+              "size": 214759928
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.AppImage.asc",
+              "digest": "sha256:a49c7f1faa0ebe880716187cb745c8ad0c2a121e0acf19f131791bea89ddb9e7",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:abc6f5d54ee71ea00ce48bc30ad88655b555da6235c08cd46587701085eae9b3",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.AppImage.zsync",
+              "size": 367366
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:a4118f45e8595ff2a8551f6498440050711501dfbd6ce8129305bd86a01bb665",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.deb",
+              "digest": "sha256:2290cf9e4b80b2e95a34fa5d7f34910a650331c1bfafdf0e5f4b2623d8949862",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.deb",
+              "size": 234861798
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.deb.asc",
+              "digest": "sha256:8edbb63e5a7a16209fd0bf0e1fcda92e7f71c68166aa379b973d8c886c38e04e",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.flatpak",
+              "digest": "sha256:0fb76e4de4bc738b4dc19392de0bb5fd75c45e2fc5935c528891adbe0321ab59",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.flatpak",
+              "size": 153042504
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.flatpak.asc",
+              "digest": "sha256:5c23d55eb16df90b5f0b7e19074afde73a5d4599bee30463becb90ddef6e9d3b",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:a44f135ee62cdbba27659b0d4bf2833f726df6aebdf9058aa75faa534c6da7dd",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.oci.sig",
+              "digest": "sha256:1595bfb84032f7838ddf3a1d001395c98e831ae45ac90b07201f096a42ae1667",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.oci.sig",
+              "size": 389
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:500445324d548a888a2336907753b72b882d8d35fda82a1e60e91cc43e057f93",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.pkg.tar.zst",
+              "size": 164307773
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:2bb4894e17b09c976c96585049b710578a51793239e08f6cf1e624d8f215d0c7",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.rpm",
+              "digest": "sha256:0c573204fe2f53ae2369d3801ac69127fec9b5bf16ecf017ddd0e93c600fefae",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.rpm",
+              "size": 233148695
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.rpm.asc",
+              "digest": "sha256:b65b93cbece1c6a970ab9995de0550f7c70d0b55bfaa2edf4280892c9a4cdeb7",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-macos-aarch64-nightly.zip",
+              "digest": "sha256:130d518c9ec45676f374d32181106c23abb1e04d4c0adfbcefc2f4b29e75ef00",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-macos-aarch64-nightly.zip",
+              "size": 143543001
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd/vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-windows-x86_64-nightly.zip",
+              "digest": "sha256:01422ae9c69a69d4a8ccffca26dc6a3aadf8f8a631bb9c6a512b6c6230691c93",
+              "name": "vectorcraft-0.25.1-nightly.20261201.46594001454.1.g84335645dabd-windows-x86_64-nightly.zip",
+              "size": 154291297
+            }
+          ],
+          "draft": false,
+          "name": "vectorcraft Nightly v0.25.1-nightly.20261201.46594001454.1.g84335645dabd",
+          "prerelease": true,
+          "tag_name": "v0.25.1-nightly.20261201.46594001454.1.g84335645dabd"
+        },
         {
           "assets": [
             {
@@ -147313,7 +147525,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"21c5892e553293b2d37dda0c38284057caeacfe02c1187fd3bed96dc745f11e5\"",
+      "etag": "\"5370f4a4beb0b5a58e63700bef074accec9a651764a6785b027bce051c90d897\"",
       "body": {
         "assets": [
           {
@@ -147624,7 +147836,7 @@
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"37bbb1d8ef9b0825667b8436192caba57a36e48100a32b2ad39a3d2453c42262\"",
+      "etag": "\"775651c0fdd9ea6f705d994ad36c6da134c8494d23c986689c3f43923da258d3\"",
       "body": [
         {
           "assets": [
