@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1796184229,
+      "checked_at": 1796187904,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1796184229,
+      "checked_at": 1796187905,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,7 +2350,7 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1796184231,
+      "checked_at": 1796187906,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -6713,7 +6713,7 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1796184232,
+      "checked_at": 1796187907,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -11202,7 +11202,7 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1796184233,
+      "checked_at": 1796187909,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -16379,7 +16379,7 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1796184234,
+      "checked_at": 1796187910,
       "latest_tag": "v0.26.0",
       "releases": [
         {
@@ -22048,7 +22048,7 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1796184235,
+      "checked_at": 1796187911,
       "latest_tag": "v0.19.0",
       "releases": [
         {
@@ -26729,7 +26729,7 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1796184236,
+      "checked_at": 1796187912,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -31386,7 +31386,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1796184237,
+      "checked_at": 1796187913,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -35755,7 +35755,7 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1796184239,
+      "checked_at": 1796187914,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -40564,7 +40564,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1796184239,
+      "checked_at": 1796187915,
       "latest_tag": "v0.4.1",
       "releases": [
         {
@@ -42637,7 +42637,7 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1796184241,
+      "checked_at": 1796187916,
       "latest_tag": "v0.23.1",
       "releases": [
         {
@@ -48664,7 +48664,7 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1796184242,
+      "checked_at": 1796187918,
       "latest_tag": "v0.23.1",
       "releases": [
         {
@@ -53771,7 +53771,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1796184243,
+      "checked_at": 1796187919,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -58018,7 +58018,7 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1796184244,
+      "checked_at": 1796187920,
       "latest_tag": "v0.6.1",
       "releases": [
         {
@@ -60293,7 +60293,7 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1796184245,
+      "checked_at": 1796187921,
       "latest_tag": "v0.25.1",
       "releases": [
         {
@@ -65584,7 +65584,7 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1796184246,
+      "checked_at": 1796187922,
       "latest_tag": "v0.19.1",
       "releases": [
         {
@@ -69979,7 +69979,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"f8a90699d94dff24faa490513db8239c6502a3d13b24e8d57ebe73efcd3761fb\"",
+      "etag": "\"69e409cf4e0736a02733099cb21872d7749bb119e930aced8a44aba1461a125b\"",
       "body": {
         "assets": [
           {
@@ -70296,7 +70296,7 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"1d4bd50c70b93dbe6c2959e425b32426408a9ed05e163dd7ff221c17bc34c21b\"",
+      "etag": "\"24b1658e81db53460934e35a8d041e1cc23bf7b34cdfb09270d32de56bd82808\"",
       "body": [
         {
           "assets": [
@@ -72237,7 +72237,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"af657a6f4d4db98cc8a1bef657542207465ca43251f4b9de510cddc1dddb93b8\"",
+      "etag": "\"de4e704534aa1106200f89cf099949fff0f0600c98489d01d1040aec9e37e51d\"",
       "body": {
         "assets": [
           {
@@ -72518,7 +72518,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"19872ba1996790af075b8b61e1c3c0bc8fb0e032079e36f8defd37c521b70945\"",
+      "etag": "\"81e099de66d72b680d649f478f993541445af6b78709672d3f172ae2a244730d\"",
       "body": [
         {
           "assets": [
@@ -73601,7 +73601,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"847304a187c0aeee75951a9f354fc831013d8bf945bf71e447346fa93bca57af\"",
+      "etag": "\"1d96a5ddbd90f328c648d801eac9cace1f6dccbe994bfc0027e20c583c11d3c3\"",
       "body": {
         "assets": [
           {
@@ -73912,7 +73912,7 @@
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"ada0be670816042d176ca37053de91711f397d306d0ab28c96ab5538995dd38a\"",
+      "etag": "\"80223019ba783ebc63dc894f33eb2906036fb92216417743c14b6b12a80f5073\"",
       "body": [
         {
           "assets": [
@@ -79253,7 +79253,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"7bce7851d3e1a8711c4ca6d66d02c31e67248fe6b2387fff2aa6326bf2c415c4\"",
+      "etag": "\"89f691cc22099692f9967b5973217c53280ffd0b46a7e1f5824ad833d2cc4ad5\"",
       "body": {
         "assets": [
           {
@@ -79564,7 +79564,7 @@
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"66aa2ae96abee5099491521fcfbb3762055170a79ab20ee76505fefc7f67cd6e\"",
+      "etag": "\"b33857ae8e0bbb9cc51b60dc81fcc154365e91168f924f4ad471299d3a9008d4\"",
       "body": [
         {
           "assets": [
@@ -84731,7 +84731,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"38a10bbef33d17d63eed44588ebcac2b83bd63dcbbd91de89df98045dd8975a7\"",
+      "etag": "\"3c669950b37a748052acfefc6174cd76608d45f8279ab6088cf9efb23811fac1\"",
       "body": {
         "assets": [
           {
@@ -85042,7 +85042,7 @@
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"0f757792c35d3da40112b0d53d1bcdd56dcb7a0acbff4be94eadc726d33216b4\"",
+      "etag": "\"d8dfef33ec50fb9e10d2a609cdbc2f10838e70093904fcce6d6619ba3d25856b\"",
       "body": [
         {
           "assets": [
@@ -90941,7 +90941,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"060497875fdbc0df254e83f2dd580cdff04fc4a3ad12c3c66ba974203703d3a0\"",
+      "etag": "\"5539efcf1acb7caffaab33c856721d1eaeb0033808e89c647ae4207047d000ae\"",
       "body": {
         "assets": [
           {
@@ -91252,7 +91252,7 @@
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"0f01821dda6d5aee77ceb1a17602bef45c698646c3cddb8ecb1feda07651df7e\"",
+      "etag": "\"7e7944ebbc32f538225d50fb60d0356968968c9bba232ef9f64835f8c2917308\"",
       "body": [
         {
           "assets": [
@@ -97387,7 +97387,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"28311932a52247e4ab9e194a2b11c4b3ed57ac5f9dc1e4a9420abefd73f49baa\"",
+      "etag": "\"8318733d6717a24e8d23b6254ca51f5d340cf51d14ad40ba8af613e5e9e7a6f1\"",
       "body": {
         "assets": [
           {
@@ -97722,7 +97722,7 @@
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"af7119ebffdf6ce5db8c5ddd2a8663751b56477521d076083609c21d35bc2f2d\"",
+      "etag": "\"ffbb351e88e8b519ad7c5382992337fda25bdf46c894ec82d7bcc64083c953d6\"",
       "body": [
         {
           "assets": [
@@ -102913,7 +102913,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"ff577879422d7112ff55befc07a9a513dddaf74c03e2b9f513d4a4106e50c795\"",
+      "etag": "\"e47d9cf67d7f73b35f410275840831b54258c7d985af15fc134e83ee5fd82acf\"",
       "body": {
         "assets": [
           {
@@ -103224,7 +103224,7 @@
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"b86aedd957759acb0ad05662d262c0861b37bd45093ba0c7ed6dae2936bbe257\"",
+      "etag": "\"beb373045f14eaad542f608586350138ae9e9ba476d41a55bc3873d955a92694\"",
       "body": [
         {
           "assets": [
@@ -108347,7 +108347,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"205d1dad2b49afdc4631a7a47fab5a3fcac17a388c5f3a0c8ca37cb56b68bb42\"",
+      "etag": "\"40df036b7b85138f8b7519baa821f37dc141097dd7d374439d3c5277fddcb5f1\"",
       "body": {
         "assets": [
           {
@@ -108658,7 +108658,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"6af064511e5648b874e9b0f24de5c6b8b1fab183bc1ab23517d8049dcf51764a\"",
+      "etag": "\"22237a85f19e7d8cd02204a429c397f681f199291ee26c1e37b8d9a8b119cffa\"",
       "body": [
         {
           "assets": [
@@ -113369,7 +113369,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"1aa6ffcde9a3b117ee99b7ab9edb38c08519707a9fb521b76faf062ada82d782\"",
+      "etag": "\"34486d13a645be3fe00ea512f3a71486de47a458086c5de183fb55436da56ce2\"",
       "body": {
         "assets": [
           {
@@ -113680,7 +113680,7 @@
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"a98add130ba9a3d6521c70c7d16b5a9d8816b11d6fc33e305f3dd899543557aa\"",
+      "etag": "\"62102fc7f6c6aaf3834e5cd1f7d7331cd01300ab22d6dc7a6689e94ca0b998d0\"",
       "body": [
         {
           "assets": [
@@ -118699,7 +118699,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"45d61a43496da5b28d3b88a6672a03ccb405c81a5a4a8fb386f6cb446b250998\"",
+      "etag": "\"62088f849220a7a07892448d8dca3a79c7387939730b68a8e8c66a72ef9d1fb5\"",
       "body": {
         "assets": [
           {
@@ -119010,7 +119010,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"f09e6e6a17745c45c693587d5b245843b0dc71565c376bccebb04bc9e4258dbc\"",
+      "etag": "\"5bec33062246079ac9c9923aff4443c9df193d2a708330c09c60dacd89e2d353\"",
       "body": [
         {
           "assets": [
@@ -121593,7 +121593,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"3f35f06474bff9a0e4a97a11152255f86d0a914c18ac650e92ecc1e5bf134873\"",
+      "etag": "\"1d63af3c41987597948533a8761934604a6a7818fbb7a6d61ab1c15c05096262\"",
       "body": {
         "assets": [
           {
@@ -121928,7 +121928,7 @@
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"981755ab52c386513a5fbca4f5cdbb721fb90efad00dc04915a92de6e5babb53\"",
+      "etag": "\"08f959667afa735b28bbe52681b21507e3431336f3440555c0c423bba448cc68\"",
       "body": [
         {
           "assets": [
@@ -128165,7 +128165,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"90d918f235c3f93bf9f419e67a426bfb405bc99d0b5d8c1179bd6b96d71bde11\"",
+      "etag": "\"527c48b644b842b8517825088b6038bf6be13a0ae56b0e7915f2fc9b5b49915a\"",
       "body": {
         "assets": [
           {
@@ -128488,7 +128488,7 @@
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"d7372440ad3ce26ab27b0ff2efd57a0dc8c53ff45d418883e1f332c8ebeef46f\"",
+      "etag": "\"9f771043baaafdc5468c66deaec628cc2a83edb863be6791a9c866c18957c824\"",
       "body": [
         {
           "assets": [
@@ -134273,7 +134273,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"7c9ea9c792175c72d30a994477e743a2dae7cc3a31049d89022cbdcef3660fa5\"",
+      "etag": "\"6d5c6eaba5542f2b29f21098971d52d54c4217ae32edc4b3490768e6a88d2aef\"",
       "body": {
         "assets": [
           {
@@ -134584,7 +134584,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"e20232795e43080b8d04aa03c3006f6f0a80612447d517c769160cdccb5b0cd2\"",
+      "etag": "\"6d120163e1a1d75ff122d23dd8848f64bf8c8cbc21059cd2c30d4e099f0c434d\"",
       "body": [
         {
           "assets": [
@@ -139297,7 +139297,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"b818d42089960a887f4d6f5e5dd85824886f62bcb5a3dce7776f525d2be3ded4\"",
+      "etag": "\"cfce2aaf64ba7a717503ac1127633982ab9c9fba12c47b012fe3b7c63b1148cb\"",
       "body": {
         "assets": [
           {
@@ -139608,7 +139608,7 @@
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"a3082381b698f7705fd7a140438357aa827a9d56771fad1afd98d32004fa3f27\"",
+      "etag": "\"6e96a728e0dd15bd2a3e8ded1a0570a9a3cc8c6d6ff51fea5c3f1ebbadae4dab\"",
       "body": [
         {
           "assets": [
@@ -142349,7 +142349,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"666d5564ef9afd03d64f91bc4a321a48f2bea836da7a08c9e40fa279e218a9fc\"",
+      "etag": "\"cc67662fa66a164e929dd8d66a0f4cdc10d4efe4beebcc35a3f8ab3642c0a26e\"",
       "body": {
         "assets": [
           {
@@ -142660,7 +142660,7 @@
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"70a6d6d0c52de70eb71f141d2f6869dd646b6e2d1ce23600f01c03b406f0f943\"",
+      "etag": "\"cfba0287f09c428449dc6d40852ca74ec709d05d9bfc5871dc9fd4f7c0f8429c\"",
       "body": [
         {
           "assets": [
@@ -148373,7 +148373,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"0f495bcb8777f4b142ff70395c1492a8817698555a783b2b4c2d4e65bb66d0e6\"",
+      "etag": "\"eab2a37f6a744578ed71333e6a5ecbf294466f8047379709ad581da7bc4a42d7\"",
       "body": {
         "assets": [
           {
@@ -148684,7 +148684,7 @@
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"399b63de4b731ff42047984cfb7772685971ee35bfa38cc45a65aea85265383b\"",
+      "etag": "\"a77af56ce9a301548d5a2612fc54b6f00229b067276d7510c5c377267cf29ed9\"",
       "body": [
         {
           "assets": [
