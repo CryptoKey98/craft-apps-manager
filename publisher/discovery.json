@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1796207933,
+      "checked_at": 1796210366,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1796207934,
+      "checked_at": 1796210366,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,7 +2350,7 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1796207935,
+      "checked_at": 1796210368,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -6713,7 +6713,7 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1796207937,
+      "checked_at": 1796210369,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -11202,7 +11202,7 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1796207938,
+      "checked_at": 1796210370,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -16379,7 +16379,7 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1796207940,
+      "checked_at": 1796210372,
       "latest_tag": "v0.26.0",
       "releases": [
         {
@@ -22048,7 +22048,7 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1796207941,
+      "checked_at": 1796210373,
       "latest_tag": "v0.19.0",
       "releases": [
         {
@@ -26729,7 +26729,7 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1796207943,
+      "checked_at": 1796210374,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -31386,7 +31386,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1796207944,
+      "checked_at": 1796210375,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -35755,7 +35755,7 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1796207945,
+      "checked_at": 1796210376,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -40564,7 +40564,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1796207946,
+      "checked_at": 1796210377,
       "latest_tag": "v0.4.1",
       "releases": [
         {
@@ -42637,9 +42637,341 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1796207947,
-      "latest_tag": "v0.23.1",
+      "checked_at": 1796210378,
+      "latest_tag": "v0.23.2",
       "releases": [
+        {
+          "tag_name": "v0.23.2",
+          "name": "PdfCraft v0.23.2",
+          "draft": false,
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "pdfcraft-0.23.2-freebsd-aarch64.tar.gz",
+              "size": 159418104,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-freebsd-aarch64.tar.gz",
+              "digest": "sha256:b2404f99ef75c58f83ee25bfa47d76bc14fa3d90468d1d1dee6628268dfe16a7"
+            },
+            {
+              "name": "pdfcraft-0.23.2-freebsd-x86_64.tar.gz",
+              "size": 168646473,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-freebsd-x86_64.tar.gz",
+              "digest": "sha256:bccb473a0d3cdd652056137c0229c3327342df2d97a74e801b5b1127e921ae7e"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.AppImage",
+              "size": 144837128,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage",
+              "digest": "sha256:65cd30ba0e635cbeffb3a212e2012aa53e76d6a35bc71bbddd7dfc134a45d1e6"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.asc",
+              "digest": "sha256:7ded2c48e395e97b530f903b66507795ae39aa499687754c4874a6fdbe5444ec"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.zsync",
+              "size": 247775,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:9dcaa4c8e652a7897bceb4c02171092e13822371533f41a1d5f1f361f4f80de9"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:5eb35519a1c0908fa8494cda067fececd2e8d114ac5a9302ec942995dbabd840"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.deb",
+              "size": 159680126,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.deb",
+              "digest": "sha256:c517611dc792d00a3def4e4947e02758b741494972a1722a4e49d4520d1d66fc"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.deb.asc",
+              "digest": "sha256:5d21b2ba1f82b7ae49cc6a52ac965c4cd13c3d71bce0b0e3416c3a586ce782dc"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.flatpak",
+              "size": 104508776,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.flatpak",
+              "digest": "sha256:88d4e8b44480738f242aeeaecc47e0235159599704b7d346697bba7171cf3906"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.flatpak.asc",
+              "digest": "sha256:02b1fe89a3c26994608a7812b7e6297955014f95327bbb3d9b763fcc28898356"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:14a206350022690128837422807e646c4289e5864b8a3d37c864b04a132fb274"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.oci.sig",
+              "size": 383,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.oci.sig",
+              "digest": "sha256:4124b672a9f59dcc6896f9897b0e67ae61c66764f94166b4a186df513fe04c26"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst",
+              "size": 113771197,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:5675658c34607ffe2638478a6457bb85692b2fc7bf815a02f96e2dc2afb94bcf"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:ea62fec9e762da8217cabfdf87dc5911162324d4867182f07da46d9908799924"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.rpm",
+              "size": 158455785,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.rpm",
+              "digest": "sha256:616f7cdf49efb65de44e93a1cf3d0d2d1de09d89995fbaf5da76b46a7c34515d"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.rpm.asc",
+              "digest": "sha256:4bf065f09e5ef47728886c5b77644bf6216af21e471284f34fae830c20d250da"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.tar.gz",
+              "size": 155478704,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.tar.gz",
+              "digest": "sha256:77a7de0e073891b60b47f114aca292762fcd98e78b4cdb4eb06fa742284ef5f3"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-aarch64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:a20d7318ec76d91e1dd1572662bf30389c14e60f178457df128188bfbad9c378"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-riscv64.deb",
+              "size": 162349356,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.deb",
+              "digest": "sha256:0fe3fdfde1d953fea6cf8af630682e7d7a556cacff722ebb84fbd6a7ad6ba4c6"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-riscv64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.deb.asc",
+              "digest": "sha256:f1d6889ce8eea1a0296b28fef1738a3808af2378f48970c8e5dcdd9a42184538"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-riscv64.rpm",
+              "size": 161763918,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.rpm",
+              "digest": "sha256:7f29e3212c1ba17a8082fbc9828d54c6450772557dcf4d20c128f8349d80b406"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-riscv64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.rpm.asc",
+              "digest": "sha256:54ae607048037c42a29cc3338aec7c6941a0dcc9890c673bec269ca79cee1deb"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-riscv64.tar.gz",
+              "size": 160206684,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.tar.gz",
+              "digest": "sha256:0d6cdb0f9d10452dcef2d7ef6322589bc3fe4e816d1ecb721fe7e9dbfd625686"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-riscv64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:a5351561baf9c3f1f5744835709bfa3f08c24919d80ef546665e3652ffc009d1"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.AppImage",
+              "size": 151304696,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage",
+              "digest": "sha256:8d92fda7d2f6d0c61cb753f025454197a5f4b6d0fe90fa6ce887fd2a0a7a5459"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage.asc",
+              "digest": "sha256:2dcdab45014f8268dcbf7d8cb43f86c86ea2577fe0a8e1ec3b36fbb011f9c6b2"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.AppImage.zsync",
+              "size": 258826,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:51c652e7e4efa9251110669ed94ad8bc1aaa1b4be2cc894b0b715e1ea32c85f4"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:aab7749a42097c89062db978d82df5041dfb438f731c97076de71bd3e5672223"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.deb",
+              "size": 164427498,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.deb",
+              "digest": "sha256:a3bb94c645d0fa77fc948dacf21199bdd3fd9812f0d506268a97507635e344f8"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.deb.asc",
+              "digest": "sha256:bc50e1fd7d31e5f1e58af66301d095b29356382b3ea40a90e849c6c55db41fd5"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.flatpak",
+              "size": 112415416,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.flatpak",
+              "digest": "sha256:ca9def9327b0ea24760aec2af06dab297b278bc245cad43026eb4b2a476a6475"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.flatpak.asc",
+              "digest": "sha256:88a578fc5babcbfdb06958862b1cad67214f6433f592a0805aa595549a2410ab"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:96e4b258c63560d655a9493fd0a631d655504555ff15dc40459b91694c6c1e72"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.oci.sig",
+              "size": 377,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.oci.sig",
+              "digest": "sha256:2b10dc43475aaa876b61587506a2334c31bfd4758aeedcba7aa7955666a58c22"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.pkg.tar.zst",
+              "size": 117841450,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:35c6894c9231c74b60a124ef5e88faff36b89b2a1355cb62bbeff8104f881706"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:cbeb40e2452dd632638bead173aa01a6947e0e1bf4aafdcaa8ce82aef5f55ddb"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.rpm",
+              "size": 163540182,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.rpm",
+              "digest": "sha256:611db62e7d96ebac579042dbe99f8649eacab15f7784daa26710d28b1fb6d325"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.rpm.asc",
+              "digest": "sha256:3b3853b34502babebdf0164fd809f279a8a2e56b7c4e80fdecdcb58df19badfd"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.tar.gz",
+              "size": 162220055,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.tar.gz",
+              "digest": "sha256:82285d45bd9ca450ac4531328d45bb25f1a6063ce9a8ef3e80ca76578ea4857e"
+            },
+            {
+              "name": "pdfcraft-0.23.2-linux-x86_64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:c44451ac1cdc2aea790108cc048ff6c07247a40cbf18271ea77cf8686ee91b9e"
+            },
+            {
+              "name": "pdfcraft-0.23.2-macos-universal.dmg",
+              "size": 207670216,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-macos-universal.dmg",
+              "digest": "sha256:26aefff5acf556411ba715586a4e299290466a6e45c9950c98b2806b977ac564"
+            },
+            {
+              "name": "pdfcraft-0.23.2-windows-arm64-portable.zip",
+              "size": 157487363,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-arm64-portable.zip",
+              "digest": "sha256:2f9ee816657e644263559555e1b60e68d211f1792ff44b9733aadda7d9430162"
+            },
+            {
+              "name": "pdfcraft-0.23.2-windows-arm64.msi",
+              "size": 121577472,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-arm64.msi",
+              "digest": "sha256:dca09a0b0ca78c82acdc255d02cc3bace404f39f4f006c96829cb8b174e5b37e"
+            },
+            {
+              "name": "pdfcraft-0.23.2-windows-x64-portable.zip",
+              "size": 165738879,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64-portable.zip",
+              "digest": "sha256:8ff837be2c27953da6e22eea943915e491352eb0c7e70440850d88712ab17f4d"
+            },
+            {
+              "name": "pdfcraft-0.23.2-windows-x64.msi",
+              "size": 129761280,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64.msi",
+              "digest": "sha256:3cef8bbf778e67c9f923d23ab8d63ca394c1fc2314bdb51a83d9248154b62512"
+            },
+            {
+              "name": "pdfcraft-cli-0.23.2-linux-aarch64.tar.gz",
+              "size": 49236408,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-linux-aarch64.tar.gz",
+              "digest": "sha256:ded1d375cf279804524f76d2f1b5f5efd9303d5829231a01e54e5e57517d6ed6"
+            },
+            {
+              "name": "pdfcraft-cli-0.23.2-linux-aarch64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:c6a9457f60c4812e7a76ce8bea732d58167a59a4e8bd267a6b977704ecf51aff"
+            },
+            {
+              "name": "pdfcraft-cli-0.23.2-linux-x86_64.tar.gz",
+              "size": 51436314,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-linux-x86_64.tar.gz",
+              "digest": "sha256:39a39bffa0509b3579639c6588024a7bc3b5e749d7701a41ec41ddcc95b7e4d1"
+            },
+            {
+              "name": "pdfcraft-cli-0.23.2-linux-x86_64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:f10ae55314ecc0ccdebd28ebe7273dd4a21a6ac41c27af7b9f39caea171cfae3"
+            },
+            {
+              "name": "pdfcraft-cli-0.23.2-macos-universal.zip",
+              "size": 103536584,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-macos-universal.zip",
+              "digest": "sha256:f071830bfe1db6511787296131abba08a6ba450a1871da2c10fe7b6377141bf4"
+            },
+            {
+              "name": "pdfcraft-web-0.23.2.zip",
+              "size": 49477450,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-web-0.23.2.zip",
+              "digest": "sha256:b5e754838b000e4ad1633cfe9f73b268a3a1dc905ffcfbfdbadd530c9358dedb"
+            },
+            {
+              "name": "release-signing-key.asc",
+              "size": 803,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 5463,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/SHA256SUMS.txt",
+              "digest": "sha256:a70673fb1a9c80f9c2bd1899a860d5d48027043359c7901f7d9e9d34943359ed"
+            },
+            {
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/SHA256SUMS.txt.asc",
+              "digest": "sha256:80214e12086c9c2d1ee6b8fbfb2497e65f46df23839134ec9628621afcefc478"
+            }
+          ]
+        },
         {
           "tag_name": "v0.23.1",
           "name": "PdfCraft v0.23.1",
@@ -48664,7 +48996,7 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1796207949,
+      "checked_at": 1796210380,
       "latest_tag": "v0.23.1",
       "releases": [
         {
@@ -53771,7 +54103,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1796207950,
+      "checked_at": 1796210381,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -58018,7 +58350,7 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1796207952,
+      "checked_at": 1796210382,
       "latest_tag": "v0.6.1",
       "releases": [
         {
@@ -60293,7 +60625,7 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1796207953,
+      "checked_at": 1796210383,
       "latest_tag": "v0.25.1",
       "releases": [
         {
@@ -65584,7 +65916,7 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1796207954,
+      "checked_at": 1796210384,
       "latest_tag": "v0.19.1",
       "releases": [
         {
@@ -69979,7 +70311,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"2b10ae75024c88fad494136b1f86cf425b8fd4caacfc4c2d9ab780b51cb6310e\"",
+      "etag": "\"b6d21ceab2c40c524e73960fa2a061f3b17b2f86c0a9f2cf62cb59a991d04b4b\"",
       "body": {
         "assets": [
           {
@@ -70296,7 +70628,7 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"03892850fed54a76b491e5db37c9c9ee8f7995ace54740fcfd9a0bae1a1b6342\"",
+      "etag": "\"20a43f5fef2ef1e3faefcc127e81a4030195accc908ce24403fbdf357938640a\"",
       "body": [
         {
           "assets": [
@@ -72237,7 +72569,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"972a0e353ab10d758b7c47b2e16c1108d48e72957862427dd64d04d2f6acc619\"",
+      "etag": "\"62b445b97a72c1335749964ff1db54d186830700d77f034ad01cb9b0af25f16b\"",
       "body": {
         "assets": [
           {
@@ -72518,7 +72850,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"8a77842c4c17b8fbb07a92bd02707a2d48f561eb9afca4d0a23c4cef8f35e929\"",
+      "etag": "\"2906e79a7b59da2962cb26cefcb86630fd0b3a2b9f063d0e28b688fe46e8dcd5\"",
       "body": [
         {
           "assets": [
@@ -73601,7 +73933,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"3dd4c72b2f9d61c4726a5f7bb0cf77087ee06015fd0a74d718d66e2ae0d46bc5\"",
+      "etag": "\"2de18a9a681c5efef5a9ee85de7a8d7db79356b6e8f5a38ff5111964a9275e57\"",
       "body": {
         "assets": [
           {
@@ -73912,7 +74244,7 @@
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"f71517b2f54b67cdbfe14c8587cd668b25f1ae75bf02d7c327665af93ba1d7a5\"",
+      "etag": "\"b1472d88ca3b29decf3149e6901517acc52d95297f237112e62798b4a99acb6a\"",
       "body": [
         {
           "assets": [
@@ -79253,7 +79585,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"bfd9334f8805f5ac4d7ebdfb16825cffc6301f11ef386ddd934af5043f8a6c03\"",
+      "etag": "\"5302579302ea26b483cc8783cb4ee66c7fed836b4b76674cf3f69053260ad0bb\"",
       "body": {
         "assets": [
           {
@@ -79564,7 +79896,7 @@
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"db261dce0cee1badfcf139d0cd8767489423807e5c56da74e1d7cc17dc91a897\"",
+      "etag": "\"eab4186f645db260090fb11a1f02a87e58caddef2c850905ea834a9d503c91f7\"",
       "body": [
         {
           "assets": [
@@ -84731,7 +85063,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"7dda0ce64dad98af82e0890499e798a74276890eca975c328c36dd506955c4b9\"",
+      "etag": "\"0a453e032ce59f38212a2ee7ae961490e213d2a14baa0e1e715b49dce3a3acd5\"",
       "body": {
         "assets": [
           {
@@ -85042,7 +85374,7 @@
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"2521ae48cf1402348accc60a20683ac9c6b8772a6bf4b3323d61408fa35dadf3\"",
+      "etag": "\"8c079990a077cee76514ee08e54d9981ab201d77ccbe4de315546f6261910917\"",
       "body": [
         {
           "assets": [
@@ -90941,7 +91273,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"0d4d5d9a066e5a58b1cc37d8be95044366d13b8012725181f1a9e19f4e78ef0b\"",
+      "etag": "\"5cf648eead0ef99c24a7cc400522636ae78d6a4c1b6ed183e12192026647d935\"",
       "body": {
         "assets": [
           {
@@ -91252,7 +91584,7 @@
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"c16ecdcf535fb666ec00202e7645670634c738d0d3167a0fd791e6e188ac3a7a\"",
+      "etag": "\"4e6cf2a2dde5b5bcecf6b58fdbb8d557bbc7662c1457b80517a67eb25898abff\"",
       "body": [
         {
           "assets": [
@@ -97387,7 +97719,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"fdc43cb5e53b41328ad1bfbca0ecff514d1962aadafc211958f27dd25d4372fe\"",
+      "etag": "\"ffe1c6966e5f4347e908d89486b87acb8da49eb82add2596c8a645b5d1062793\"",
       "body": {
         "assets": [
           {
@@ -97722,7 +98054,7 @@
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"53b72f72fdee0879a1af48d402857eb29f7696a2e056c889d758654a52760eee\"",
+      "etag": "\"715ab6c3f3c34dc9b22e75ca5d9d8bb19effe61d08cc19611da5080434b2a266\"",
       "body": [
         {
           "assets": [
@@ -102913,7 +103245,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"c7b4c7515283a3ae8a39ad136908572ad2accd30fe344c2e98fda27a41644d54\"",
+      "etag": "\"32a9c9829b8cdd593225a503023ef94a77388f5f05c99f0f2545aea0e86383b3\"",
       "body": {
         "assets": [
           {
@@ -103224,7 +103556,7 @@
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"2d3cee9d0c399789c70c847b2adf156fbdf070811454d81ce3e31250e587dcc5\"",
+      "etag": "\"6ba04b06003caf3761594ce1b1ac37f489d6c46f8e331bc9e819e8ed0119861a\"",
       "body": [
         {
           "assets": [
@@ -108347,7 +108679,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"5365037ad85b741608768ffa28a0f3b2577f31e5518373c22ac4c062e8c608ba\"",
+      "etag": "\"8cfe6b2db894f2f86b452daee03e7bf3d225334c7dacd19a280a67d18131a9ee\"",
       "body": {
         "assets": [
           {
@@ -108658,7 +108990,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"030f170f0e324afb1d892516de06854dae23251baaa505528ade926e2859541f\"",
+      "etag": "\"92dea530ef0e096654b9e4e1f34d945fe33f95aa5d6cebad89db7d1b913363d9\"",
       "body": [
         {
           "assets": [
@@ -113369,7 +113701,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"2b7d353e2cf48b700755bfaab2efdd935965d7fe127d17750f34140a5f5d1963\"",
+      "etag": "\"4935e3ae41e46bca81993e5fbffd1904d067beea3ba112b6fae20275351e3360\"",
       "body": {
         "assets": [
           {
@@ -113680,7 +114012,7 @@
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"98c301e62c070f41a519833d48182251d6d35ab79aac839725a62a0b34d3959d\"",
+      "etag": "\"55013d04bbb18dba49aee39ef4214581504a17fe732cecc9af922d6d947e32d8\"",
       "body": [
         {
           "assets": [
@@ -118699,7 +119031,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"ad2bc01e1994d4030b47a24748fa9b948200a33835b8a2ef76238bc0c6ad4c17\"",
+      "etag": "\"3d736471697a035164260193e75aa70faf40b8db6718509eacad4905aa5103fa\"",
       "body": {
         "assets": [
           {
@@ -119010,7 +119342,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"2b13f9cb89995b1e04c0e56a975d07c548b10987b018d2ec41f183ecbc16079d\"",
+      "etag": "\"854b90781c3501c7bd9393947bdcf7f99f94fd87be8d1495aae740212434ae4d\"",
       "body": [
         {
           "assets": [
@@ -121593,343 +121925,675 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"33f8b46348ca3340dc75c585e9bf2d439a60ac7b497332774e3b712771d03ab4\"",
+      "etag": "\"566d1515ae7556470ad9b37cce589d6080b271a327dff6690a5a4db4c94d73f5\"",
       "body": {
         "assets": [
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-freebsd-aarch64.tar.gz",
-            "digest": "sha256:b6aa9f00a44a208c77bc84a3f791d550eac1aaadf531041c09cd591fb53eb388",
-            "name": "pdfcraft-0.23.1-freebsd-aarch64.tar.gz",
-            "size": 159386016
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-freebsd-aarch64.tar.gz",
+            "digest": "sha256:b2404f99ef75c58f83ee25bfa47d76bc14fa3d90468d1d1dee6628268dfe16a7",
+            "name": "pdfcraft-0.23.2-freebsd-aarch64.tar.gz",
+            "size": 159418104
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-freebsd-x86_64.tar.gz",
-            "digest": "sha256:96065448460498b110fdf127e81af3548e488693f757e57c9a5877c161ca7820",
-            "name": "pdfcraft-0.23.1-freebsd-x86_64.tar.gz",
-            "size": 168678072
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-freebsd-x86_64.tar.gz",
+            "digest": "sha256:bccb473a0d3cdd652056137c0229c3327342df2d97a74e801b5b1127e921ae7e",
+            "name": "pdfcraft-0.23.2-freebsd-x86_64.tar.gz",
+            "size": 168646473
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.AppImage",
-            "digest": "sha256:a3c579907ce0fae247d1073c2256e8874b1115d131ff5bb15c9c8f48e9866777",
-            "name": "pdfcraft-0.23.1-linux-aarch64.AppImage",
-            "size": 144820744
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage",
+            "digest": "sha256:65cd30ba0e635cbeffb3a212e2012aa53e76d6a35bc71bbddd7dfc134a45d1e6",
+            "name": "pdfcraft-0.23.2-linux-aarch64.AppImage",
+            "size": 144837128
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.AppImage.asc",
-            "digest": "sha256:71a3cdb0b3c4fca2feeb4a5f86ba016674b54200c8acbffee26e79962a3797fc",
-            "name": "pdfcraft-0.23.1-linux-aarch64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.asc",
+            "digest": "sha256:7ded2c48e395e97b530f903b66507795ae39aa499687754c4874a6fdbe5444ec",
+            "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.AppImage.zsync",
-            "digest": "sha256:439743d3bb9f31d48e86aadc7730aa7025c376734229190aa3c69f7e9a56dbbd",
-            "name": "pdfcraft-0.23.1-linux-aarch64.AppImage.zsync",
-            "size": 247747
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.zsync",
+            "digest": "sha256:9dcaa4c8e652a7897bceb4c02171092e13822371533f41a1d5f1f361f4f80de9",
+            "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.zsync",
+            "size": 247775
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.AppImage.zsync.asc",
-            "digest": "sha256:0ca45213668a0a4b184f872a7dfab1035608bde890466a202e69bf60284484c4",
-            "name": "pdfcraft-0.23.1-linux-aarch64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.zsync.asc",
+            "digest": "sha256:5eb35519a1c0908fa8494cda067fececd2e8d114ac5a9302ec942995dbabd840",
+            "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.deb",
-            "digest": "sha256:860ac4b9ab4130a949972b0ce185d8105947e5e5f310bf9c3892abeadf56e0df",
-            "name": "pdfcraft-0.23.1-linux-aarch64.deb",
-            "size": 159685548
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.deb",
+            "digest": "sha256:c517611dc792d00a3def4e4947e02758b741494972a1722a4e49d4520d1d66fc",
+            "name": "pdfcraft-0.23.2-linux-aarch64.deb",
+            "size": 159680126
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.deb.asc",
-            "digest": "sha256:54cde23e1c20a189227aab8385beae0afe06c6f6bac00de80905f9d73753ecca",
-            "name": "pdfcraft-0.23.1-linux-aarch64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.deb.asc",
+            "digest": "sha256:5d21b2ba1f82b7ae49cc6a52ac965c4cd13c3d71bce0b0e3416c3a586ce782dc",
+            "name": "pdfcraft-0.23.2-linux-aarch64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.flatpak",
-            "digest": "sha256:daed2a883b2a0d34109e2656b6e46cea1f88f0c76d0c54ccf63d208e6691be04",
-            "name": "pdfcraft-0.23.1-linux-aarch64.flatpak",
-            "size": 104498848
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.flatpak",
+            "digest": "sha256:88d4e8b44480738f242aeeaecc47e0235159599704b7d346697bba7171cf3906",
+            "name": "pdfcraft-0.23.2-linux-aarch64.flatpak",
+            "size": 104508776
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.flatpak.asc",
-            "digest": "sha256:7174ab68776985d5304d1c460a50901b9a7a5c26007bfc08641cf94bcae4b706",
-            "name": "pdfcraft-0.23.1-linux-aarch64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.flatpak.asc",
+            "digest": "sha256:02b1fe89a3c26994608a7812b7e6297955014f95327bbb3d9b763fcc28898356",
+            "name": "pdfcraft-0.23.2-linux-aarch64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.oci-manifest.json",
-            "digest": "sha256:2e0e48153ebb74af89b15139584d51b141dc2d05f0579a9f54e271c23e49b44b",
-            "name": "pdfcraft-0.23.1-linux-aarch64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.oci-manifest.json",
+            "digest": "sha256:14a206350022690128837422807e646c4289e5864b8a3d37c864b04a132fb274",
+            "name": "pdfcraft-0.23.2-linux-aarch64.oci-manifest.json",
             "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.oci.sig",
-            "digest": "sha256:3a5f3d34367997c717adb0a96da378520f5a4f5becb32e548b5bb6a59eaa3ae9",
-            "name": "pdfcraft-0.23.1-linux-aarch64.oci.sig",
-            "size": 385
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.oci.sig",
+            "digest": "sha256:4124b672a9f59dcc6896f9897b0e67ae61c66764f94166b4a186df513fe04c26",
+            "name": "pdfcraft-0.23.2-linux-aarch64.oci.sig",
+            "size": 383
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.pkg.tar.zst",
-            "digest": "sha256:7772c4728dc9e1d86267149e6a5a934ba80e89cdfc570ddd99a966ac14003d6c",
-            "name": "pdfcraft-0.23.1-linux-aarch64.pkg.tar.zst",
-            "size": 113734412
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst",
+            "digest": "sha256:5675658c34607ffe2638478a6457bb85692b2fc7bf815a02f96e2dc2afb94bcf",
+            "name": "pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst",
+            "size": 113771197
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.pkg.tar.zst.sig",
-            "digest": "sha256:6e0c04c66a1f2de2129d64a2e344ca3ede90c5fb99515adcd74afe03dffd5e8c",
-            "name": "pdfcraft-0.23.1-linux-aarch64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst.sig",
+            "digest": "sha256:ea62fec9e762da8217cabfdf87dc5911162324d4867182f07da46d9908799924",
+            "name": "pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.rpm",
-            "digest": "sha256:d8af7ecce7b597aa0a9b75842af974af8ea07e712fb625796699d5ab3cb9fe6c",
-            "name": "pdfcraft-0.23.1-linux-aarch64.rpm",
-            "size": 158446572
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.rpm",
+            "digest": "sha256:616f7cdf49efb65de44e93a1cf3d0d2d1de09d89995fbaf5da76b46a7c34515d",
+            "name": "pdfcraft-0.23.2-linux-aarch64.rpm",
+            "size": 158455785
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.rpm.asc",
-            "digest": "sha256:259c728efbda0c668ff40b6db02deb5311a767c2922a763245ed50132b7ed84b",
-            "name": "pdfcraft-0.23.1-linux-aarch64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.rpm.asc",
+            "digest": "sha256:4bf065f09e5ef47728886c5b77644bf6216af21e471284f34fae830c20d250da",
+            "name": "pdfcraft-0.23.2-linux-aarch64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.tar.gz",
-            "digest": "sha256:04c6105954c2d86f9a0190cfcdc2fa54abaa650b3752969257af7aa148d650a2",
-            "name": "pdfcraft-0.23.1-linux-aarch64.tar.gz",
-            "size": 155472182
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.tar.gz",
+            "digest": "sha256:77a7de0e073891b60b47f114aca292762fcd98e78b4cdb4eb06fa742284ef5f3",
+            "name": "pdfcraft-0.23.2-linux-aarch64.tar.gz",
+            "size": 155478704
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.tar.gz.asc",
-            "digest": "sha256:24878ba8cea6deaa7a4d63b54f724dd64f0ac2d25a13814de6686a335b7be052",
-            "name": "pdfcraft-0.23.1-linux-aarch64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.tar.gz.asc",
+            "digest": "sha256:a20d7318ec76d91e1dd1572662bf30389c14e60f178457df128188bfbad9c378",
+            "name": "pdfcraft-0.23.2-linux-aarch64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-riscv64.deb",
-            "digest": "sha256:3a3c665718cd669d81b16716f81cf8bee8a0c540a8b88aa79ee293b18ff85244",
-            "name": "pdfcraft-0.23.1-linux-riscv64.deb",
-            "size": 162274716
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.deb",
+            "digest": "sha256:0fe3fdfde1d953fea6cf8af630682e7d7a556cacff722ebb84fbd6a7ad6ba4c6",
+            "name": "pdfcraft-0.23.2-linux-riscv64.deb",
+            "size": 162349356
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-riscv64.deb.asc",
-            "digest": "sha256:0de8c1fe858478834106739f92e41a0db2594772a824d6c71bfe5b23f15eb44e",
-            "name": "pdfcraft-0.23.1-linux-riscv64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.deb.asc",
+            "digest": "sha256:f1d6889ce8eea1a0296b28fef1738a3808af2378f48970c8e5dcdd9a42184538",
+            "name": "pdfcraft-0.23.2-linux-riscv64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-riscv64.rpm",
-            "digest": "sha256:519f638343903f8eb59350e1c8c199dff061a3eb4e41d4e604aad840a61da75c",
-            "name": "pdfcraft-0.23.1-linux-riscv64.rpm",
-            "size": 161676186
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.rpm",
+            "digest": "sha256:7f29e3212c1ba17a8082fbc9828d54c6450772557dcf4d20c128f8349d80b406",
+            "name": "pdfcraft-0.23.2-linux-riscv64.rpm",
+            "size": 161763918
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-riscv64.rpm.asc",
-            "digest": "sha256:ab6d2c0ccf3297b802b16bb1eb29298e2c32012eee4966390089c39e2817c5ca",
-            "name": "pdfcraft-0.23.1-linux-riscv64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.rpm.asc",
+            "digest": "sha256:54ae607048037c42a29cc3338aec7c6941a0dcc9890c673bec269ca79cee1deb",
+            "name": "pdfcraft-0.23.2-linux-riscv64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-riscv64.tar.gz",
-            "digest": "sha256:cf05a1b8b75ede4594beda7e421bb3d55cf346dd99d9f7d54113456f9fab734f",
-            "name": "pdfcraft-0.23.1-linux-riscv64.tar.gz",
-            "size": 160145989
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.tar.gz",
+            "digest": "sha256:0d6cdb0f9d10452dcef2d7ef6322589bc3fe4e816d1ecb721fe7e9dbfd625686",
+            "name": "pdfcraft-0.23.2-linux-riscv64.tar.gz",
+            "size": 160206684
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-riscv64.tar.gz.asc",
-            "digest": "sha256:ad413bc118b485a9e24ccc750061d18d98100cb2aeb8f4899cb6b7c5e822afd1",
-            "name": "pdfcraft-0.23.1-linux-riscv64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.tar.gz.asc",
+            "digest": "sha256:a5351561baf9c3f1f5744835709bfa3f08c24919d80ef546665e3652ffc009d1",
+            "name": "pdfcraft-0.23.2-linux-riscv64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.AppImage",
-            "digest": "sha256:381dbb3e499b137d08707fa57aa62c95ef8ef53ca286a4a408cb07a0c09de233",
-            "name": "pdfcraft-0.23.1-linux-x86_64.AppImage",
-            "size": 151243256
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage",
+            "digest": "sha256:8d92fda7d2f6d0c61cb753f025454197a5f4b6d0fe90fa6ce887fd2a0a7a5459",
+            "name": "pdfcraft-0.23.2-linux-x86_64.AppImage",
+            "size": 151304696
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.AppImage.asc",
-            "digest": "sha256:0e480c927349f19ade6a9bb7dea9567e94bf31a21979da02eb64d0df2533fe2b",
-            "name": "pdfcraft-0.23.1-linux-x86_64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage.asc",
+            "digest": "sha256:2dcdab45014f8268dcbf7d8cb43f86c86ea2577fe0a8e1ec3b36fbb011f9c6b2",
+            "name": "pdfcraft-0.23.2-linux-x86_64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.AppImage.zsync",
-            "digest": "sha256:9e60c6d382f205654cb30c9fb19a81c4ed3c20ae275b95a9aa949173c15e8eec",
-            "name": "pdfcraft-0.23.1-linux-x86_64.AppImage.zsync",
-            "size": 258721
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage.zsync",
+            "digest": "sha256:51c652e7e4efa9251110669ed94ad8bc1aaa1b4be2cc894b0b715e1ea32c85f4",
+            "name": "pdfcraft-0.23.2-linux-x86_64.AppImage.zsync",
+            "size": 258826
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.AppImage.zsync.asc",
-            "digest": "sha256:6a939b6c17b1c4d5338053f48360e1aee076e996f20be1d4f37e21d682085995",
-            "name": "pdfcraft-0.23.1-linux-x86_64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage.zsync.asc",
+            "digest": "sha256:aab7749a42097c89062db978d82df5041dfb438f731c97076de71bd3e5672223",
+            "name": "pdfcraft-0.23.2-linux-x86_64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.deb",
-            "digest": "sha256:3244bccf699ed7aef32fb80af7e4b5d6731fe54e5822a5d5bef8d416367a7223",
-            "name": "pdfcraft-0.23.1-linux-x86_64.deb",
-            "size": 164338384
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.deb",
+            "digest": "sha256:a3bb94c645d0fa77fc948dacf21199bdd3fd9812f0d506268a97507635e344f8",
+            "name": "pdfcraft-0.23.2-linux-x86_64.deb",
+            "size": 164427498
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.deb.asc",
-            "digest": "sha256:841e933460e3bb5e3787bae18897b371e66a953fd9dfb5839a1709c8b41dea0b",
-            "name": "pdfcraft-0.23.1-linux-x86_64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.deb.asc",
+            "digest": "sha256:bc50e1fd7d31e5f1e58af66301d095b29356382b3ea40a90e849c6c55db41fd5",
+            "name": "pdfcraft-0.23.2-linux-x86_64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.flatpak",
-            "digest": "sha256:50ac6d194cb15f503071b418a93296c9dbfc9f0cc0dcae630530e9d547da4681",
-            "name": "pdfcraft-0.23.1-linux-x86_64.flatpak",
-            "size": 112002704
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.flatpak",
+            "digest": "sha256:ca9def9327b0ea24760aec2af06dab297b278bc245cad43026eb4b2a476a6475",
+            "name": "pdfcraft-0.23.2-linux-x86_64.flatpak",
+            "size": 112415416
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.flatpak.asc",
-            "digest": "sha256:96e7bfd81406ebea5d766bf9a7ca06fae838a7312928ced40377cae8c0c9932f",
-            "name": "pdfcraft-0.23.1-linux-x86_64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.flatpak.asc",
+            "digest": "sha256:88a578fc5babcbfdb06958862b1cad67214f6433f592a0805aa595549a2410ab",
+            "name": "pdfcraft-0.23.2-linux-x86_64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.oci-manifest.json",
-            "digest": "sha256:218a9ac1e4bf39a225d792036d4ccb2ad05af7f09aca5942a6c79f6408b09e61",
-            "name": "pdfcraft-0.23.1-linux-x86_64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.oci-manifest.json",
+            "digest": "sha256:96e4b258c63560d655a9493fd0a631d655504555ff15dc40459b91694c6c1e72",
+            "name": "pdfcraft-0.23.2-linux-x86_64.oci-manifest.json",
             "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.oci.sig",
-            "digest": "sha256:c8ba5a10dd442d95c6caa37a0ce14362cab1cd7ae11abf12f5060d3ad2815c7e",
-            "name": "pdfcraft-0.23.1-linux-x86_64.oci.sig",
-            "size": 387
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.oci.sig",
+            "digest": "sha256:2b10dc43475aaa876b61587506a2334c31bfd4758aeedcba7aa7955666a58c22",
+            "name": "pdfcraft-0.23.2-linux-x86_64.oci.sig",
+            "size": 377
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.pkg.tar.zst",
-            "digest": "sha256:b119ffd515790d58463dd64130f58b495749eaa4fe053bf1cccdc4c44202c1f5",
-            "name": "pdfcraft-0.23.1-linux-x86_64.pkg.tar.zst",
-            "size": 117745373
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.pkg.tar.zst",
+            "digest": "sha256:35c6894c9231c74b60a124ef5e88faff36b89b2a1355cb62bbeff8104f881706",
+            "name": "pdfcraft-0.23.2-linux-x86_64.pkg.tar.zst",
+            "size": 117841450
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.pkg.tar.zst.sig",
-            "digest": "sha256:3b6adf6409f69b7dfce5b75498a80fbea78954d4a7551063bf27c10765921b4d",
-            "name": "pdfcraft-0.23.1-linux-x86_64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.pkg.tar.zst.sig",
+            "digest": "sha256:cbeb40e2452dd632638bead173aa01a6947e0e1bf4aafdcaa8ce82aef5f55ddb",
+            "name": "pdfcraft-0.23.2-linux-x86_64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.rpm",
-            "digest": "sha256:75455391991a761dfc984b99005cb1e66f6280bf3aea7299e2081d0232d126e8",
-            "name": "pdfcraft-0.23.1-linux-x86_64.rpm",
-            "size": 163456483
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.rpm",
+            "digest": "sha256:611db62e7d96ebac579042dbe99f8649eacab15f7784daa26710d28b1fb6d325",
+            "name": "pdfcraft-0.23.2-linux-x86_64.rpm",
+            "size": 163540182
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.rpm.asc",
-            "digest": "sha256:01490e0150fd317edc0b36fe27c0b22d2f6eda5b5b75d4f9ead7aaf47e04645f",
-            "name": "pdfcraft-0.23.1-linux-x86_64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.rpm.asc",
+            "digest": "sha256:3b3853b34502babebdf0164fd809f279a8a2e56b7c4e80fdecdcb58df19badfd",
+            "name": "pdfcraft-0.23.2-linux-x86_64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.tar.gz",
-            "digest": "sha256:cba2b9f42538ed808bd07e3a4f526d7ebbd73a3f695b0b5d49232eefc8cd9435",
-            "name": "pdfcraft-0.23.1-linux-x86_64.tar.gz",
-            "size": 162140059
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.tar.gz",
+            "digest": "sha256:82285d45bd9ca450ac4531328d45bb25f1a6063ce9a8ef3e80ca76578ea4857e",
+            "name": "pdfcraft-0.23.2-linux-x86_64.tar.gz",
+            "size": 162220055
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.tar.gz.asc",
-            "digest": "sha256:6fc7eaf8d57003dae8009c519e6f728e31d742f54414a28129c5b20aaa03d583",
-            "name": "pdfcraft-0.23.1-linux-x86_64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.tar.gz.asc",
+            "digest": "sha256:c44451ac1cdc2aea790108cc048ff6c07247a40cbf18271ea77cf8686ee91b9e",
+            "name": "pdfcraft-0.23.2-linux-x86_64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-macos-universal.dmg",
-            "digest": "sha256:291fea632b2f1acecc9e8830ad6807a47a014f626c78aed5f06d99cbfad60fe1",
-            "name": "pdfcraft-0.23.1-macos-universal.dmg",
-            "size": 207498982
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-macos-universal.dmg",
+            "digest": "sha256:26aefff5acf556411ba715586a4e299290466a6e45c9950c98b2806b977ac564",
+            "name": "pdfcraft-0.23.2-macos-universal.dmg",
+            "size": 207670216
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-windows-arm64-portable.zip",
-            "digest": "sha256:fa1c652d0eaeac9877af37c9d49776e4ffd140bce341b2f985475fd38e6380c7",
-            "name": "pdfcraft-0.23.1-windows-arm64-portable.zip",
-            "size": 157398396
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-arm64-portable.zip",
+            "digest": "sha256:2f9ee816657e644263559555e1b60e68d211f1792ff44b9733aadda7d9430162",
+            "name": "pdfcraft-0.23.2-windows-arm64-portable.zip",
+            "size": 157487363
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-windows-arm64.msi",
-            "digest": "sha256:3f2e146456143bbc453d05025f10cdc3794e46202222c82c0bf2f79aee0feca9",
-            "name": "pdfcraft-0.23.1-windows-arm64.msi",
-            "size": 121520128
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-arm64.msi",
+            "digest": "sha256:dca09a0b0ca78c82acdc255d02cc3bace404f39f4f006c96829cb8b174e5b37e",
+            "name": "pdfcraft-0.23.2-windows-arm64.msi",
+            "size": 121577472
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-windows-x64-portable.zip",
-            "digest": "sha256:a812c4e8726d915a1cbc333533d294036281160137b6bdb63fefbbee9ce5c080",
-            "name": "pdfcraft-0.23.1-windows-x64-portable.zip",
-            "size": 165646561
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64-portable.zip",
+            "digest": "sha256:8ff837be2c27953da6e22eea943915e491352eb0c7e70440850d88712ab17f4d",
+            "name": "pdfcraft-0.23.2-windows-x64-portable.zip",
+            "size": 165738879
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-windows-x64.msi",
-            "digest": "sha256:fbc2216ed64053ccf48f088c58d1bd3b2408b218314064630eabafe8df33a5af",
-            "name": "pdfcraft-0.23.1-windows-x64.msi",
-            "size": 129679360
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64.msi",
+            "digest": "sha256:3cef8bbf778e67c9f923d23ab8d63ca394c1fc2314bdb51a83d9248154b62512",
+            "name": "pdfcraft-0.23.2-windows-x64.msi",
+            "size": 129761280
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-cli-0.23.1-linux-aarch64.tar.gz",
-            "digest": "sha256:31acb42c864898067d6b6f3b1733ba97d7933e517bcc248a5be7e9aa9f106dbd",
-            "name": "pdfcraft-cli-0.23.1-linux-aarch64.tar.gz",
-            "size": 49250673
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-linux-aarch64.tar.gz",
+            "digest": "sha256:ded1d375cf279804524f76d2f1b5f5efd9303d5829231a01e54e5e57517d6ed6",
+            "name": "pdfcraft-cli-0.23.2-linux-aarch64.tar.gz",
+            "size": 49236408
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-cli-0.23.1-linux-aarch64.tar.gz.asc",
-            "digest": "sha256:3b7d0fa2a92d3b2243571ba2934ab5f2e87bb552ad0d3718f5d76ac9c517f30d",
-            "name": "pdfcraft-cli-0.23.1-linux-aarch64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-linux-aarch64.tar.gz.asc",
+            "digest": "sha256:c6a9457f60c4812e7a76ce8bea732d58167a59a4e8bd267a6b977704ecf51aff",
+            "name": "pdfcraft-cli-0.23.2-linux-aarch64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-cli-0.23.1-linux-x86_64.tar.gz",
-            "digest": "sha256:3e64fea393c1cc9023ac330a723ee5b2a8a416544b362326b47fb17bd3ed4ba6",
-            "name": "pdfcraft-cli-0.23.1-linux-x86_64.tar.gz",
-            "size": 51423137
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-linux-x86_64.tar.gz",
+            "digest": "sha256:39a39bffa0509b3579639c6588024a7bc3b5e749d7701a41ec41ddcc95b7e4d1",
+            "name": "pdfcraft-cli-0.23.2-linux-x86_64.tar.gz",
+            "size": 51436314
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-cli-0.23.1-linux-x86_64.tar.gz.asc",
-            "digest": "sha256:35e118859065f6beb1d38adeb2681d1c4992fc9f53031dcc845cf9eb9a96420b",
-            "name": "pdfcraft-cli-0.23.1-linux-x86_64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-linux-x86_64.tar.gz.asc",
+            "digest": "sha256:f10ae55314ecc0ccdebd28ebe7273dd4a21a6ac41c27af7b9f39caea171cfae3",
+            "name": "pdfcraft-cli-0.23.2-linux-x86_64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-cli-0.23.1-macos-universal.zip",
-            "digest": "sha256:f1901ffece315319002e7e90bfb3ceba514e6169b015d517f50a3dbb64806f3f",
-            "name": "pdfcraft-cli-0.23.1-macos-universal.zip",
-            "size": 103528926
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-macos-universal.zip",
+            "digest": "sha256:f071830bfe1db6511787296131abba08a6ba450a1871da2c10fe7b6377141bf4",
+            "name": "pdfcraft-cli-0.23.2-macos-universal.zip",
+            "size": 103536584
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-web-0.23.1.zip",
-            "digest": "sha256:8d21491560e09f699fe20f4925abd8c729e4162ce441e1fd14ace1e9c639afd3",
-            "name": "pdfcraft-web-0.23.1.zip",
-            "size": 49206799
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-web-0.23.2.zip",
+            "digest": "sha256:b5e754838b000e4ad1633cfe9f73b268a3a1dc905ffcfbfdbadd530c9358dedb",
+            "name": "pdfcraft-web-0.23.2.zip",
+            "size": 49477450
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/release-signing-key.asc",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/release-signing-key.asc",
             "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
             "name": "release-signing-key.asc",
             "size": 803
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/SHA256SUMS.txt",
-            "digest": "sha256:0561bc567b0e182490be939acc1f46220d3f50a27cfefd3fac998d933c0ce9f0",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/SHA256SUMS.txt",
+            "digest": "sha256:a70673fb1a9c80f9c2bd1899a860d5d48027043359c7901f7d9e9d34943359ed",
             "name": "SHA256SUMS.txt",
             "size": 5463
           },
           {
-            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/SHA256SUMS.txt.asc",
-            "digest": "sha256:352eeb1dfdc9245af4865431307890dc6ee567767e76f1363cfd5c19ba82b494",
+            "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/SHA256SUMS.txt.asc",
+            "digest": "sha256:80214e12086c9c2d1ee6b8fbfb2497e65f46df23839134ec9628621afcefc478",
             "name": "SHA256SUMS.txt.asc",
             "size": 228
           }
         ],
         "draft": false,
-        "name": "PdfCraft v0.23.1",
+        "name": "PdfCraft v0.23.2",
         "prerelease": false,
-        "tag_name": "v0.23.1"
+        "tag_name": "v0.23.2"
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"9f176a154b1af4c3d50964baf380878435058adc95cd40437d3567140d90b2cd\"",
+      "etag": "\"d9b9a001630491ca73e10641b7c07afd1bff6dd1472a2530575943c17be1f80a\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-freebsd-aarch64.tar.gz",
+              "digest": "sha256:b2404f99ef75c58f83ee25bfa47d76bc14fa3d90468d1d1dee6628268dfe16a7",
+              "name": "pdfcraft-0.23.2-freebsd-aarch64.tar.gz",
+              "size": 159418104
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-freebsd-x86_64.tar.gz",
+              "digest": "sha256:bccb473a0d3cdd652056137c0229c3327342df2d97a74e801b5b1127e921ae7e",
+              "name": "pdfcraft-0.23.2-freebsd-x86_64.tar.gz",
+              "size": 168646473
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage",
+              "digest": "sha256:65cd30ba0e635cbeffb3a212e2012aa53e76d6a35bc71bbddd7dfc134a45d1e6",
+              "name": "pdfcraft-0.23.2-linux-aarch64.AppImage",
+              "size": 144837128
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.asc",
+              "digest": "sha256:7ded2c48e395e97b530f903b66507795ae39aa499687754c4874a6fdbe5444ec",
+              "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:9dcaa4c8e652a7897bceb4c02171092e13822371533f41a1d5f1f361f4f80de9",
+              "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.zsync",
+              "size": 247775
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:5eb35519a1c0908fa8494cda067fececd2e8d114ac5a9302ec942995dbabd840",
+              "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.deb",
+              "digest": "sha256:c517611dc792d00a3def4e4947e02758b741494972a1722a4e49d4520d1d66fc",
+              "name": "pdfcraft-0.23.2-linux-aarch64.deb",
+              "size": 159680126
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.deb.asc",
+              "digest": "sha256:5d21b2ba1f82b7ae49cc6a52ac965c4cd13c3d71bce0b0e3416c3a586ce782dc",
+              "name": "pdfcraft-0.23.2-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.flatpak",
+              "digest": "sha256:88d4e8b44480738f242aeeaecc47e0235159599704b7d346697bba7171cf3906",
+              "name": "pdfcraft-0.23.2-linux-aarch64.flatpak",
+              "size": 104508776
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.flatpak.asc",
+              "digest": "sha256:02b1fe89a3c26994608a7812b7e6297955014f95327bbb3d9b763fcc28898356",
+              "name": "pdfcraft-0.23.2-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:14a206350022690128837422807e646c4289e5864b8a3d37c864b04a132fb274",
+              "name": "pdfcraft-0.23.2-linux-aarch64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.oci.sig",
+              "digest": "sha256:4124b672a9f59dcc6896f9897b0e67ae61c66764f94166b4a186df513fe04c26",
+              "name": "pdfcraft-0.23.2-linux-aarch64.oci.sig",
+              "size": 383
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:5675658c34607ffe2638478a6457bb85692b2fc7bf815a02f96e2dc2afb94bcf",
+              "name": "pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst",
+              "size": 113771197
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:ea62fec9e762da8217cabfdf87dc5911162324d4867182f07da46d9908799924",
+              "name": "pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.rpm",
+              "digest": "sha256:616f7cdf49efb65de44e93a1cf3d0d2d1de09d89995fbaf5da76b46a7c34515d",
+              "name": "pdfcraft-0.23.2-linux-aarch64.rpm",
+              "size": 158455785
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.rpm.asc",
+              "digest": "sha256:4bf065f09e5ef47728886c5b77644bf6216af21e471284f34fae830c20d250da",
+              "name": "pdfcraft-0.23.2-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.tar.gz",
+              "digest": "sha256:77a7de0e073891b60b47f114aca292762fcd98e78b4cdb4eb06fa742284ef5f3",
+              "name": "pdfcraft-0.23.2-linux-aarch64.tar.gz",
+              "size": 155478704
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:a20d7318ec76d91e1dd1572662bf30389c14e60f178457df128188bfbad9c378",
+              "name": "pdfcraft-0.23.2-linux-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.deb",
+              "digest": "sha256:0fe3fdfde1d953fea6cf8af630682e7d7a556cacff722ebb84fbd6a7ad6ba4c6",
+              "name": "pdfcraft-0.23.2-linux-riscv64.deb",
+              "size": 162349356
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.deb.asc",
+              "digest": "sha256:f1d6889ce8eea1a0296b28fef1738a3808af2378f48970c8e5dcdd9a42184538",
+              "name": "pdfcraft-0.23.2-linux-riscv64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.rpm",
+              "digest": "sha256:7f29e3212c1ba17a8082fbc9828d54c6450772557dcf4d20c128f8349d80b406",
+              "name": "pdfcraft-0.23.2-linux-riscv64.rpm",
+              "size": 161763918
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.rpm.asc",
+              "digest": "sha256:54ae607048037c42a29cc3338aec7c6941a0dcc9890c673bec269ca79cee1deb",
+              "name": "pdfcraft-0.23.2-linux-riscv64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.tar.gz",
+              "digest": "sha256:0d6cdb0f9d10452dcef2d7ef6322589bc3fe4e816d1ecb721fe7e9dbfd625686",
+              "name": "pdfcraft-0.23.2-linux-riscv64.tar.gz",
+              "size": 160206684
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:a5351561baf9c3f1f5744835709bfa3f08c24919d80ef546665e3652ffc009d1",
+              "name": "pdfcraft-0.23.2-linux-riscv64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage",
+              "digest": "sha256:8d92fda7d2f6d0c61cb753f025454197a5f4b6d0fe90fa6ce887fd2a0a7a5459",
+              "name": "pdfcraft-0.23.2-linux-x86_64.AppImage",
+              "size": 151304696
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage.asc",
+              "digest": "sha256:2dcdab45014f8268dcbf7d8cb43f86c86ea2577fe0a8e1ec3b36fbb011f9c6b2",
+              "name": "pdfcraft-0.23.2-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:51c652e7e4efa9251110669ed94ad8bc1aaa1b4be2cc894b0b715e1ea32c85f4",
+              "name": "pdfcraft-0.23.2-linux-x86_64.AppImage.zsync",
+              "size": 258826
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:aab7749a42097c89062db978d82df5041dfb438f731c97076de71bd3e5672223",
+              "name": "pdfcraft-0.23.2-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.deb",
+              "digest": "sha256:a3bb94c645d0fa77fc948dacf21199bdd3fd9812f0d506268a97507635e344f8",
+              "name": "pdfcraft-0.23.2-linux-x86_64.deb",
+              "size": 164427498
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.deb.asc",
+              "digest": "sha256:bc50e1fd7d31e5f1e58af66301d095b29356382b3ea40a90e849c6c55db41fd5",
+              "name": "pdfcraft-0.23.2-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.flatpak",
+              "digest": "sha256:ca9def9327b0ea24760aec2af06dab297b278bc245cad43026eb4b2a476a6475",
+              "name": "pdfcraft-0.23.2-linux-x86_64.flatpak",
+              "size": 112415416
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.flatpak.asc",
+              "digest": "sha256:88a578fc5babcbfdb06958862b1cad67214f6433f592a0805aa595549a2410ab",
+              "name": "pdfcraft-0.23.2-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:96e4b258c63560d655a9493fd0a631d655504555ff15dc40459b91694c6c1e72",
+              "name": "pdfcraft-0.23.2-linux-x86_64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.oci.sig",
+              "digest": "sha256:2b10dc43475aaa876b61587506a2334c31bfd4758aeedcba7aa7955666a58c22",
+              "name": "pdfcraft-0.23.2-linux-x86_64.oci.sig",
+              "size": 377
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:35c6894c9231c74b60a124ef5e88faff36b89b2a1355cb62bbeff8104f881706",
+              "name": "pdfcraft-0.23.2-linux-x86_64.pkg.tar.zst",
+              "size": 117841450
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:cbeb40e2452dd632638bead173aa01a6947e0e1bf4aafdcaa8ce82aef5f55ddb",
+              "name": "pdfcraft-0.23.2-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.rpm",
+              "digest": "sha256:611db62e7d96ebac579042dbe99f8649eacab15f7784daa26710d28b1fb6d325",
+              "name": "pdfcraft-0.23.2-linux-x86_64.rpm",
+              "size": 163540182
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.rpm.asc",
+              "digest": "sha256:3b3853b34502babebdf0164fd809f279a8a2e56b7c4e80fdecdcb58df19badfd",
+              "name": "pdfcraft-0.23.2-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.tar.gz",
+              "digest": "sha256:82285d45bd9ca450ac4531328d45bb25f1a6063ce9a8ef3e80ca76578ea4857e",
+              "name": "pdfcraft-0.23.2-linux-x86_64.tar.gz",
+              "size": 162220055
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:c44451ac1cdc2aea790108cc048ff6c07247a40cbf18271ea77cf8686ee91b9e",
+              "name": "pdfcraft-0.23.2-linux-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-macos-universal.dmg",
+              "digest": "sha256:26aefff5acf556411ba715586a4e299290466a6e45c9950c98b2806b977ac564",
+              "name": "pdfcraft-0.23.2-macos-universal.dmg",
+              "size": 207670216
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-arm64-portable.zip",
+              "digest": "sha256:2f9ee816657e644263559555e1b60e68d211f1792ff44b9733aadda7d9430162",
+              "name": "pdfcraft-0.23.2-windows-arm64-portable.zip",
+              "size": 157487363
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-arm64.msi",
+              "digest": "sha256:dca09a0b0ca78c82acdc255d02cc3bace404f39f4f006c96829cb8b174e5b37e",
+              "name": "pdfcraft-0.23.2-windows-arm64.msi",
+              "size": 121577472
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64-portable.zip",
+              "digest": "sha256:8ff837be2c27953da6e22eea943915e491352eb0c7e70440850d88712ab17f4d",
+              "name": "pdfcraft-0.23.2-windows-x64-portable.zip",
+              "size": 165738879
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64.msi",
+              "digest": "sha256:3cef8bbf778e67c9f923d23ab8d63ca394c1fc2314bdb51a83d9248154b62512",
+              "name": "pdfcraft-0.23.2-windows-x64.msi",
+              "size": 129761280
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-linux-aarch64.tar.gz",
+              "digest": "sha256:ded1d375cf279804524f76d2f1b5f5efd9303d5829231a01e54e5e57517d6ed6",
+              "name": "pdfcraft-cli-0.23.2-linux-aarch64.tar.gz",
+              "size": 49236408
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:c6a9457f60c4812e7a76ce8bea732d58167a59a4e8bd267a6b977704ecf51aff",
+              "name": "pdfcraft-cli-0.23.2-linux-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-linux-x86_64.tar.gz",
+              "digest": "sha256:39a39bffa0509b3579639c6588024a7bc3b5e749d7701a41ec41ddcc95b7e4d1",
+              "name": "pdfcraft-cli-0.23.2-linux-x86_64.tar.gz",
+              "size": 51436314
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:f10ae55314ecc0ccdebd28ebe7273dd4a21a6ac41c27af7b9f39caea171cfae3",
+              "name": "pdfcraft-cli-0.23.2-linux-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-macos-universal.zip",
+              "digest": "sha256:f071830bfe1db6511787296131abba08a6ba450a1871da2c10fe7b6377141bf4",
+              "name": "pdfcraft-cli-0.23.2-macos-universal.zip",
+              "size": 103536584
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-web-0.23.2.zip",
+              "digest": "sha256:b5e754838b000e4ad1633cfe9f73b268a3a1dc905ffcfbfdbadd530c9358dedb",
+              "name": "pdfcraft-web-0.23.2.zip",
+              "size": 49477450
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
+              "name": "release-signing-key.asc",
+              "size": 803
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/SHA256SUMS.txt",
+              "digest": "sha256:a70673fb1a9c80f9c2bd1899a860d5d48027043359c7901f7d9e9d34943359ed",
+              "name": "SHA256SUMS.txt",
+              "size": 5463
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/SHA256SUMS.txt.asc",
+              "digest": "sha256:80214e12086c9c2d1ee6b8fbfb2497e65f46df23839134ec9628621afcefc478",
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228
+            }
+          ],
+          "draft": false,
+          "name": "PdfCraft v0.23.2",
+          "prerelease": false,
+          "tag_name": "v0.23.2"
+        },
         {
           "assets": [
             {
@@ -128165,7 +128829,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"1a78684d164f1b264dd714fc57acb67783f691249a0487cecd465ef8089b05a3\"",
+      "etag": "\"87d1ea8aa090ca00617216689d9b5bfe19df69c6b3e93e72ba070113fe2150f0\"",
       "body": {
         "assets": [
           {
@@ -128488,7 +129152,7 @@
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"ebd4ac58004908c6f41266ccf260ae28198dfceeddb3ccbfd00086f3fb858014\"",
+      "etag": "\"ff325d8ad44e9a3f598841eb09e411063e30055dfd477058f4d27e7373a17869\"",
       "body": [
         {
           "assets": [
@@ -134273,7 +134937,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"22e1f820b567d6031d5bd81c2fa8b5e77e07669ab0a36b223eb12f676eda3b39\"",
+      "etag": "\"f506c4ff5d050bc859b96cd7c30a34985a2c20537bc49a58582c19ebc14a581e\"",
       "body": {
         "assets": [
           {
@@ -134584,7 +135248,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"d8aa980d5202266c56aad0e899c03f187eb68b8db5aa50951c28c5be2e565f62\"",
+      "etag": "\"3f6f3c2ae967ae386f74ff720ac4d4bda2c2d2ea91be27d7c1e32ad7977ef0e1\"",
       "body": [
         {
           "assets": [
@@ -139297,7 +139961,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"3b5e0a8eb4e5994c434907a7d9387b320707e69a7866d41a1f58455b7f140a47\"",
+      "etag": "\"543dbcb470d753a53bf8e859f867d784673561eb23a8b6330dac5a15b3fbe5db\"",
       "body": {
         "assets": [
           {
@@ -139608,7 +140272,7 @@
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"a42912162df3a88869b75a6cd42c8c47ad21729bb4d828bc7a52209f849914d3\"",
+      "etag": "\"289b8398dfad0de802ce94cab5566cb29db9f31da5c13e686e3baf736a1d0ea4\"",
       "body": [
         {
           "assets": [
@@ -142349,7 +143013,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"63c4a6e724c8392828d3195b3d85af78a4e19285f3b2d46e7e1f1fce841accd8\"",
+      "etag": "\"b233bdd5b973a26d4ebc512158ec399d1382021e93c6ced6ef985d0c381372f9\"",
       "body": {
         "assets": [
           {
@@ -142660,7 +143324,7 @@
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"001c4b24e1b6856dd26dd72efaccc799da538917129f6d9968f725642bcea653\"",
+      "etag": "\"663e57d279ffaf80b8e99ec6427656bd5a93ebeb13b9aeed1017155add87db34\"",
       "body": [
         {
           "assets": [
@@ -148373,7 +149037,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"fd12b31ff6d17a9cb6f1729be2dcad34cd44f789d2e5452e0bd72462885a148a\"",
+      "etag": "\"7e0fda1e7b695238a8354ed3f763f54ee88970b166f774ec40ce13ae7e895e33\"",
       "body": {
         "assets": [
           {
@@ -148684,7 +149348,7 @@
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"86825006d103b7909d1571222ebd5c4bf592da3190e346dbc30e02ae3eab3c8c\"",
+      "etag": "\"04467ab9a2e538d92526c02e1757cf1c7279eb68d99115f538f269a230205ef9\"",
       "body": [
         {
           "assets": [
