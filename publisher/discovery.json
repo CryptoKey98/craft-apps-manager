@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1796282659,
+      "checked_at": 1796284503,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1796282659,
+      "checked_at": 1796284504,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,7 +2350,7 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1796282661,
+      "checked_at": 1796284505,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -6713,7 +6713,7 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1796282662,
+      "checked_at": 1796284506,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -11202,7 +11202,7 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1796282663,
+      "checked_at": 1796284507,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -16379,7 +16379,7 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1796282664,
+      "checked_at": 1796284508,
       "latest_tag": "v0.26.0",
       "releases": [
         {
@@ -22048,7 +22048,7 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1796282665,
+      "checked_at": 1796284510,
       "latest_tag": "v0.19.0",
       "releases": [
         {
@@ -26729,7 +26729,7 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1796282666,
+      "checked_at": 1796284511,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -31386,7 +31386,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1796282667,
+      "checked_at": 1796284512,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -35755,7 +35755,7 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1796282668,
+      "checked_at": 1796284514,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -40564,7 +40564,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1796282670,
+      "checked_at": 1796284514,
       "latest_tag": "v0.4.1",
       "releases": [
         {
@@ -42637,7 +42637,7 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1796282672,
+      "checked_at": 1796284516,
       "latest_tag": "v0.23.2",
       "releases": [
         {
@@ -48996,7 +48996,7 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1796282673,
+      "checked_at": 1796284517,
       "latest_tag": "v0.23.1",
       "releases": [
         {
@@ -54103,7 +54103,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1796282674,
+      "checked_at": 1796284518,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -58350,7 +58350,7 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1796282675,
+      "checked_at": 1796284519,
       "latest_tag": "v0.6.1",
       "releases": [
         {
@@ -60625,9 +60625,311 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1796282676,
-      "latest_tag": "v0.25.1",
+      "checked_at": 1796284520,
+      "latest_tag": "v0.25.2",
       "releases": [
+        {
+          "tag_name": "v0.25.2",
+          "name": "VectorCraft v0.25.2",
+          "draft": false,
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "release-signing-key.asc",
+              "size": 803,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 5062,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/SHA256SUMS.txt",
+              "digest": "sha256:16fe1ed8470a820f4dc2a4766eb926617f36c1fb5d15f02fe455b29c41bb175e"
+            },
+            {
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/SHA256SUMS.txt.asc",
+              "digest": "sha256:aaac0c14a19f7207ac59e355cb9b4f77c5c0da9119ea7706a9b21a15f2e68b6a"
+            },
+            {
+              "name": "vectorcraft-0.25.2-freebsd-x86_64.tar.gz",
+              "size": 241524838,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-freebsd-x86_64.tar.gz",
+              "digest": "sha256:bc2ae2387d909f5e4060540214e21e6b2d026348a706bdda671752631ae59b96"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.AppImage",
+              "size": 202295816,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.AppImage",
+              "digest": "sha256:92bdb02021787a9d75798feb818900d355e21a98afa08d36d32a9d5c519034c7"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.AppImage.asc",
+              "digest": "sha256:b122b776b0cc560c6775684bf4f08f68eed95288c33eace8a5f5c23e0d07e55b"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.AppImage.zsync",
+              "size": 345977,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:2cdce5954817070998ebf96a495cb382e394d3828489f39cda3a0b5fb2c5a99f"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:e1390f1ccf54b5d17ffc9c6521dffe4d976fb12159f82d3b49cd661f0e46b439"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.deb",
+              "size": 224804658,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.deb",
+              "digest": "sha256:82fa0c9215da4f4e564383383a73262af4724425d5d2a473ba29a627977d35f0"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.deb.asc",
+              "digest": "sha256:dd8a48c71389ac43ff454e62fccbe0e724df2d94aea0d3d6a81c8edef021df8a"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.flatpak",
+              "size": 138499832,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.flatpak",
+              "digest": "sha256:ca1ac23b8a99530ff6839e50be361609cb434eddfe9a276b277693abee3f17dd"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.flatpak.asc",
+              "digest": "sha256:3d8b477dde03cf318818bf3547389b479ad8bfba3bcf86eb23a76e71457d7e38"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:fdb45289a510d4dbb043e11afe07ccd640e98cd50887cc06c144cb1953f9e316"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.oci.sig",
+              "size": 387,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.oci.sig",
+              "digest": "sha256:6cceb135e8f57bd44778796a46c52a45acb1d801f384119ca0a51971eb218815"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.pkg.tar.zst",
+              "size": 155445763,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:16dbeb020907b2d45aa3c7b49b85f90fd820684905e951d0ca3f367f8e6bbb6f"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:7f9c2ef14134577842eb1715dd400d3d1928e2f78e42174aab8a6ac6468f416d"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.rpm",
+              "size": 222410978,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.rpm",
+              "digest": "sha256:d55bb6311eaa166148f7bf1c98c020adfe874a6b29174f6c984758336fd59dc1"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.rpm.asc",
+              "digest": "sha256:54fc83035bce85960ef8b476ca95417adba6f8069efdbf7694dced27c4b8ba6b"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.tar.gz",
+              "size": 217017999,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.tar.gz",
+              "digest": "sha256:2abdb2e96884b3a0ff21716a652544b95e2b14ef6dff8b6e726b475ac3fb3c2a"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-aarch64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:521e2824259c64798e903e3cb58c1aa39b9c1e0fd9a416efdbf402520e2be0a9"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-riscv64.deb",
+              "size": 229753000,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.deb",
+              "digest": "sha256:0e19687af21fddb69bd11a61c1ea35f2b42a4a20d2828b76d747092d3509e320"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-riscv64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.deb.asc",
+              "digest": "sha256:f99818327f42dd3d416bf0166a25af4eed5f14797e9370efb0e6f6d14bd25017"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-riscv64.rpm",
+              "size": 228569736,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.rpm",
+              "digest": "sha256:5a77d8bc465e4ef3b37242fb1124c17d82b6c41b64d47fd0b4691ffbfb2559a4"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-riscv64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.rpm.asc",
+              "digest": "sha256:f3a2ae57f3b630c7e5d24d5323ba9c7cc0baea2f431339a7f302d1e31d38804d"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-riscv64.tar.gz",
+              "size": 225694780,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.tar.gz",
+              "digest": "sha256:6a27818f97ad82ddd57d2d161071d4b87a410d8d448cb6d52debc1fa6425b0ae"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-riscv64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:f1afccbe4c6088292e56dd32a0e184dc38fae7c698ce0e1b85a1b677c0cb1152"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.AppImage",
+              "size": 212605432,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.AppImage",
+              "digest": "sha256:2a20e8d87f79cce96b26d1edef3e5eef44aafa5a687b5db42975dd4465dce539"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.AppImage.asc",
+              "digest": "sha256:331a2d0561128ced43458f2fbd6aa3c79f2b41bb8ab421c942f68b1e1f653a8f"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.AppImage.zsync",
+              "size": 363594,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:49e5e606f09724a72eec2a6098c1a9e2a9d74a6d9554d52a197f09ffe1f26370"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:4d627e7fd857b7a88c90080ffcaefda73bf44da48f840e36cc8f45507123c0f0"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.deb",
+              "size": 232353668,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.deb",
+              "digest": "sha256:07be8e6ffd83860344ceccbfe59eec3f1c5cb47cd98b1a7ede49ee8bf22d0f26"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.deb.asc",
+              "digest": "sha256:978a6c656f8435167e896a808bf9e240ee7c519719bab9ea3275d99a540833e3"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.flatpak",
+              "size": 151341752,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.flatpak",
+              "digest": "sha256:7b400219085bdbe42f8f73cb905c3161a32405150446e5181a953c13def093ca"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.flatpak.asc",
+              "digest": "sha256:45d9a2a4d6db213bb2ace5c750158779ead7ce04725566bcdd5c44242797d85a"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:8582f73d29eb6143d92907d280da90921396571ca360c51730d2468ff8d28b72"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.oci.sig",
+              "size": 386,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.oci.sig",
+              "digest": "sha256:d60bffafcb24a2a4eed866d6b168c812d80d22eee12cd5e6bc2fe6de84216a1d"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.pkg.tar.zst",
+              "size": 162555044,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:6f1d3d9ac2639dbfbba46fc7b814206543b46b1d88b1f0926d0ad2d5cbb2ddc6"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:409e1468f0ba480edaaa2dbfd1e7f4dad16c83575adbbab7c63413d256c3e269"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.rpm",
+              "size": 230644601,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.rpm",
+              "digest": "sha256:aeca19017df6b8770fef39bbd9ddd1a1fde1c9ebfd624d8156b5570ff9584a2e"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.rpm.asc",
+              "digest": "sha256:c2fdaa4123d428c8ee91134f5d5d7268d950e9b369c0e4aae06cf5cbdf16fd77"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.tar.gz",
+              "size": 228289563,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.tar.gz",
+              "digest": "sha256:41d607979bdbe012f8cd601ea23762123026a4db0ed4471aaee82d1146331037"
+            },
+            {
+              "name": "vectorcraft-0.25.2-linux-x86_64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:e823a535241ae44e9fa556fdbc64fe6701332fd8ee1aea587f900bba434c55f5"
+            },
+            {
+              "name": "vectorcraft-0.25.2-macos-universal.dmg",
+              "size": 295301754,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-macos-universal.dmg",
+              "digest": "sha256:b19f14d4a61b930f235dee7f519e73d0efd476a261183691e58afdff9e1f2221"
+            },
+            {
+              "name": "vectorcraft-0.25.2-windows-arm64-portable.zip",
+              "size": 225014172,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-arm64-portable.zip",
+              "digest": "sha256:70b702d205cae659e25ca017956ce9b45a2f404b34fb2a0370c98974c86e6ecb"
+            },
+            {
+              "name": "vectorcraft-0.25.2-windows-arm64.msi",
+              "size": 170135552,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-arm64.msi",
+              "digest": "sha256:f924767363ad58ab417250ee998ad18b9f5903ca0d3ead23c2cb6748926636a4"
+            },
+            {
+              "name": "vectorcraft-0.25.2-windows-x64-portable.zip",
+              "size": 240676409,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-x64-portable.zip",
+              "digest": "sha256:f54a1d01ec29655173078e9632f239d7349ba5a1965531bb2ed06c0e414486fe"
+            },
+            {
+              "name": "vectorcraft-0.25.2-windows-x64.msi",
+              "size": 185028608,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-x64.msi",
+              "digest": "sha256:cf2aee1b1b611b4503a5c4dc5f4791d4c0067c53429bf3288918a53fb0e01320"
+            },
+            {
+              "name": "vectorcraft-cli-0.25.2-macos-universal.zip",
+              "size": 157830782,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-cli-0.25.2-macos-universal.zip",
+              "digest": "sha256:8961ff1b74fe508cd115a860e48d1697167eeb8e3b8e66e477c37d09837a5607"
+            },
+            {
+              "name": "vectorcraft-web-0.25.2.zip",
+              "size": 68748719,
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-web-0.25.2.zip",
+              "digest": "sha256:34c2d50ea1a6638191a45b8805610a26dd0a29327f1e8f8d42e190f752f900ec"
+            }
+          ]
+        },
         {
           "tag_name": "v0.25.1",
           "name": "VectorCraft v0.25.1",
@@ -65916,7 +66218,7 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1796282677,
+      "checked_at": 1796284521,
       "latest_tag": "v0.19.1",
       "releases": [
         {
@@ -70311,7 +70613,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"7b2753929f13955c44ef883fba2ed77c6a0217f60983024f50e1cc6bc8540072\"",
+      "etag": "\"8c87d6726294b2bc434d862f356e8d2673d502806354ccedd33907399a81b22a\"",
       "body": {
         "assets": [
           {
@@ -70628,7 +70930,7 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"da641a5a3f20f3b08e22dd4017a13fa6f00653b89d7974174a59167a231d242b\"",
+      "etag": "\"f4aaec6d418ce8a05f5a53a1ad2f1f2aa2d2810a2c44a1d1bd73f187a3c73509\"",
       "body": [
         {
           "assets": [
@@ -72569,7 +72871,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"35c5a98ac5dd6e8c99bdd68d207ff724cd608486628d2419f319c06952232067\"",
+      "etag": "\"98e2c5347e541cbd64f7d4ba6f8d747d55fefc8e255b33ce193692fc518534a4\"",
       "body": {
         "assets": [
           {
@@ -72850,7 +73152,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"db5ee6eae0382594f5db35e9b589834f904ddb36b5a416f6b269d66866d4dfd7\"",
+      "etag": "\"a2b3b5bd4a02ff2d8d0175c4964b8b5a4724b2b873d5810ff53535cb41e8cd7f\"",
       "body": [
         {
           "assets": [
@@ -73933,7 +74235,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"957f4d15392941ba0ca3b04049f7239caac1534cf75b62d6647f697e910a0276\"",
+      "etag": "\"5e00c6887320ed9e545f8e224d0932c58b9a35ada81129d0cdd60d485e3949a8\"",
       "body": {
         "assets": [
           {
@@ -74244,7 +74546,7 @@
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"193aa87cac58aa8597f626a9a5cf15eb8cc1b710b804a82b8aa50f0ea7772d6e\"",
+      "etag": "\"e6ce02808360d026388d96e7577781dc0818f4db5a381141a40d7f86b2b6a640\"",
       "body": [
         {
           "assets": [
@@ -79585,7 +79887,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"4401f7d48eaef23cd206662952bc5a7f8ae1bc3eb9500adacfaa3e11a697720f\"",
+      "etag": "\"aa2ccea5f61f7c5891d4e68df83c6a934a7df7514679ccaca35c536b678e46d7\"",
       "body": {
         "assets": [
           {
@@ -79896,7 +80198,7 @@
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"ed828aae2f52a72405b1fba6bab969565f5798f0d28826a04ed0a6280d80df51\"",
+      "etag": "\"7a444876c51427dfa1ee161c6866ff28219647cb97f9e2f7433611741379e3a7\"",
       "body": [
         {
           "assets": [
@@ -85063,7 +85365,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"b3bf26dd59971962259c4308febbfb75ef337d01426c64f8d61bb79f870c159d\"",
+      "etag": "\"cea6270a80a2b0841a4723d9c80a4f81c3386b9fbe8bd40f73723af3e35f96be\"",
       "body": {
         "assets": [
           {
@@ -85374,7 +85676,7 @@
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"6de7e641087b0bfb4f51c47bf8275f0256008a19b80199d5526afa89aa694021\"",
+      "etag": "\"76b9fbf513d9f1872a3dabeeeb2e03d63f02b2dbc7d80da756eede46602a6173\"",
       "body": [
         {
           "assets": [
@@ -91273,7 +91575,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"b5f0f117f4f76a977485a0f272e1869811a6d34c5607248ab100a1b632c3ece3\"",
+      "etag": "\"056e68e4cb5d0174962bdbc4f8b6d7085f6d8620ccc4f3ba502add4c260ee6e2\"",
       "body": {
         "assets": [
           {
@@ -91584,7 +91886,7 @@
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"edc3b22f8571e70ee70de0e1041110c49202ceb4ae639add4094b106b7e3dfec\"",
+      "etag": "\"90a893b0ce912b7660e25ae64ebf61634f00889125203d52d3e7da8f7b3d90d6\"",
       "body": [
         {
           "assets": [
@@ -97719,7 +98021,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"551a99098158571cce5db73f1f0f8d340d51afbc6cb971afc2f218435fd1eec9\"",
+      "etag": "\"df1039714b6541962c472396e4d88a4ff2f81990e07a566c9d1b99268769b994\"",
       "body": {
         "assets": [
           {
@@ -98054,7 +98356,7 @@
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"6ede88fcb1d1aa28c3cf3abb7a799033217ae81f3d1d9b6696207855b76f0607\"",
+      "etag": "\"883b765988bdeb8156196e8bdd557d85c6a2701942604d9ce3ded0858bf2fe5b\"",
       "body": [
         {
           "assets": [
@@ -103245,7 +103547,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"5a355b533570508c47ec38b7a8b1885fed27b27da94682c0b5cb475c05d5b7f0\"",
+      "etag": "\"f0613af10d4c317dccf71e256babdb0a203544c602e47f4b68068cdd15c02d59\"",
       "body": {
         "assets": [
           {
@@ -103556,7 +103858,7 @@
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"d655f12a72d5044fc4bb6fdfbf3d63b7d95832cef26fffd0224755b2e681371f\"",
+      "etag": "\"1f42084e17f1fb4c21e4905f978b7e267133a1b50f73fbd57f4a6d57419f1153\"",
       "body": [
         {
           "assets": [
@@ -108679,7 +108981,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"1dea78c728005dbcf3dd85fbac7484e960b893099b8526bf5e748b42f0a810ac\"",
+      "etag": "\"cb15b4c7d20a18060d07959760cf5b5604e5f9ce1667b726510005b5efbd9e25\"",
       "body": {
         "assets": [
           {
@@ -108990,7 +109292,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"ebeac6d11b8059e05645250ccb6175c3428638b3b4d26ca48b1b11d7b1eb5d46\"",
+      "etag": "\"dba0d7deb8decfa7d750aed4f862dfdd1f6982eaf275746322d6e59632a9ffcf\"",
       "body": [
         {
           "assets": [
@@ -113701,7 +114003,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"74fa269e5df099b009d45ca66a1e8f9bcd5c42cb474b3c28ffe86aa8e8e37e42\"",
+      "etag": "\"64af6c99ef04d0442712d134458c831d9a09d3fe7c4286a6f022ab60390bea8f\"",
       "body": {
         "assets": [
           {
@@ -114012,7 +114314,7 @@
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"31322ab1c23910a33aa5eceee40c802fc54a73405e91fee32381ca24d113e54c\"",
+      "etag": "\"7f4d201b1c727ba452f490be5eeee419d231abbfa1fa0ccbdc5da99f6161d175\"",
       "body": [
         {
           "assets": [
@@ -119031,7 +119333,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"f80c73bcc2fa25acd95f714099f198d5036e3df05ff20a5fa48712cd99cb655f\"",
+      "etag": "\"00ca33da5e3a5b8150fcd3bea064efe52a2f342b02eb2d2b0ed0f8ffe27c0841\"",
       "body": {
         "assets": [
           {
@@ -119342,7 +119644,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"2de2795b26dbd3b744645ab6de4844c894b0c21fcb70e92adfad9402b9d1cec5\"",
+      "etag": "\"64f64a444848443c30bbf79b96c1e175d8d174251ce4b5725b5e9f726386b0d1\"",
       "body": [
         {
           "assets": [
@@ -121925,7 +122227,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"9d79a27b61d4f31bfa6defeee4d3dd8e428caecd24de74fdfb2453c48c284803\"",
+      "etag": "\"644e2c549220fd07d365f43733196c6bdc207d074afe1a29e503895ea27cec38\"",
       "body": {
         "assets": [
           {
@@ -122260,7 +122562,7 @@
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"f25a935e212a3f22b4aace5d67181fe7f0bd8c1672fac042e97b14490b777298\"",
+      "etag": "\"73f35ef0ef26d8e05d2acb9498130d76d20c5a1f6876555ca02857aea7923ae6\"",
       "body": [
         {
           "assets": [
@@ -128829,7 +129131,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"5f4566a5e22de33f5528233f70dec51fb44bb4cf23f7cd35b0a7a1231de3766e\"",
+      "etag": "\"ede94ece9d9b2fbc925de9e560dc4dc9b4eb8efaccceb26c89bf4609f47edb7b\"",
       "body": {
         "assets": [
           {
@@ -129152,7 +129454,7 @@
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"95322c03735b4cffeb48ff6a6ef14b6472f224c5bca10f46b2b396b3992fdcf8\"",
+      "etag": "\"53f201c1955211e797525e09e855d76a7ca87118a7a48bb5b492589cb385115e\"",
       "body": [
         {
           "assets": [
@@ -134937,7 +135239,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"8a7e47fe46237194056fda33fa3d05f8340ad0577dd9290b2028de60f53977e4\"",
+      "etag": "\"58c65e67354d6ee6cfb4e5762f2e213e0d1ad463d2ea7140a3e55acac91c60e1\"",
       "body": {
         "assets": [
           {
@@ -135248,7 +135550,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"12c0290d89c86f99389717b391b99c04f5c27201a2998eb96aebdcf0a966836c\"",
+      "etag": "\"a24fb46936137e188b0f2d64b4cc2d482e996b55532f39f26127c219e5ed6b6d\"",
       "body": [
         {
           "assets": [
@@ -139961,7 +140263,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"fb23a0fbfc043dd1af639da2be94f7c28b95d302fc081dcd413d88b9ebcfccb9\"",
+      "etag": "\"7ca870fec67ef72b6bbd7d9c59a619db92ef16043ea4af9f3803df5b97e66c1c\"",
       "body": {
         "assets": [
           {
@@ -140272,7 +140574,7 @@
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"3cc8376737d6eda6b7a1d610e4273cb9a07fdcb89d5d2507e8dbefd92ebd3562\"",
+      "etag": "\"bc73564e9a6899c8168c4ac575a3498a094f021e8876f33e56db397850532095\"",
       "body": [
         {
           "assets": [
@@ -143013,319 +143315,615 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"9491bfd8eb932785086476a107c70ec8182d6e664956d030ba9891ef8c6a51d4\"",
+      "etag": "\"817137f90d349565d7b9b186f804661d621d9dd368d553ee07bd80bf8836c683\"",
       "body": {
         "assets": [
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/release-signing-key.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/release-signing-key.asc",
             "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
             "name": "release-signing-key.asc",
             "size": 803
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/SHA256SUMS.txt",
-            "digest": "sha256:eba29be9cec405699464f8899260001a95c2ff0796613421862d8a6c9b80e163",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/SHA256SUMS.txt",
+            "digest": "sha256:16fe1ed8470a820f4dc2a4766eb926617f36c1fb5d15f02fe455b29c41bb175e",
             "name": "SHA256SUMS.txt",
-            "size": 5170
+            "size": 5062
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/SHA256SUMS.txt.asc",
-            "digest": "sha256:6c7602e272ff9a995b2628315e0ed003836557b1fe107b2525d4e301161d9676",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/SHA256SUMS.txt.asc",
+            "digest": "sha256:aaac0c14a19f7207ac59e355cb9b4f77c5c0da9119ea7706a9b21a15f2e68b6a",
             "name": "SHA256SUMS.txt.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-freebsd-aarch64.tar.gz",
-            "digest": "sha256:7f10312286ea657a04ecf832545eac514d84df21dcb89a59079296941fed4082",
-            "name": "vectorcraft-0.25.1-freebsd-aarch64.tar.gz",
-            "size": 223902353
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-freebsd-x86_64.tar.gz",
+            "digest": "sha256:bc2ae2387d909f5e4060540214e21e6b2d026348a706bdda671752631ae59b96",
+            "name": "vectorcraft-0.25.2-freebsd-x86_64.tar.gz",
+            "size": 241524838
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-freebsd-x86_64.tar.gz",
-            "digest": "sha256:6edfa8e89e79057040492ded40865b898e20b90c4c5d0010391e852e1709e48f",
-            "name": "vectorcraft-0.25.1-freebsd-x86_64.tar.gz",
-            "size": 240656377
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.AppImage",
+            "digest": "sha256:92bdb02021787a9d75798feb818900d355e21a98afa08d36d32a9d5c519034c7",
+            "name": "vectorcraft-0.25.2-linux-aarch64.AppImage",
+            "size": 202295816
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.AppImage",
-            "digest": "sha256:646b6e3f15d865ea79c3b2406f88338e1a540cc08ae065e247c9177b4432baec",
-            "name": "vectorcraft-0.25.1-linux-aarch64.AppImage",
-            "size": 202144264
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.AppImage.asc",
-            "digest": "sha256:72238599e158f89b1c849784cb41f37e2f45ab651c5a028f1990ea31471c4398",
-            "name": "vectorcraft-0.25.1-linux-aarch64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.AppImage.asc",
+            "digest": "sha256:b122b776b0cc560c6775684bf4f08f68eed95288c33eace8a5f5c23e0d07e55b",
+            "name": "vectorcraft-0.25.2-linux-aarch64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.AppImage.zsync",
-            "digest": "sha256:ef8b8738476902ff08dc7b4d92150b5d87a7c4ddfff8171fbd024c649ed4a570",
-            "name": "vectorcraft-0.25.1-linux-aarch64.AppImage.zsync",
-            "size": 345718
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.AppImage.zsync",
+            "digest": "sha256:2cdce5954817070998ebf96a495cb382e394d3828489f39cda3a0b5fb2c5a99f",
+            "name": "vectorcraft-0.25.2-linux-aarch64.AppImage.zsync",
+            "size": 345977
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.AppImage.zsync.asc",
-            "digest": "sha256:9490c4bb8d9409961399c73c89c52f08c96594c2e4d0b683a304a473629fc975",
-            "name": "vectorcraft-0.25.1-linux-aarch64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.AppImage.zsync.asc",
+            "digest": "sha256:e1390f1ccf54b5d17ffc9c6521dffe4d976fb12159f82d3b49cd661f0e46b439",
+            "name": "vectorcraft-0.25.2-linux-aarch64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.deb",
-            "digest": "sha256:fe1825cacedac699e42570c31ac7d6ceae9cf79d64ffa899151199bbb70c2b9f",
-            "name": "vectorcraft-0.25.1-linux-aarch64.deb",
-            "size": 224625484
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.deb",
+            "digest": "sha256:82fa0c9215da4f4e564383383a73262af4724425d5d2a473ba29a627977d35f0",
+            "name": "vectorcraft-0.25.2-linux-aarch64.deb",
+            "size": 224804658
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.deb.asc",
-            "digest": "sha256:65db2690f5dcafd42dde3c89f1b0ec6bd1fab0ea979447e69bf68e6223c64580",
-            "name": "vectorcraft-0.25.1-linux-aarch64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.deb.asc",
+            "digest": "sha256:dd8a48c71389ac43ff454e62fccbe0e724df2d94aea0d3d6a81c8edef021df8a",
+            "name": "vectorcraft-0.25.2-linux-aarch64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.flatpak",
-            "digest": "sha256:4ac310e473f13ae6f87bc3b7617c1d86d67eee9a248f88d81a8b1a2c7389c53d",
-            "name": "vectorcraft-0.25.1-linux-aarch64.flatpak",
-            "size": 138380688
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.flatpak",
+            "digest": "sha256:ca1ac23b8a99530ff6839e50be361609cb434eddfe9a276b277693abee3f17dd",
+            "name": "vectorcraft-0.25.2-linux-aarch64.flatpak",
+            "size": 138499832
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.flatpak.asc",
-            "digest": "sha256:8c70f3bf7106c0973c1ee97c58c09eda45241c8f4b90cf59f9f5924f3b70cd50",
-            "name": "vectorcraft-0.25.1-linux-aarch64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.flatpak.asc",
+            "digest": "sha256:3d8b477dde03cf318818bf3547389b479ad8bfba3bcf86eb23a76e71457d7e38",
+            "name": "vectorcraft-0.25.2-linux-aarch64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.oci-manifest.json",
-            "digest": "sha256:1aa160ddffca7ac8cee69066800538c1c78d5fc24277c536f7c93f6c41df3b7e",
-            "name": "vectorcraft-0.25.1-linux-aarch64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.oci-manifest.json",
+            "digest": "sha256:fdb45289a510d4dbb043e11afe07ccd640e98cd50887cc06c144cb1953f9e316",
+            "name": "vectorcraft-0.25.2-linux-aarch64.oci-manifest.json",
             "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.oci.sig",
-            "digest": "sha256:7bac91095d3dcad35e824ddbeebcb71e91ae0bb2325a137573c3bc0e04a8de78",
-            "name": "vectorcraft-0.25.1-linux-aarch64.oci.sig",
-            "size": 388
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.oci.sig",
+            "digest": "sha256:6cceb135e8f57bd44778796a46c52a45acb1d801f384119ca0a51971eb218815",
+            "name": "vectorcraft-0.25.2-linux-aarch64.oci.sig",
+            "size": 387
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.pkg.tar.zst",
-            "digest": "sha256:d2ec24187ba3ca0d330d2911ecd7990d57d1c73a1142207533c355ee2ebb8bfb",
-            "name": "vectorcraft-0.25.1-linux-aarch64.pkg.tar.zst",
-            "size": 155291988
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.pkg.tar.zst",
+            "digest": "sha256:16dbeb020907b2d45aa3c7b49b85f90fd820684905e951d0ca3f367f8e6bbb6f",
+            "name": "vectorcraft-0.25.2-linux-aarch64.pkg.tar.zst",
+            "size": 155445763
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.pkg.tar.zst.sig",
-            "digest": "sha256:556a9155318c581cecaa2c3d53f96e0daffab42098be55ccc84dca66ba8f1c44",
-            "name": "vectorcraft-0.25.1-linux-aarch64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.pkg.tar.zst.sig",
+            "digest": "sha256:7f9c2ef14134577842eb1715dd400d3d1928e2f78e42174aab8a6ac6468f416d",
+            "name": "vectorcraft-0.25.2-linux-aarch64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.rpm",
-            "digest": "sha256:5fa3e04a9a2671d2a49f29e4c7b91f80cd6b2e2a9fffbeca9bd82f2bd40e7282",
-            "name": "vectorcraft-0.25.1-linux-aarch64.rpm",
-            "size": 222252756
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.rpm",
+            "digest": "sha256:d55bb6311eaa166148f7bf1c98c020adfe874a6b29174f6c984758336fd59dc1",
+            "name": "vectorcraft-0.25.2-linux-aarch64.rpm",
+            "size": 222410978
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.rpm.asc",
-            "digest": "sha256:36f0a56dc4732b41c0b155b0cbf9d6f5eb38a2159106d8accb7efe99679dd178",
-            "name": "vectorcraft-0.25.1-linux-aarch64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.rpm.asc",
+            "digest": "sha256:54fc83035bce85960ef8b476ca95417adba6f8069efdbf7694dced27c4b8ba6b",
+            "name": "vectorcraft-0.25.2-linux-aarch64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.tar.gz",
-            "digest": "sha256:18f5d6533fa141bc18eba69b7005a9ca6e3535e14f14469bd4271317d1814000",
-            "name": "vectorcraft-0.25.1-linux-aarch64.tar.gz",
-            "size": 216862990
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.tar.gz",
+            "digest": "sha256:2abdb2e96884b3a0ff21716a652544b95e2b14ef6dff8b6e726b475ac3fb3c2a",
+            "name": "vectorcraft-0.25.2-linux-aarch64.tar.gz",
+            "size": 217017999
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.tar.gz.asc",
-            "digest": "sha256:1b9f7d2ed7bb38ac34122a3e86f763203cc55e5d62499410d17a3abfb616f187",
-            "name": "vectorcraft-0.25.1-linux-aarch64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.tar.gz.asc",
+            "digest": "sha256:521e2824259c64798e903e3cb58c1aa39b9c1e0fd9a416efdbf402520e2be0a9",
+            "name": "vectorcraft-0.25.2-linux-aarch64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-riscv64.deb",
-            "digest": "sha256:995949a4f083eca7f528c007ee6bea0b19fe1d55325ff1dafca66dc9ef3bbc68",
-            "name": "vectorcraft-0.25.1-linux-riscv64.deb",
-            "size": 229514690
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.deb",
+            "digest": "sha256:0e19687af21fddb69bd11a61c1ea35f2b42a4a20d2828b76d747092d3509e320",
+            "name": "vectorcraft-0.25.2-linux-riscv64.deb",
+            "size": 229753000
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-riscv64.deb.asc",
-            "digest": "sha256:c3ad996dc19b5f7f2f794937843c1b902dc351e157508ba766555782048397a9",
-            "name": "vectorcraft-0.25.1-linux-riscv64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.deb.asc",
+            "digest": "sha256:f99818327f42dd3d416bf0166a25af4eed5f14797e9370efb0e6f6d14bd25017",
+            "name": "vectorcraft-0.25.2-linux-riscv64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-riscv64.rpm",
-            "digest": "sha256:cb270109253a1f2b2005672e21d06ee6731695fa67ccab5f6c4a82aa9ee93a03",
-            "name": "vectorcraft-0.25.1-linux-riscv64.rpm",
-            "size": 228342799
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.rpm",
+            "digest": "sha256:5a77d8bc465e4ef3b37242fb1124c17d82b6c41b64d47fd0b4691ffbfb2559a4",
+            "name": "vectorcraft-0.25.2-linux-riscv64.rpm",
+            "size": 228569736
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-riscv64.rpm.asc",
-            "digest": "sha256:005e3a3e9cbb8dca1a475774550f4b2d3efd5de12e4a9e6dbb43cc609c66712c",
-            "name": "vectorcraft-0.25.1-linux-riscv64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.rpm.asc",
+            "digest": "sha256:f3a2ae57f3b630c7e5d24d5323ba9c7cc0baea2f431339a7f302d1e31d38804d",
+            "name": "vectorcraft-0.25.2-linux-riscv64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-riscv64.tar.gz",
-            "digest": "sha256:d6bb55f66d95fdddbff046394770dbda7f405482c1d0850eb7805ccd1477a7d7",
-            "name": "vectorcraft-0.25.1-linux-riscv64.tar.gz",
-            "size": 225457319
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.tar.gz",
+            "digest": "sha256:6a27818f97ad82ddd57d2d161071d4b87a410d8d448cb6d52debc1fa6425b0ae",
+            "name": "vectorcraft-0.25.2-linux-riscv64.tar.gz",
+            "size": 225694780
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-riscv64.tar.gz.asc",
-            "digest": "sha256:807df743642beebedcf0ac4680930574863ce58a2ae54fe1fb2f2af47067ce43",
-            "name": "vectorcraft-0.25.1-linux-riscv64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.tar.gz.asc",
+            "digest": "sha256:f1afccbe4c6088292e56dd32a0e184dc38fae7c698ce0e1b85a1b677c0cb1152",
+            "name": "vectorcraft-0.25.2-linux-riscv64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.AppImage",
-            "digest": "sha256:a2cb8594bd7f5bbaeb74b39b4a365561027cacdb86b1275ccc7121cebcf7fef4",
-            "name": "vectorcraft-0.25.1-linux-x86_64.AppImage",
-            "size": 212322808
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.AppImage",
+            "digest": "sha256:2a20e8d87f79cce96b26d1edef3e5eef44aafa5a687b5db42975dd4465dce539",
+            "name": "vectorcraft-0.25.2-linux-x86_64.AppImage",
+            "size": 212605432
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.AppImage.asc",
-            "digest": "sha256:1b0d10d51a11b380d667479c1c64a6e98f896263e6ee5e62795f78bd9a129682",
-            "name": "vectorcraft-0.25.1-linux-x86_64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.AppImage.asc",
+            "digest": "sha256:331a2d0561128ced43458f2fbd6aa3c79f2b41bb8ab421c942f68b1e1f653a8f",
+            "name": "vectorcraft-0.25.2-linux-x86_64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.AppImage.zsync",
-            "digest": "sha256:3ea25978c64d2a905b2c467170e945d72d723196f749a8c35cea222e7d4e2576",
-            "name": "vectorcraft-0.25.1-linux-x86_64.AppImage.zsync",
-            "size": 363111
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.AppImage.zsync",
+            "digest": "sha256:49e5e606f09724a72eec2a6098c1a9e2a9d74a6d9554d52a197f09ffe1f26370",
+            "name": "vectorcraft-0.25.2-linux-x86_64.AppImage.zsync",
+            "size": 363594
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.AppImage.zsync.asc",
-            "digest": "sha256:66ddca2eabb68126d6e538580f5331150b78d3f190f20dfe079ad946172ce909",
-            "name": "vectorcraft-0.25.1-linux-x86_64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.AppImage.zsync.asc",
+            "digest": "sha256:4d627e7fd857b7a88c90080ffcaefda73bf44da48f840e36cc8f45507123c0f0",
+            "name": "vectorcraft-0.25.2-linux-x86_64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.deb",
-            "digest": "sha256:17e8b85c3802245d0083a4a92664b59e315dc81cca6d2f0b5f6dffad30d8359d",
-            "name": "vectorcraft-0.25.1-linux-x86_64.deb",
-            "size": 232208060
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.deb",
+            "digest": "sha256:07be8e6ffd83860344ceccbfe59eec3f1c5cb47cd98b1a7ede49ee8bf22d0f26",
+            "name": "vectorcraft-0.25.2-linux-x86_64.deb",
+            "size": 232353668
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.deb.asc",
-            "digest": "sha256:feeb963dfb6e0405db2e88314f6982b48d383d0d77fa60a2561788d629ec9152",
-            "name": "vectorcraft-0.25.1-linux-x86_64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.deb.asc",
+            "digest": "sha256:978a6c656f8435167e896a808bf9e240ee7c519719bab9ea3275d99a540833e3",
+            "name": "vectorcraft-0.25.2-linux-x86_64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.flatpak",
-            "digest": "sha256:c24b726160f2217433920f3e164ba8f3f4e49db91f193b68d4f6fbe77b587918",
-            "name": "vectorcraft-0.25.1-linux-x86_64.flatpak",
-            "size": 151557480
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.flatpak",
+            "digest": "sha256:7b400219085bdbe42f8f73cb905c3161a32405150446e5181a953c13def093ca",
+            "name": "vectorcraft-0.25.2-linux-x86_64.flatpak",
+            "size": 151341752
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.flatpak.asc",
-            "digest": "sha256:d8f0e3fa0a2c0bb2f48f1f3d03fff97c6eb742380faee7c93c42d9a0eb4e17ad",
-            "name": "vectorcraft-0.25.1-linux-x86_64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.flatpak.asc",
+            "digest": "sha256:45d9a2a4d6db213bb2ace5c750158779ead7ce04725566bcdd5c44242797d85a",
+            "name": "vectorcraft-0.25.2-linux-x86_64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.oci-manifest.json",
-            "digest": "sha256:de42792f9cce74c23529cd87c88ec216da4b30b6351cd25d89befbc12f0c2aae",
-            "name": "vectorcraft-0.25.1-linux-x86_64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.oci-manifest.json",
+            "digest": "sha256:8582f73d29eb6143d92907d280da90921396571ca360c51730d2468ff8d28b72",
+            "name": "vectorcraft-0.25.2-linux-x86_64.oci-manifest.json",
             "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.oci.sig",
-            "digest": "sha256:9fb2c12f651e619debdeaf696e2bebf8f7b38a60df98a90143080476f6e3f83a",
-            "name": "vectorcraft-0.25.1-linux-x86_64.oci.sig",
-            "size": 385
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.oci.sig",
+            "digest": "sha256:d60bffafcb24a2a4eed866d6b168c812d80d22eee12cd5e6bc2fe6de84216a1d",
+            "name": "vectorcraft-0.25.2-linux-x86_64.oci.sig",
+            "size": 386
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.pkg.tar.zst",
-            "digest": "sha256:9cbe1ea97c004fbf221125ef7c08420003b0e2bf41221412626a55b0a8841d21",
-            "name": "vectorcraft-0.25.1-linux-x86_64.pkg.tar.zst",
-            "size": 162443625
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.pkg.tar.zst",
+            "digest": "sha256:6f1d3d9ac2639dbfbba46fc7b814206543b46b1d88b1f0926d0ad2d5cbb2ddc6",
+            "name": "vectorcraft-0.25.2-linux-x86_64.pkg.tar.zst",
+            "size": 162555044
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.pkg.tar.zst.sig",
-            "digest": "sha256:edd2f6a324c3470da823c242fa9e51da0e65fbe6565055acb10c8a31b9dcb5d4",
-            "name": "vectorcraft-0.25.1-linux-x86_64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.pkg.tar.zst.sig",
+            "digest": "sha256:409e1468f0ba480edaaa2dbfd1e7f4dad16c83575adbbab7c63413d256c3e269",
+            "name": "vectorcraft-0.25.2-linux-x86_64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.rpm",
-            "digest": "sha256:b5441f1cff35e2528d0fd0d169b4491cc9901e1c6f59895504b1520a7756d3d9",
-            "name": "vectorcraft-0.25.1-linux-x86_64.rpm",
-            "size": 230503588
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.rpm",
+            "digest": "sha256:aeca19017df6b8770fef39bbd9ddd1a1fde1c9ebfd624d8156b5570ff9584a2e",
+            "name": "vectorcraft-0.25.2-linux-x86_64.rpm",
+            "size": 230644601
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.rpm.asc",
-            "digest": "sha256:e870b143f47ca3bb759abed24bf00869740b90b57184f5928bf0c46488b894f8",
-            "name": "vectorcraft-0.25.1-linux-x86_64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.rpm.asc",
+            "digest": "sha256:c2fdaa4123d428c8ee91134f5d5d7268d950e9b369c0e4aae06cf5cbdf16fd77",
+            "name": "vectorcraft-0.25.2-linux-x86_64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.tar.gz",
-            "digest": "sha256:cb648713829a93ba2052110603d9e96f1f61041c39e21c555e3c18b60efe2df4",
-            "name": "vectorcraft-0.25.1-linux-x86_64.tar.gz",
-            "size": 228159264
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.tar.gz",
+            "digest": "sha256:41d607979bdbe012f8cd601ea23762123026a4db0ed4471aaee82d1146331037",
+            "name": "vectorcraft-0.25.2-linux-x86_64.tar.gz",
+            "size": 228289563
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.tar.gz.asc",
-            "digest": "sha256:c1657927adbd10f1232efddecf1189d1826cb3ae7c6b9f11803dc9b239c765b1",
-            "name": "vectorcraft-0.25.1-linux-x86_64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.tar.gz.asc",
+            "digest": "sha256:e823a535241ae44e9fa556fdbc64fe6701332fd8ee1aea587f900bba434c55f5",
+            "name": "vectorcraft-0.25.2-linux-x86_64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-macos-universal.dmg",
-            "digest": "sha256:1f6e1e0a9fb894c7653aceb1e9d84ac9cd31b46fcf4d1c6f7f4e10b203c7d13b",
-            "name": "vectorcraft-0.25.1-macos-universal.dmg",
-            "size": 295092536
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-macos-universal.dmg",
+            "digest": "sha256:b19f14d4a61b930f235dee7f519e73d0efd476a261183691e58afdff9e1f2221",
+            "name": "vectorcraft-0.25.2-macos-universal.dmg",
+            "size": 295301754
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-windows-arm64-portable.zip",
-            "digest": "sha256:d47ef63f62c66cc98316327a77822b8b5fa5cafc1fcf64b7b2886c745b466dd4",
-            "name": "vectorcraft-0.25.1-windows-arm64-portable.zip",
-            "size": 224847089
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-arm64-portable.zip",
+            "digest": "sha256:70b702d205cae659e25ca017956ce9b45a2f404b34fb2a0370c98974c86e6ecb",
+            "name": "vectorcraft-0.25.2-windows-arm64-portable.zip",
+            "size": 225014172
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-windows-arm64.msi",
-            "digest": "sha256:a5aa06826c0d92c3cc6ad3a86e9716460f8c3b32ba958d2a36ad388fb3231e13",
-            "name": "vectorcraft-0.25.1-windows-arm64.msi",
-            "size": 169963520
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-arm64.msi",
+            "digest": "sha256:f924767363ad58ab417250ee998ad18b9f5903ca0d3ead23c2cb6748926636a4",
+            "name": "vectorcraft-0.25.2-windows-arm64.msi",
+            "size": 170135552
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-windows-x64-portable.zip",
-            "digest": "sha256:2b9249c9deec9a300b626adb2a9aede38d83da51439c92c0f3da28e6c1cacd52",
-            "name": "vectorcraft-0.25.1-windows-x64-portable.zip",
-            "size": 240486244
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-x64-portable.zip",
+            "digest": "sha256:f54a1d01ec29655173078e9632f239d7349ba5a1965531bb2ed06c0e414486fe",
+            "name": "vectorcraft-0.25.2-windows-x64-portable.zip",
+            "size": 240676409
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-windows-x64.msi",
-            "digest": "sha256:68785bcf89405568fe6762124a3a359063706a7c5ab4f74c36238ea6027fb525",
-            "name": "vectorcraft-0.25.1-windows-x64.msi",
-            "size": 184864768
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-x64.msi",
+            "digest": "sha256:cf2aee1b1b611b4503a5c4dc5f4791d4c0067c53429bf3288918a53fb0e01320",
+            "name": "vectorcraft-0.25.2-windows-x64.msi",
+            "size": 185028608
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-cli-0.25.1-macos-universal.zip",
-            "digest": "sha256:64afc7dc95b101957ca21b1447ddc6bf73aa09d00260ac2099dcd818d82ccb0c",
-            "name": "vectorcraft-cli-0.25.1-macos-universal.zip",
-            "size": 157620506
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-cli-0.25.2-macos-universal.zip",
+            "digest": "sha256:8961ff1b74fe508cd115a860e48d1697167eeb8e3b8e66e477c37d09837a5607",
+            "name": "vectorcraft-cli-0.25.2-macos-universal.zip",
+            "size": 157830782
           },
           {
-            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-web-0.25.1.zip",
-            "digest": "sha256:30d177e3ca8aa37ed88ea2d3ea2518b52b1d96edc47e7b5cfbed3bc616515b53",
-            "name": "vectorcraft-web-0.25.1.zip",
-            "size": 68668329
+            "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-web-0.25.2.zip",
+            "digest": "sha256:34c2d50ea1a6638191a45b8805610a26dd0a29327f1e8f8d42e190f752f900ec",
+            "name": "vectorcraft-web-0.25.2.zip",
+            "size": 68748719
           }
         ],
         "draft": false,
-        "name": "VectorCraft v0.25.1",
+        "name": "VectorCraft v0.25.2",
         "prerelease": false,
-        "tag_name": "v0.25.1"
+        "tag_name": "v0.25.2"
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"2be80357f2616846324436c2a5ab4a5a588017be9db02ca07e4c7432eb5d69b1\"",
+      "etag": "\"2053c64c372e99f489f355f46c458543f75277e7ffff8e6e41927252fba92a6b\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
+              "name": "release-signing-key.asc",
+              "size": 803
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/SHA256SUMS.txt",
+              "digest": "sha256:16fe1ed8470a820f4dc2a4766eb926617f36c1fb5d15f02fe455b29c41bb175e",
+              "name": "SHA256SUMS.txt",
+              "size": 5062
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/SHA256SUMS.txt.asc",
+              "digest": "sha256:aaac0c14a19f7207ac59e355cb9b4f77c5c0da9119ea7706a9b21a15f2e68b6a",
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-freebsd-x86_64.tar.gz",
+              "digest": "sha256:bc2ae2387d909f5e4060540214e21e6b2d026348a706bdda671752631ae59b96",
+              "name": "vectorcraft-0.25.2-freebsd-x86_64.tar.gz",
+              "size": 241524838
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.AppImage",
+              "digest": "sha256:92bdb02021787a9d75798feb818900d355e21a98afa08d36d32a9d5c519034c7",
+              "name": "vectorcraft-0.25.2-linux-aarch64.AppImage",
+              "size": 202295816
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.AppImage.asc",
+              "digest": "sha256:b122b776b0cc560c6775684bf4f08f68eed95288c33eace8a5f5c23e0d07e55b",
+              "name": "vectorcraft-0.25.2-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:2cdce5954817070998ebf96a495cb382e394d3828489f39cda3a0b5fb2c5a99f",
+              "name": "vectorcraft-0.25.2-linux-aarch64.AppImage.zsync",
+              "size": 345977
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:e1390f1ccf54b5d17ffc9c6521dffe4d976fb12159f82d3b49cd661f0e46b439",
+              "name": "vectorcraft-0.25.2-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.deb",
+              "digest": "sha256:82fa0c9215da4f4e564383383a73262af4724425d5d2a473ba29a627977d35f0",
+              "name": "vectorcraft-0.25.2-linux-aarch64.deb",
+              "size": 224804658
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.deb.asc",
+              "digest": "sha256:dd8a48c71389ac43ff454e62fccbe0e724df2d94aea0d3d6a81c8edef021df8a",
+              "name": "vectorcraft-0.25.2-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.flatpak",
+              "digest": "sha256:ca1ac23b8a99530ff6839e50be361609cb434eddfe9a276b277693abee3f17dd",
+              "name": "vectorcraft-0.25.2-linux-aarch64.flatpak",
+              "size": 138499832
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.flatpak.asc",
+              "digest": "sha256:3d8b477dde03cf318818bf3547389b479ad8bfba3bcf86eb23a76e71457d7e38",
+              "name": "vectorcraft-0.25.2-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:fdb45289a510d4dbb043e11afe07ccd640e98cd50887cc06c144cb1953f9e316",
+              "name": "vectorcraft-0.25.2-linux-aarch64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.oci.sig",
+              "digest": "sha256:6cceb135e8f57bd44778796a46c52a45acb1d801f384119ca0a51971eb218815",
+              "name": "vectorcraft-0.25.2-linux-aarch64.oci.sig",
+              "size": 387
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:16dbeb020907b2d45aa3c7b49b85f90fd820684905e951d0ca3f367f8e6bbb6f",
+              "name": "vectorcraft-0.25.2-linux-aarch64.pkg.tar.zst",
+              "size": 155445763
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:7f9c2ef14134577842eb1715dd400d3d1928e2f78e42174aab8a6ac6468f416d",
+              "name": "vectorcraft-0.25.2-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.rpm",
+              "digest": "sha256:d55bb6311eaa166148f7bf1c98c020adfe874a6b29174f6c984758336fd59dc1",
+              "name": "vectorcraft-0.25.2-linux-aarch64.rpm",
+              "size": 222410978
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.rpm.asc",
+              "digest": "sha256:54fc83035bce85960ef8b476ca95417adba6f8069efdbf7694dced27c4b8ba6b",
+              "name": "vectorcraft-0.25.2-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.tar.gz",
+              "digest": "sha256:2abdb2e96884b3a0ff21716a652544b95e2b14ef6dff8b6e726b475ac3fb3c2a",
+              "name": "vectorcraft-0.25.2-linux-aarch64.tar.gz",
+              "size": 217017999
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:521e2824259c64798e903e3cb58c1aa39b9c1e0fd9a416efdbf402520e2be0a9",
+              "name": "vectorcraft-0.25.2-linux-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.deb",
+              "digest": "sha256:0e19687af21fddb69bd11a61c1ea35f2b42a4a20d2828b76d747092d3509e320",
+              "name": "vectorcraft-0.25.2-linux-riscv64.deb",
+              "size": 229753000
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.deb.asc",
+              "digest": "sha256:f99818327f42dd3d416bf0166a25af4eed5f14797e9370efb0e6f6d14bd25017",
+              "name": "vectorcraft-0.25.2-linux-riscv64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.rpm",
+              "digest": "sha256:5a77d8bc465e4ef3b37242fb1124c17d82b6c41b64d47fd0b4691ffbfb2559a4",
+              "name": "vectorcraft-0.25.2-linux-riscv64.rpm",
+              "size": 228569736
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.rpm.asc",
+              "digest": "sha256:f3a2ae57f3b630c7e5d24d5323ba9c7cc0baea2f431339a7f302d1e31d38804d",
+              "name": "vectorcraft-0.25.2-linux-riscv64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.tar.gz",
+              "digest": "sha256:6a27818f97ad82ddd57d2d161071d4b87a410d8d448cb6d52debc1fa6425b0ae",
+              "name": "vectorcraft-0.25.2-linux-riscv64.tar.gz",
+              "size": 225694780
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:f1afccbe4c6088292e56dd32a0e184dc38fae7c698ce0e1b85a1b677c0cb1152",
+              "name": "vectorcraft-0.25.2-linux-riscv64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.AppImage",
+              "digest": "sha256:2a20e8d87f79cce96b26d1edef3e5eef44aafa5a687b5db42975dd4465dce539",
+              "name": "vectorcraft-0.25.2-linux-x86_64.AppImage",
+              "size": 212605432
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.AppImage.asc",
+              "digest": "sha256:331a2d0561128ced43458f2fbd6aa3c79f2b41bb8ab421c942f68b1e1f653a8f",
+              "name": "vectorcraft-0.25.2-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:49e5e606f09724a72eec2a6098c1a9e2a9d74a6d9554d52a197f09ffe1f26370",
+              "name": "vectorcraft-0.25.2-linux-x86_64.AppImage.zsync",
+              "size": 363594
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:4d627e7fd857b7a88c90080ffcaefda73bf44da48f840e36cc8f45507123c0f0",
+              "name": "vectorcraft-0.25.2-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.deb",
+              "digest": "sha256:07be8e6ffd83860344ceccbfe59eec3f1c5cb47cd98b1a7ede49ee8bf22d0f26",
+              "name": "vectorcraft-0.25.2-linux-x86_64.deb",
+              "size": 232353668
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.deb.asc",
+              "digest": "sha256:978a6c656f8435167e896a808bf9e240ee7c519719bab9ea3275d99a540833e3",
+              "name": "vectorcraft-0.25.2-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.flatpak",
+              "digest": "sha256:7b400219085bdbe42f8f73cb905c3161a32405150446e5181a953c13def093ca",
+              "name": "vectorcraft-0.25.2-linux-x86_64.flatpak",
+              "size": 151341752
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.flatpak.asc",
+              "digest": "sha256:45d9a2a4d6db213bb2ace5c750158779ead7ce04725566bcdd5c44242797d85a",
+              "name": "vectorcraft-0.25.2-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:8582f73d29eb6143d92907d280da90921396571ca360c51730d2468ff8d28b72",
+              "name": "vectorcraft-0.25.2-linux-x86_64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.oci.sig",
+              "digest": "sha256:d60bffafcb24a2a4eed866d6b168c812d80d22eee12cd5e6bc2fe6de84216a1d",
+              "name": "vectorcraft-0.25.2-linux-x86_64.oci.sig",
+              "size": 386
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:6f1d3d9ac2639dbfbba46fc7b814206543b46b1d88b1f0926d0ad2d5cbb2ddc6",
+              "name": "vectorcraft-0.25.2-linux-x86_64.pkg.tar.zst",
+              "size": 162555044
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:409e1468f0ba480edaaa2dbfd1e7f4dad16c83575adbbab7c63413d256c3e269",
+              "name": "vectorcraft-0.25.2-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.rpm",
+              "digest": "sha256:aeca19017df6b8770fef39bbd9ddd1a1fde1c9ebfd624d8156b5570ff9584a2e",
+              "name": "vectorcraft-0.25.2-linux-x86_64.rpm",
+              "size": 230644601
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.rpm.asc",
+              "digest": "sha256:c2fdaa4123d428c8ee91134f5d5d7268d950e9b369c0e4aae06cf5cbdf16fd77",
+              "name": "vectorcraft-0.25.2-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.tar.gz",
+              "digest": "sha256:41d607979bdbe012f8cd601ea23762123026a4db0ed4471aaee82d1146331037",
+              "name": "vectorcraft-0.25.2-linux-x86_64.tar.gz",
+              "size": 228289563
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:e823a535241ae44e9fa556fdbc64fe6701332fd8ee1aea587f900bba434c55f5",
+              "name": "vectorcraft-0.25.2-linux-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-macos-universal.dmg",
+              "digest": "sha256:b19f14d4a61b930f235dee7f519e73d0efd476a261183691e58afdff9e1f2221",
+              "name": "vectorcraft-0.25.2-macos-universal.dmg",
+              "size": 295301754
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-arm64-portable.zip",
+              "digest": "sha256:70b702d205cae659e25ca017956ce9b45a2f404b34fb2a0370c98974c86e6ecb",
+              "name": "vectorcraft-0.25.2-windows-arm64-portable.zip",
+              "size": 225014172
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-arm64.msi",
+              "digest": "sha256:f924767363ad58ab417250ee998ad18b9f5903ca0d3ead23c2cb6748926636a4",
+              "name": "vectorcraft-0.25.2-windows-arm64.msi",
+              "size": 170135552
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-x64-portable.zip",
+              "digest": "sha256:f54a1d01ec29655173078e9632f239d7349ba5a1965531bb2ed06c0e414486fe",
+              "name": "vectorcraft-0.25.2-windows-x64-portable.zip",
+              "size": 240676409
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-x64.msi",
+              "digest": "sha256:cf2aee1b1b611b4503a5c4dc5f4791d4c0067c53429bf3288918a53fb0e01320",
+              "name": "vectorcraft-0.25.2-windows-x64.msi",
+              "size": 185028608
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-cli-0.25.2-macos-universal.zip",
+              "digest": "sha256:8961ff1b74fe508cd115a860e48d1697167eeb8e3b8e66e477c37d09837a5607",
+              "name": "vectorcraft-cli-0.25.2-macos-universal.zip",
+              "size": 157830782
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-web-0.25.2.zip",
+              "digest": "sha256:34c2d50ea1a6638191a45b8805610a26dd0a29327f1e8f8d42e190f752f900ec",
+              "name": "vectorcraft-web-0.25.2.zip",
+              "size": 68748719
+            }
+          ],
+          "draft": false,
+          "name": "VectorCraft v0.25.2",
+          "prerelease": false,
+          "tag_name": "v0.25.2"
+        },
         {
           "assets": [
             {
@@ -149037,7 +149635,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"0ee2de41194373bce8a9fb9da5955b39277393f0d8feb0064421a82876cb0193\"",
+      "etag": "\"757de26123822b72b05de5fa3af6a3b1069bb4a1238cf5addda9b6608a31324f\"",
       "body": {
         "assets": [
           {
@@ -149348,7 +149946,7 @@
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"c2eeed75ab6677eae07e2720bb97f5355694edb0c1b1f81bd64093766f0413e9\"",
+      "etag": "\"5a18cfb4c86abb91a1bc803deaf3663a4913a754b05e8da04ab7b7110c5f84ef\"",
       "body": [
         {
           "assets": [
