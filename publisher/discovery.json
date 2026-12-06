@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1796520599,
+      "checked_at": 1796522415,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1796520599,
+      "checked_at": 1796522415,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,7 +2350,7 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1796520600,
+      "checked_at": 1796522417,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -6713,7 +6713,7 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1796520602,
+      "checked_at": 1796522418,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -11202,7 +11202,7 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1796520603,
+      "checked_at": 1796522420,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -16379,7 +16379,7 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1796520604,
+      "checked_at": 1796522421,
       "latest_tag": "v0.26.0",
       "releases": [
         {
@@ -22048,7 +22048,7 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1796520606,
+      "checked_at": 1796522422,
       "latest_tag": "v0.19.0",
       "releases": [
         {
@@ -26729,7 +26729,7 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1796520607,
+      "checked_at": 1796522423,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -31386,7 +31386,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1796520608,
+      "checked_at": 1796522425,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -35755,7 +35755,7 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1796520609,
+      "checked_at": 1796522426,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -40564,7 +40564,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1796520610,
+      "checked_at": 1796522427,
       "latest_tag": "v0.4.1",
       "releases": [
         {
@@ -42637,7 +42637,7 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1796520612,
+      "checked_at": 1796522428,
       "latest_tag": "v0.23.2",
       "releases": [
         {
@@ -48996,7 +48996,7 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1796520613,
+      "checked_at": 1796522429,
       "latest_tag": "v0.24.1",
       "releases": [
         {
@@ -54423,7 +54423,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1796520614,
+      "checked_at": 1796522431,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -58670,7 +58670,7 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1796520615,
+      "checked_at": 1796522432,
       "latest_tag": "v0.6.1",
       "releases": [
         {
@@ -60945,7 +60945,7 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1796520617,
+      "checked_at": 1796522433,
       "latest_tag": "v0.25.2",
       "releases": [
         {
@@ -66538,7 +66538,7 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1796520618,
+      "checked_at": 1796522434,
       "latest_tag": "v0.20.1",
       "releases": [
         {
@@ -71549,7 +71549,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"5d0c2aec6d4d03f771c67fa750b2245c881d1666408e834bf122aa3fd86bf781\"",
+      "etag": "\"89dba76575eabee5066c58ff48308826e5a1c12510514e42d15b3c1d35eb0081\"",
       "body": {
         "assets": [
           {
@@ -71866,7 +71866,7 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"4aec0de44614c1f9741b2eb2f900052a996f5126d77ac09e1f005d94361dc4a5\"",
+      "etag": "\"0dbda72669bb49d23a11b1c9cac8a8694a5f6b53dde3dc780deb9769531353ca\"",
       "body": [
         {
           "assets": [
@@ -74019,7 +74019,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"db401462c815ef8e567eb21ba3c629aaab051cd2b702507330f34f2091a74279\"",
+      "etag": "\"58138e16a1da56f139a0b2712ed8b07f363395941f708ef847ba76ecba76f730\"",
       "body": {
         "assets": [
           {
@@ -74300,7 +74300,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"6c3126cf8517df4d672f2062d05e676ee0fb45259efbd742864404d7e2d29892\"",
+      "etag": "\"b0dec7bf60bb5fca31dfafb5c847cd2d72a10080d8201b347970d180a1cbef36\"",
       "body": [
         {
           "assets": [
@@ -75383,7 +75383,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"dccb81e18026730641969522d70020121ccb40307c63ee0141e2e314a59f619e\"",
+      "etag": "\"feada51237828dc5f2e173ffb0fef265a60d5c15f49984ef33f10695ccb09526\"",
       "body": {
         "assets": [
           {
@@ -75694,7 +75694,7 @@
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"183d4ef535bb802a65ccb0417cad582997f58589d411b7c37c16241cfef399f2\"",
+      "etag": "\"3a7be3e66afb31b52486c0221798aafa7d200ce4fd286f2effac8888bf8e24d9\"",
       "body": [
         {
           "assets": [
@@ -81459,7 +81459,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"a88a7cb7d7f6563686006f7c440ee549e2083fb9e562a1171245422631fa8ddd\"",
+      "etag": "\"5521cef4b2da8eed7930c623c22771cf2495500d5929a96299273b1803cfc693\"",
       "body": {
         "assets": [
           {
@@ -81770,8 +81770,220 @@
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"7c69910a95f98e3e0d5a581806ee0fae232d82f220a84b4b1044d74634914275\"",
+      "etag": "\"55fa138295868360d1781cf4a4ff92147d6a3cb3307a8e518781bccd0d7d36c4\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.AppImage",
+              "digest": "sha256:845f47389d79ef80f38d96563d6de60dc187a20353524a1767911faaf9508c70",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.AppImage",
+              "size": 122792456
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.AppImage.asc",
+              "digest": "sha256:1faafd83626aa9ea06b009beb438d03cf79279af3ad68437c883c25f9a357a29",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:b2f0569d8ba804461e0ef1594f99d240276c5bc767907b437b50c4865512f122",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.AppImage.zsync",
+              "size": 210193
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:9d0725941ce238b68f5a24aca6b201b9e82aff948913f01cb1f5083fa73a9c07",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.deb",
+              "digest": "sha256:b70dfe4a92771e0cb41e823c90cc2b997c7292657e0bd69a370bb14a0695440b",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.deb",
+              "size": 134861482
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.deb.asc",
+              "digest": "sha256:8290d81a1c38f992de161054a8abbb5b19191e62335f07a7dbb3bb26d4e74fdc",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.flatpak",
+              "digest": "sha256:651853d20a6be3c16ceb6e3493dc7a70c1fd9ca9e2afcffb2e45fa906b977464",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.flatpak",
+              "size": 85062432
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.flatpak.asc",
+              "digest": "sha256:c73fbf182ab6e488972932ec2ab89e09a923992781e770a28a17c7040a1d7754",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:75b2085c2c58355b22e9d9dd4262075f9982b839d0dfb21509cad382b8bc8971",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.oci.sig",
+              "digest": "sha256:cdce1c7d4902b787fd92f2ea0b57bb8ba460d83692e79e1d17b97c12b0cbef8d",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.oci.sig",
+              "size": 385
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:78b704ef722e45842d0ddfb56e62397086840f6792cd961705027513e3690e19",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.pkg.tar.zst",
+              "size": 94147095
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:a2d320aded9a34f72ea9a5a043b855a06b5d2dff9082ce31629fb044ca5331a5",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.rpm",
+              "digest": "sha256:894ce5fa802306420ceb1f3b52f901a4b61fc9eba3f05e0ba4297eb69c948a60",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.rpm",
+              "size": 134084629
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.rpm.asc",
+              "digest": "sha256:94f146a919220a52476d2c578cff339b19f3a413aedbfe9d02386376026bff86",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64-nightly.tar.gz",
+              "digest": "sha256:6b023bf14d6a418d6a2104acda6f9356687dc14d294d7b3c7f17408bced78add",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64-nightly.tar.gz",
+              "size": 95028774
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64-nightly.tar.gz.asc",
+              "digest": "sha256:3c545b83e86c3d3333b1aba235f5f02b9203c43aa42ea67d870f396caab9195f",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64-nightly.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.AppImage",
+              "digest": "sha256:c1455b47dc29d99223f1100e8c5aa657a32498782a0b4bbdc12895b9b2703c00",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.AppImage",
+              "size": 127273464
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.AppImage.asc",
+              "digest": "sha256:2e6b65363c94a5370541029ac55f65a4638e2f1e8f306b304c589f20e1e5bb00",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:a966d0a3769ae95918bc970ff69a58d2ec1e36ac6721ddbce94bcd33de6c85f9",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.AppImage.zsync",
+              "size": 217849
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:e31b2739a5cb821d6bf500dd3690becce3b6e66844d3a5242eb23cbc902e66d8",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.deb",
+              "digest": "sha256:b0548231347f0462be48a22a09858b7463654cc72eb0e1171094c9a054e9b78c",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.deb",
+              "size": 139384484
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.deb.asc",
+              "digest": "sha256:c778847954e9caaabd56a7c295277f09a4e84ff87b89f83f18ffd5e9e27eb180",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.flatpak",
+              "digest": "sha256:0fe8ad40267d4b3953767066bcc5ec044c6729ee17c38b4bd017672d5b48edc3",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.flatpak",
+              "size": 90176368
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.flatpak.asc",
+              "digest": "sha256:e80936455d3473159aa4b5f8db8389f502e766ead548fa53e818cfd3fa04d996",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:38ef3fa80b4b1767d3e891dff519b97028317066e50ea7ef8a2d7933577c971c",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.oci.sig",
+              "digest": "sha256:000816e7676267d66faa3238ff10102ad708a3b32034b3e9a893f868b484efc2",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.oci.sig",
+              "size": 388
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:4268ca6e9cd00965fc3243e00724855f03fe193dec3ece7dea2633eb0a2cbf4c",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.pkg.tar.zst",
+              "size": 97135050
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:66c7e1e285275d2348057c83df0021fcf278ec48b745f19df11cce13fa4f67df",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.rpm",
+              "digest": "sha256:507bf9ae3ea92ba84767f319b415bd6f0e71626739b582439d6f936c3f4e1db6",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.rpm",
+              "size": 138753070
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.rpm.asc",
+              "digest": "sha256:bfbb1b35c8e9a2416e66bb71ac24a0f0406fa4376d73257898e0dabb1f5ff8e0",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-macos-aarch64-nightly.zip",
+              "digest": "sha256:1b47d1d24a5eb0469709b35a497008dc6d59ec1a17a6a43ba6c1de375f1328e9",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-macos-aarch64-nightly.zip",
+              "size": 85939457
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-windows-x86_64-nightly.zip",
+              "digest": "sha256:bcceedfdd26e9eee79b845c14e898cb41974921ed76c90d97377568388be1cc3",
+              "name": "deckcraft-0.20.0-nightly.20261206.47591050947.1.g053061d820d1-windows-x86_64-nightly.zip",
+              "size": 85891654
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/NIGHTLY.json",
+              "digest": "sha256:c06a7aa49f724964438491f210b17a9306aa917bac2d8bf657ca493dee4a8acf",
+              "name": "NIGHTLY.json",
+              "size": 12477
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1/SHA256SUMS.txt",
+              "digest": "sha256:e540f80a75dd8a8f7e6ab77198245d5d718555aeb180c9ff3945955c8768d367",
+              "name": "SHA256SUMS.txt",
+              "size": 5007
+            }
+          ],
+          "draft": false,
+          "name": "deckcraft Nightly v0.20.0-nightly.20261206.47591050947.1.g053061d820d1",
+          "prerelease": true,
+          "tag_name": "v0.20.0-nightly.20261206.47591050947.1.g053061d820d1"
+        },
         {
           "assets": [
             {
@@ -87361,7 +87573,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"9af76539df5e01ec86d5b8045e49255ee1930e35a15d1c8e4ca3ac7d17370a9d\"",
+      "etag": "\"fc7f63441c6fa38ecefd8bb7fde9e5a0c07e3e17bddb220ecad25d294bc44473\"",
       "body": {
         "assets": [
           {
@@ -87672,7 +87884,7 @@
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"4e7445113ed96015e26fac6d768da838ff4b2dfececabdde38a2908eeabd50ad\"",
+      "etag": "\"acb6f1754a4ad453abfc4c3fd54c48166840217c5fdee29c907672e88ac1b748\"",
       "body": [
         {
           "assets": [
@@ -93783,7 +93995,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"2099fb29868c1d35502d8500fe5ca1dd261cb7b7cfff7b237b6a485fc83aa8bd\"",
+      "etag": "\"7027d44ede4478b3e9466ff78a45f5bcf2e4a597a80b6c7b05bb51962e269872\"",
       "body": {
         "assets": [
           {
@@ -94094,7 +94306,7 @@
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"c868567b2be3d4021dcb6d9c0c46b9741c01344ecbf58d9cac9b164caff4e0d8\"",
+      "etag": "\"22186493361a2411001528e32f2219c8cac529b5ad32d60e46dbae0361565731\"",
       "body": [
         {
           "assets": [
@@ -100653,7 +100865,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"88c9b0d77a314e9b1a152fe7cd4c9071a1c3d9c9461d6dcd9ba618221884fa53\"",
+      "etag": "\"2e2aae8749aeed95a1696796d974e1daec6bdc79996e1823dbfcf4dc0a41e19c\"",
       "body": {
         "assets": [
           {
@@ -100988,7 +101200,7 @@
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"ea5e8870b5104e9e20b545b72f64a2bbead63ef3f308e4553d5052965a14ba76\"",
+      "etag": "\"9051001585c27f73ded48c0f8d131df6d0730248c6ca31dae557263027ed4685\"",
       "body": [
         {
           "assets": [
@@ -106179,7 +106391,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"1221ba92affc361fa1214b3184576fffae1acb1f91b37ac3b7dc796240482cbe\"",
+      "etag": "\"96275021938b7d146482a0e224f595e20a6f05a9f54acea6f25f1a11b80e845f\"",
       "body": {
         "assets": [
           {
@@ -106490,7 +106702,7 @@
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"56d6238c4de371c201c8940338059764f9674f0a058b7ab69d4e8af9e9acc0c6\"",
+      "etag": "\"b2a9f01f5abc06bd9142ac6e17abf514ce88a985ffca3a2ac39967ccd9d4442e\"",
       "body": [
         {
           "assets": [
@@ -112037,7 +112249,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"7090dab48f113217f947f3bd18ac97f856b53135de72ff5c8bac04fa1afe4f29\"",
+      "etag": "\"9656538f6b62ce5c3320d8850d5db77ff011d1f75cceeefb7634ca771e2fb4e5\"",
       "body": {
         "assets": [
           {
@@ -112348,7 +112560,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"43685a999b164ffef2435a9207fcae3d3aeabaf8c0f6baf20dccf297a2830167\"",
+      "etag": "\"3fdd7c667d1073f3704333092f9a51ddac44b9670cf3492c2aa3736a34bd7825\"",
       "body": [
         {
           "assets": [
@@ -117483,7 +117695,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"7b90ff5ff673f600f4c9d2ffac9b084c3907e39992b49ea077670e8c06b4ba1a\"",
+      "etag": "\"d885b2a2c4d10125e8bb45be0bc955e1953c514b3b4787e7cb65ef6a2b067241\"",
       "body": {
         "assets": [
           {
@@ -117794,7 +118006,7 @@
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"c0bdab7a2ccb572a2841ceef6282ba82b3db9584ea9d0ed16b43445d9aeba338\"",
+      "etag": "\"1ac6a04d26a0b5f8bf9d43505db270aafa915f88e0b8992b6659323e7e3b63ce\"",
       "body": [
         {
           "assets": [
@@ -123237,7 +123449,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"cbc37e84a2f74cab42d8974959c791f2673f90062670f007066aa39cace3dcaf\"",
+      "etag": "\"6adf8782ea60654ffebabd32accf05f5b9e50f061701cbf953e8df9b7a7cfe96\"",
       "body": {
         "assets": [
           {
@@ -123548,7 +123760,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"90491651aae7bd76c5c1902cc309235487fe9dbc6094749d1adfbbb7fac7caac\"",
+      "etag": "\"cc769afa5139c6e96c9a68b89b58b2f67b66d5be2921ef200399ad406d9522ae\"",
       "body": [
         {
           "assets": [
@@ -126343,7 +126555,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"b28b43cdd404d7d3ee063865fc32ddd9d17deabd994373695233e27537948e18\"",
+      "etag": "\"28a5822d28fcf7a422e8391a17baa0e55beaff07adda6abd0793f84714bd8909\"",
       "body": {
         "assets": [
           {
@@ -126678,7 +126890,7 @@
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"18b4a738148ca5ede8ae7006faf279f9a4355768e32ea8f294fc84251af192f7\"",
+      "etag": "\"09aa3b8964d7c76f3ce27e203577c4298a6c36ea6f3f251652dd5ce6681d53eb\"",
       "body": [
         {
           "assets": [
@@ -133671,7 +133883,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"72277098a88ba28b40c8deb2daca1f2c015c0075d83f28ece47e6cdeea4aaaa5\"",
+      "etag": "\"bf0893c2d26bc35dbe5c3c5e340f6078420aff23bac0124f41c7619f48f5fdff\"",
       "body": {
         "assets": [
           {
@@ -133994,7 +134206,7 @@
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"13e5ccb7457f4afad3ec833af7e8d99d028e7fb5b111102f6eb050e9a1f05cae\"",
+      "etag": "\"f42b5312b5627114a21deb4074491a2719ae8a8be951169bc57bdebd8489415b\"",
       "body": [
         {
           "assets": [
@@ -140311,7 +140523,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"efa15ab9ec5a84117d4ea4197a7a1de2c7c80062be0996f23735df503e4a1f7b\"",
+      "etag": "\"f6a033f844c25ef2788eecea181575d95af83a434e2ef3c13cea947e0aa1fc3f\"",
       "body": {
         "assets": [
           {
@@ -140622,7 +140834,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"06f78844acfe4c152453b31c6e5a1e33860955e588cc8212a1e92b97d3a1b6b4\"",
+      "etag": "\"dad13b6ae8ccb6eaa305361a3c4edf635da2a5e028e34fc74d11253734b669d8\"",
       "body": [
         {
           "assets": [
@@ -145547,7 +145759,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"d2d45ad7cd7451b917209d949cd9dfa35fd9ec6e4e2793c1da0b9c28bed6b983\"",
+      "etag": "\"d9e2b0f272674e33cce7cdba5403379451f6d93a9177a003e28b9af50a4eff26\"",
       "body": {
         "assets": [
           {
@@ -145858,7 +146070,7 @@
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"c6197e44ddc1694d2c6b04c79143e7a776a13f4988dc99956419277c39309d33\"",
+      "etag": "\"68a797fd3701787738075e0ffc27b9ed499e0dda985154a38e46dc2d81bcaf26\"",
       "body": [
         {
           "assets": [
@@ -148599,7 +148811,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"3ab9137da5526986391ff86393ad0c6fc4e2a2ba15380af325b937d099c49350\"",
+      "etag": "\"a876d01249b41b9b8e033be0baa524ab0c6d545aa85d83d6f8392fe6ccd356d3\"",
       "body": {
         "assets": [
           {
@@ -148904,7 +149116,7 @@
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"097d466dafcca02354dfe5d2ef4458a4ad87210b56eb01e6c3b86a7d4fc813ec\"",
+      "etag": "\"1081f11674bd31ab3ffa95da4986cfd848d2cb28dc02118fd45ea4b95530d0ce\"",
       "body": [
         {
           "assets": [
@@ -154919,7 +155131,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"e5e06f02cc169b847a761112cba563afd86fb6451be003bbabedc6c16a4aaaca\"",
+      "etag": "\"a0529e40e37c9b9e70d38bf74d0b881657dbdc95eee7a3c050583cedd022736c\"",
       "body": {
         "assets": [
           {
@@ -155230,7 +155442,7 @@
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"8c550bd731768881faad9dc43c4b2cb0baee0583d2fc020c84a91a9b3feba8a1\"",
+      "etag": "\"c93a8ecc0d81a21801c33e4cb4d6f1fdc42755869d7326f25bb4dc3d4baca2d2\"",
       "body": [
         {
           "assets": [
