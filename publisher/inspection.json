@@ -18634,6 +18634,34 @@
         "inspector_version": 1
       },
       "used": 1796615312
+    },
+    {
+      "repository": "storytold/filmcraft",
+      "evidence": {
+        "tag": "v0.21.1",
+        "asset_name": "filmcraft-0.21.1-windows-arm64.msi",
+        "digest": "sha256:5214fd1b8eed49399cdbbd6146e130f2f4bf663da72f57aa06e40a779e8f3a49",
+        "size": 95416320,
+        "os": "windows",
+        "architecture": "arm64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1796620740
+    },
+    {
+      "repository": "storytold/filmcraft",
+      "evidence": {
+        "tag": "v0.21.1",
+        "asset_name": "filmcraft-0.21.1-windows-x64.msi",
+        "digest": "sha256:a20b6717396d9cac5393b099df5d7d8067358a57dfed77cbbc69edc7eff36f67",
+        "size": 100470784,
+        "os": "windows",
+        "architecture": "x64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1796620740
     }
   ],
   "attempts": {
@@ -19036,6 +19064,8 @@
     "storytold/filmcraft:v0.20.1:filmcraft-0.20.1-windows-x64.msi:sha256:165c0f333d995ced16c0b0ebc0b29cc9b7ad358bc812c705659d78e59aa25449": 1794444858,
     "storytold/filmcraft:v0.21.0:filmcraft-0.21.0-windows-arm64.msi:sha256:850a2aed5bff6376b3cc3a06184ecbcd43477821f6250ff8169f3b17baa8e669": 1795906695,
     "storytold/filmcraft:v0.21.0:filmcraft-0.21.0-windows-x64.msi:sha256:9e43ee0234aff8a0002077cfa96d56dee9c18e2b8546ba7fad0a3b28781c158f": 1795906697,
+    "storytold/filmcraft:v0.21.1:filmcraft-0.21.1-windows-arm64.msi:sha256:5214fd1b8eed49399cdbbd6146e130f2f4bf663da72f57aa06e40a779e8f3a49": 1796620739,
+    "storytold/filmcraft:v0.21.1:filmcraft-0.21.1-windows-x64.msi:sha256:a20b6717396d9cac5393b099df5d7d8067358a57dfed77cbbc69edc7eff36f67": 1796620740,
     "storytold/filmcraft:v0.4.0:filmcraft-0.4.0-windows-arm64.msi:sha256:25692fdf0a0f2ab4a43e07ca68f4adb2b3b4f457ba397c75efe78e5051f75164": 1793539920,
     "storytold/filmcraft:v0.4.0:filmcraft-0.4.0-windows-x64.msi:sha256:edd03e2d3d7d495596677a1cd1faef037387300ab485ffad9ae51df593a2f931": 1793536359,
     "storytold/filmcraft:v0.4.0:filmcraft-0.4.0-windows-x86.msi:sha256:d3faca4015a455b8cd56c00e5a04f4007ee80115f180839135c1e650cccf27b9": 1793536359,
