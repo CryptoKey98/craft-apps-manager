@@ -18690,6 +18690,34 @@
         "inspector_version": 1
       },
       "used": 1796642616
+    },
+    {
+      "repository": "storytold/materialcraft",
+      "evidence": {
+        "tag": "v0.5.0",
+        "asset_name": "materialcraft-0.5.0-windows-arm64.msi",
+        "digest": "sha256:b11f3df80cfa3003983477f7ff8a540b05c7ff6d72a57af5b1f6e67491c6ace7",
+        "size": 72392704,
+        "os": "windows",
+        "architecture": "arm64",
+        "policy": "machine_only",
+        "inspector_version": 1
+      },
+      "used": 1796646268
+    },
+    {
+      "repository": "storytold/materialcraft",
+      "evidence": {
+        "tag": "v0.5.0",
+        "asset_name": "materialcraft-0.5.0-windows-x64.msi",
+        "digest": "sha256:7b4ff188cc343af94f34480408f6625b8a6b1de621ca495b776d1b26d92078b0",
+        "size": 77135872,
+        "os": "windows",
+        "architecture": "x64",
+        "policy": "machine_only",
+        "inspector_version": 1
+      },
+      "used": 1796646269
     }
   ],
   "attempts": {
@@ -19256,6 +19284,8 @@
     "storytold/materialcraft:v0.4.0:materialcraft-0.4.0-windows-x64.msi:sha256:5d130af5b35dd05bd2edaa15e4716011d3965a9c273f6b86157413fc821dea5b": 1794419348,
     "storytold/materialcraft:v0.4.1:materialcraft-0.4.1-windows-arm64.msi:sha256:f7cf36ffc532571b628217f84a0ec2a90764c94e42aa2ed7aa03d53c8ba8ef01": 1794447858,
     "storytold/materialcraft:v0.4.1:materialcraft-0.4.1-windows-x64.msi:sha256:542a7334778e258c0c5428dfad2f97dc898212019bb8cdebf6bc4596c6705688": 1794447858,
+    "storytold/materialcraft:v0.5.0:materialcraft-0.5.0-windows-arm64.msi:sha256:b11f3df80cfa3003983477f7ff8a540b05c7ff6d72a57af5b1f6e67491c6ace7": 1796646265,
+    "storytold/materialcraft:v0.5.0:materialcraft-0.5.0-windows-x64.msi:sha256:7b4ff188cc343af94f34480408f6625b8a6b1de621ca495b776d1b26d92078b0": 1796646268,
     "storytold/pdfcraft:v0.1.0:printcraft-0.1.0-windows-x64.msi:sha256:1a23926d7e3c9cb80c4a5aa8aab6895e878abf5848c6432c34f57f7c6271df9d": 1793536526,
     "storytold/pdfcraft:v0.1.0:printcraft-0.1.0-windows-x86.msi:sha256:6bed6230b1f56744edddb64eb858e9365d6a206d2769bc995e075072dadf6835": 1793536526,
     "storytold/pdfcraft:v0.1.1:printcraft-0.1.1-windows-x64.msi:sha256:bebb6f86b9f5ab311856213fe9c9bdbcce1dadf021a611e147be882b8a432e04": 1793536524,
