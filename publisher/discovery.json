@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1796611621,
+      "checked_at": 1796615287,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1796611621,
+      "checked_at": 1796615288,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,7 +2350,7 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1796611623,
+      "checked_at": 1796615289,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -6713,7 +6713,7 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1796611624,
+      "checked_at": 1796615290,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -11202,7 +11202,7 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1796611625,
+      "checked_at": 1796615291,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -16379,7 +16379,7 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1796611627,
+      "checked_at": 1796615292,
       "latest_tag": "v0.26.0",
       "releases": [
         {
@@ -22048,7 +22048,7 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1796611628,
+      "checked_at": 1796615294,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -27061,7 +27061,7 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1796611629,
+      "checked_at": 1796615295,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -31718,7 +31718,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1796611631,
+      "checked_at": 1796615296,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -36087,7 +36087,7 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1796611632,
+      "checked_at": 1796615297,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -40896,7 +40896,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1796611633,
+      "checked_at": 1796615298,
       "latest_tag": "v0.4.1",
       "releases": [
         {
@@ -42969,7 +42969,7 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1796611634,
+      "checked_at": 1796615299,
       "latest_tag": "v0.23.2",
       "releases": [
         {
@@ -49328,7 +49328,7 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1796611636,
+      "checked_at": 1796615300,
       "latest_tag": "v0.24.2",
       "releases": [
         {
@@ -55075,7 +55075,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1796611637,
+      "checked_at": 1796615301,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -59322,7 +59322,7 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1796611638,
+      "checked_at": 1796615302,
       "latest_tag": "v0.7.0",
       "releases": [
         {
@@ -61905,7 +61905,7 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1796611639,
+      "checked_at": 1796615304,
       "latest_tag": "v0.25.2",
       "releases": [
         {
@@ -67498,9 +67498,317 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1796611641,
-      "latest_tag": "v0.20.1",
+      "checked_at": 1796615305,
+      "latest_tag": "v0.20.2",
       "releases": [
+        {
+          "tag_name": "v0.20.2",
+          "name": "WordCraft v0.20.2",
+          "draft": false,
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "release-signing-key.asc",
+              "size": 803,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 5076,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/SHA256SUMS.txt",
+              "digest": "sha256:501f2394772ca18b7a67e9e342505e8b87a9774eb6734cc8701072f7b2393ad4"
+            },
+            {
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/SHA256SUMS.txt.asc",
+              "digest": "sha256:ce1751976da3180ddf8f3f44d1e7d079ccf4bfa6aa332511afab736eb07fd828"
+            },
+            {
+              "name": "wordcraft-0.20.2-freebsd-aarch64.tar.gz",
+              "size": 160895827,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-freebsd-aarch64.tar.gz",
+              "digest": "sha256:57f0819aa38d7dedb9215e6aa1cc5265e3781b43b0aa7a227b291521485750aa"
+            },
+            {
+              "name": "wordcraft-0.20.2-freebsd-x86_64.tar.gz",
+              "size": 169568993,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-freebsd-x86_64.tar.gz",
+              "digest": "sha256:833624896cd026fe753425dd97f974cb06dd5a9817578f33781127b8e86f8231"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.AppImage",
+              "size": 152693256,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.AppImage",
+              "digest": "sha256:cbc851fd51869ee57a9d3f577bc36ea18dd1e567ce8b6fcba8a5ed815a117bb5"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.AppImage.asc",
+              "digest": "sha256:63872221e40a8eb9b93b6ecd9d2992a92b2fdc384c5dd56b3f73c67c69a0fddb"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.AppImage.zsync",
+              "size": 261203,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:2410734e679f1551682badab2ac7ab421ab4233da7bea198be4d2db1751d90d3"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:3d6a303915a6e8489706646ebf84157a76c78fd13e973e759ebe9dd55b9a94bc"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.deb",
+              "size": 168957560,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.deb",
+              "digest": "sha256:bf499d98ac2e2486ecfdaf667c83513866613281161d500c43fef46b3e9af9ba"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.deb.asc",
+              "digest": "sha256:64ee194447b517bad98a0189cc3d9c25e766fb87d23aeae9eedc922c48e50cb4"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.flatpak",
+              "size": 104109256,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.flatpak",
+              "digest": "sha256:d572554174b0dc7a936372ea8fdf309448896f5bf6f5d0f89df775dcfa147374"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.flatpak.asc",
+              "digest": "sha256:05c0c367379e8c85409e76071954c0418f32de2a6de98739e1246f5b636c46a5"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:c31617ab0c9224b32279a82d0e85169afc0027f331c5af5f7ca4b763b1119b80"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.oci.sig",
+              "size": 384,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.oci.sig",
+              "digest": "sha256:faf15cd5e99d20143b4619d2f7ea4e1548d2ba6020ba429c5667223c78307970"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.pkg.tar.zst",
+              "size": 115548004,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:4a0cde36fb0e62d0b6770db2d0078df04a142d180c38bfe9fac63fc89aec4849"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:81e587c99337ad554b5213d4a40e63bd20458cfbb5143d2059208e39cee7a040"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.rpm",
+              "size": 167692525,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.rpm",
+              "digest": "sha256:7168fce7fe26c60211cb0565c24ddeb5f7a4517d93c59f30082a171766cb2d0e"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.rpm.asc",
+              "digest": "sha256:56b55644445b8509b8b3ddda27f8c0135bcc29b6a8de80963c566e2cbe665374"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.tar.gz",
+              "size": 163993566,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.tar.gz",
+              "digest": "sha256:cc0e304576cfc5da76abf690736401f1a6d89edcca015fc7069a4a95a382281b"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-aarch64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:bd56aa81ea8982e9e027d7cd920f82bb1d0afcfd25f34866730f386d8b96111b"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-riscv64.deb",
+              "size": 172554244,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.deb",
+              "digest": "sha256:b964d5734371fd8d6e9db9a91ab2057e37223b937caffbfa4881d648a6cd4beb"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-riscv64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.deb.asc",
+              "digest": "sha256:92cf63f9a770abf0a42e8a14ae2760183f5bedb1a33ecea3c6350d7db94a0fec"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-riscv64.rpm",
+              "size": 171936069,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.rpm",
+              "digest": "sha256:0286551730e408ccc9d4b9e2d0f9e3903a66bad8a960258c41a5abe7aed93980"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-riscv64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.rpm.asc",
+              "digest": "sha256:c87aaa15ed2521961902d6deb423678b67e0f19c5638f9600b09e4b3f7c18611"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-riscv64.tar.gz",
+              "size": 169639588,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.tar.gz",
+              "digest": "sha256:15ea72ff84c1f75e412eb3da68fbc091c9ef6d60a1582b1a2a217cf9cc6f1d37"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-riscv64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:1e5f404c8a8551c8360440f6091208a7b84d5ada616846caf302582eeedfb752"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.AppImage",
+              "size": 158452216,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.AppImage",
+              "digest": "sha256:d93a0786df18ccf1721329fb8f7ce6e8e5b55b69183030e2f807587cbea7f490"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.AppImage.asc",
+              "digest": "sha256:7153b66b408597afbb5c52a93435a20fc7cdc974b0612187db595101226545de"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.AppImage.zsync",
+              "size": 271043,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:397c0bc93d45ae2ea227a0e8133df41f979ca1747398a5e0d37816b8942d8b62"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:8eef32d842c5212375f78fa0b8cc2f729f85abf3889901067d81f262859fc982"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.deb",
+              "size": 173239798,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.deb",
+              "digest": "sha256:f35e9dce099a5cb04833e6f75356900244df3cdf803bb58602100db98916ccf5"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.deb.asc",
+              "digest": "sha256:eae4da153efef2cab56c315b9837a7fc21a9326023e6c1c019054f5d7c19c54b"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.flatpak",
+              "size": 110892880,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.flatpak",
+              "digest": "sha256:a1da05692b8b7f1381a6c6c76aafd6cdc48b7f57facbe6f230f0896afc8fe80c"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.flatpak.asc",
+              "digest": "sha256:911e611b3fd0d4c8bc0243829c3718ed591ec1d56e10880206549fab17f4ee60"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:1086e64c960a3a94a9070afc339f7e7209cea5fe5720195f429ac2febfb94261"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.oci.sig",
+              "size": 387,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.oci.sig",
+              "digest": "sha256:053e822b3ab5bb4159a2bf92e9e15fc0de038d029d20e737db4e18ac14f89a39"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.pkg.tar.zst",
+              "size": 119295738,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:0b3b5e7863bb073fb5a0c4b55c86ba7a6d3c70858cb6d28097cc364ef9e6d4d7"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:3b752678169a1b3e103f70d66b6b07e4e97976069b3429bb6944dac54e2b9c75"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.rpm",
+              "size": 172231312,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.rpm",
+              "digest": "sha256:647facdf7316ffd9835e235e51fab3d7a8a2585ebb4f9cad14ea2dec21607a37"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.rpm.asc",
+              "digest": "sha256:7882cc4472d9cc8cb4099996bb6a50f7b9c4ac189f2071427fb1485d8266ca76"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.tar.gz",
+              "size": 170177192,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.tar.gz",
+              "digest": "sha256:90052c33b18bedfbbb1c767b1a2a9621be210aefa13804f2ca589591b659339a"
+            },
+            {
+              "name": "wordcraft-0.20.2-linux-x86_64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:78be58f0f21677581a66aabad1ace2b8617b8be082c3b952ee0493114d92f731"
+            },
+            {
+              "name": "wordcraft-0.20.2-macos-universal.dmg",
+              "size": 346013201,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-macos-universal.dmg",
+              "digest": "sha256:51e4acf47bb1bf7e52dddb92daab16624b34a36ffbd474a85c43243f9a907362"
+            },
+            {
+              "name": "wordcraft-0.20.2-windows-arm64-portable.zip",
+              "size": 162180315,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-windows-arm64-portable.zip",
+              "digest": "sha256:1335296376f5135f41bfffdf6ed905cfd9bb309550069b32238d5933c619bfe7"
+            },
+            {
+              "name": "wordcraft-0.20.2-windows-arm64.msi",
+              "size": 125407232,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-windows-arm64.msi",
+              "digest": "sha256:d45c00cd3b2437db43de5a6768f11a4ced03b053a93934ce7d44bb8e8db9581a"
+            },
+            {
+              "name": "wordcraft-0.20.2-windows-x64-portable.zip",
+              "size": 170201006,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-windows-x64-portable.zip",
+              "digest": "sha256:61aa4f12cad10e06ad5366cc25415d264dbde8d8c5a395e1fecb9677afc8893c"
+            },
+            {
+              "name": "wordcraft-0.20.2-windows-x64.msi",
+              "size": 133136384,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-windows-x64.msi",
+              "digest": "sha256:bd3a4cb44923aa285b61489fe14d70a2070bdbb08b4dd556e4e266c08f26df61"
+            },
+            {
+              "name": "wordcraft-cli-0.20.2-macos-universal.zip",
+              "size": 119264190,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-cli-0.20.2-macos-universal.zip",
+              "digest": "sha256:fe1eb0b997a12a5d21b9c5b1d8f67254ef26345026ca778d6f15b28279368977"
+            },
+            {
+              "name": "wordcraft-web-0.20.2.zip",
+              "size": 42526290,
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-web-0.20.2.zip",
+              "digest": "sha256:c77ff469f15e4e998dabd7dfacd8f2b9b3cec2fdb88309b9dc3bd96dcfc6ad63"
+            }
+          ]
+        },
         {
           "tag_name": "v0.20.1",
           "name": "WordCraft v0.20.1",
@@ -72509,7 +72817,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"4f24c15f296e9afa83f3b05b91f4cb1691f5ff84b007bb0a13bdd1a9b42e73ed\"",
+      "etag": "\"af1c2edf220c95b1e20454d48056c99259f35e217e574870e18ab7a0a2f42d6a\"",
       "body": {
         "assets": [
           {
@@ -72826,7 +73134,7 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"49f1badc5c609b56dd5e403115f3aba1a1a3b2e42bbd4ee09e590e5450bbf895\"",
+      "etag": "\"ea4277c93235960a7639e40fd79b940fa49fd4c91ef9d07297aab3e3b7f60fe5\"",
       "body": [
         {
           "assets": [
@@ -74979,7 +75287,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"ad7e1c65f89aacc9fb2c214d93d5cd390a0e4bdd24595a5a003b5939fa5ef55b\"",
+      "etag": "\"17164ddc281feadb86fef319cce501b0e5c7df5ae98610a11b76a4035bab75a4\"",
       "body": {
         "assets": [
           {
@@ -75260,7 +75568,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"d153c29abe5d4852686ce07d47e25eec25b13626de164a7bd5fd50b3eacf3eff\"",
+      "etag": "\"fc43a2abdb3a1e05860d90a18fe1875944c0f0cd724381f8a8ebda12b9f51370\"",
       "body": [
         {
           "assets": [
@@ -76343,7 +76651,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"cb3d3a7f4d4f0120e80354b12c10f601ab53e3c048e1f6c0e641574ea2069776\"",
+      "etag": "\"9498ad4d933ec67c2103a71cc0f32161dfa3bb9c1ecd8bb95261aca7cf490d0a\"",
       "body": {
         "assets": [
           {
@@ -76654,7 +76962,7 @@
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"9af30c9d4a8cc2190448be974b27fa78241fa700a989f04b45d9da5cb0dcab65\"",
+      "etag": "\"55ee8cd60336d73b6fb5ccb449c39634077b49317c8f2dc4d6a92d8bcc6c7cba\"",
       "body": [
         {
           "assets": [
@@ -82631,7 +82939,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"deabc59a723fc17336ca86bc00153b622c5d1fe1d3883e68a767042b1d82d063\"",
+      "etag": "\"04ff36250cab6509e0f3a2759cd8ceadc3a35597d70e82e144e1d4400e1fd6fb\"",
       "body": {
         "assets": [
           {
@@ -82942,7 +83250,7 @@
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"aafe6340021184d2103ba8fa57dd6b21b5a4870fcf8b0d28de329cc3fe67ecfd\"",
+      "etag": "\"4da12b3ea7bffe7496f74a8cdf68447de8dceed03591f52dc1f9b4a41cfe17f0\"",
       "body": [
         {
           "assets": [
@@ -88745,7 +89053,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"5a5a4f9ac36795c3904e6dde0368f239b3f74eb273ff9eb8e8678be96747a83a\"",
+      "etag": "\"ae5df53c10762c1095001a6c8889d4ecc0cb1a8e09226a79231b8f22f5d0b447\"",
       "body": {
         "assets": [
           {
@@ -89056,7 +89364,7 @@
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"a88f2295c41946ee31fbcf85fb21f4dcd6bfb1fdd697d425c0800d97834600f5\"",
+      "etag": "\"bab8aa8279081bce5862193b9eb2e6805799016d4d47e5c5bf3df6f2f30c43fb\"",
       "body": [
         {
           "assets": [
@@ -95591,7 +95899,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"ccdc8a6c13565281de0898c555179f6335a7ebfe032826c59661ade334f109f2\"",
+      "etag": "\"a6a160a71e6a91bd03ef76c3710d428718ea3d6a142be0869672ae969de5735f\"",
       "body": {
         "assets": [
           {
@@ -95902,7 +96210,7 @@
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"3fa91b016764ec8817d9e6245e8bcbb7b16eda405eded5a1319fe9e914c375d5\"",
+      "etag": "\"d194a90ca7eb6a9389c272e1de824e47ed2b149660918dde58d8470b9fd05296\"",
       "body": [
         {
           "assets": [
@@ -102461,7 +102769,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"7a80137fec7f1b1be1c32de38df77e8356efe4f573642a20718bc76de1b78019\"",
+      "etag": "\"95f491720601ce412e8e8282b62b4849cc2b84013d351ac1be0017c81bee237a\"",
       "body": {
         "assets": [
           {
@@ -102796,7 +103104,7 @@
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"05169db7825cb81508183cf38e8d514b9c310a413b4952ae59b92bb95ae5b0a3\"",
+      "etag": "\"abf7bcde02abf2d0f8e41bd70ee950452e99a8dce512dfc77c82128c41d2ae48\"",
       "body": [
         {
           "assets": [
@@ -108319,7 +108627,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"eb1a612f7c08ac07966ff75ae154f84af57ed43dae5728480f5b08141a807848\"",
+      "etag": "\"ff6487ecc11f92bf2ade9c53081ed69bcbc4dfc277c6789eb620c412e2cfaca3\"",
       "body": {
         "assets": [
           {
@@ -108630,7 +108938,7 @@
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"06b675b28a8c5bd14fba7870ccaade7ead31fb6f0fd164c093f9b115f8644d67\"",
+      "etag": "\"3e9529c604d7a9bdaf04e62ebff9f1ca2cf6a6322231c4ad0edaf9b339ae0b80\"",
       "body": [
         {
           "assets": [
@@ -114177,7 +114485,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"7e5a3bc095a3b8109b79bece0fa35b6268c62d5e52e5d724fabedafb008c779e\"",
+      "etag": "\"826adb6f1091a99af45ea436bbf0b026e5eac71b1e9fc56493bcd8257ee510eb\"",
       "body": {
         "assets": [
           {
@@ -114488,7 +114796,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"cd56124f60ef57c1b9565a7dfc4a862513d6b23d4109184303fbc7dbae524cbd\"",
+      "etag": "\"670662f5e816d3a17c8caec56063920f39b65b56a43d4926d49186be8dbaaf32\"",
       "body": [
         {
           "assets": [
@@ -119835,7 +120143,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"871bdcc0e7af70ff20bef6c89150c7bd280871c89207462ac2c877ceb639a983\"",
+      "etag": "\"0c2af096e7ce7ccb0732515d4cebfcb15e4b3caa33bef760025cc2894f22278e\"",
       "body": {
         "assets": [
           {
@@ -120146,7 +120454,7 @@
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"52490fe6965ab24c0f201de7a4dd14d28cb80f4ed71731aaf21742762947f3ac\"",
+      "etag": "\"d407098c42b7b963a338e8d4c45ea3f71aa06f6c738b8723c723bf858daf044c\"",
       "body": [
         {
           "assets": [
@@ -125801,7 +126109,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"e70aa5be16c05c00f3ebba4d5952e40035db1b4b09d573459730f26792d416eb\"",
+      "etag": "\"430a8cc9960dd23936703a1894fbebca1aa944e546f9e7f4046b5e5bc4190397\"",
       "body": {
         "assets": [
           {
@@ -126112,7 +126420,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"27dfe5798d7bdee3575d88744331872a76aaf07dcf5a87ab4cc6d8ac1a9a6430\"",
+      "etag": "\"b08207f4e9b39f3984fecd5a3c4b602d3576466d2dc3bae54ebaa88ff4a56dab\"",
       "body": [
         {
           "assets": [
@@ -129119,7 +129427,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"201fce5476f6e78f1d721602e9137e0d87a0c7faed77bfe06c6e252326dd4000\"",
+      "etag": "\"be5ce440cca70576a68c533503d571c31fcae81cac3ef6f00a113d64f687fdcc\"",
       "body": {
         "assets": [
           {
@@ -129454,7 +129762,7 @@
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"2d565abf15170d58fd00adcd924207f1983d4bf0ffb7361d006dc6e2c0173441\"",
+      "etag": "\"f7c95dbf5b4dddcaf3f7cffa4d7a06031e0fc032dc0d68d005379a11d421b405\"",
       "body": [
         {
           "assets": [
@@ -136659,7 +136967,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"a1996369d675d6220728b099e01a8dcf682d5921075f77fb33bda2e2c3d52486\"",
+      "etag": "\"6c09f8e97baecaf651019943c15d2f0ab8a430a24d61aeaf5eb318db1da18e38\"",
       "body": {
         "assets": [
           {
@@ -136982,7 +137290,7 @@
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"3c83b3bcc421bbb627bdb46231823c1518313b7294cc9e2755d463903edb368c\"",
+      "etag": "\"8edd73e1896505a67f4b999305703a2ad5bfd2f109ac655385b7e434e24e34e3\"",
       "body": [
         {
           "assets": [
@@ -143619,7 +143927,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"bdd495576f6d04148566fa6ffacab7b0dc5fd8731866c77830747d814952484e\"",
+      "etag": "\"abfdfe465791ad33acc88418f23541c2450cb13edb8ef9471cbe650a2f0ff33a\"",
       "body": {
         "assets": [
           {
@@ -143930,7 +144238,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"2d29f5cc61d44104f4103a568bbe2ca727f9c7b36ade9fabfb4622c1034127f7\"",
+      "etag": "\"822c8dc9187cc3ef6d8ac9fb54bb7850b3c8dc462c284e41d2c2abb7bc63d6a1\"",
       "body": [
         {
           "assets": [
@@ -148855,7 +149163,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"3ad3bc4959f620ce76629482840037c472d6e72a4672e0790cc8ac5c6bb0941f\"",
+      "etag": "\"a0a1cf163af1d91026b0ce3a162f0914a0ff7cc0cc20b236d413887a68e17862\"",
       "body": {
         "assets": [
           {
@@ -149166,7 +149474,7 @@
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"5c9ee436aeda463d653fe1aa708c17e1b635d7976dd84855feedc64fca6c14a8\"",
+      "etag": "\"f87165e6a6264799339ffd74ded79497c453eb165177072db0445fcf01428d31\"",
       "body": [
         {
           "assets": [
@@ -152215,7 +152523,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"b56c5770c9ab3c1265b805f4ab733b042804c619b7c6e786e804ba5b14a83e05\"",
+      "etag": "\"bdd210112528c8be19f81616566c64a1ebaa06274701cd9116aaf1c45c634b49\"",
       "body": {
         "assets": [
           {
@@ -152520,7 +152828,7 @@
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"d9f072aea72f7a4280191bf8f0ea2dd89a6da0b1c10ed3ed79353c7fa8ac2b4e\"",
+      "etag": "\"72089502dc177ddb19e85875a13de4239a82324b2b371063fcf8d4e9d627589a\"",
       "body": [
         {
           "assets": [
@@ -158535,319 +158843,627 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"1d73e5581c7a7c931fd53170f1e8f6ac66828308b568a53ff1ab1210c17daa1c\"",
+      "etag": "\"55965cf47c22758569085e83d81c72d03733a83e7afb92e23bd3d0499f441534\"",
       "body": {
         "assets": [
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/release-signing-key.asc",
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/release-signing-key.asc",
             "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
             "name": "release-signing-key.asc",
             "size": 803
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/SHA256SUMS.txt",
-            "digest": "sha256:ba1cd5a442e816a9294efb20e2a140c344b92938015ff0618f9cafba42e1c92f",
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/SHA256SUMS.txt",
+            "digest": "sha256:501f2394772ca18b7a67e9e342505e8b87a9774eb6734cc8701072f7b2393ad4",
             "name": "SHA256SUMS.txt",
             "size": 5076
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/SHA256SUMS.txt.asc",
-            "digest": "sha256:f1ff3263c2e408fd7585a967bba9dd8b97c5f3d3182cfe388b644dc6631485f9",
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/SHA256SUMS.txt.asc",
+            "digest": "sha256:ce1751976da3180ddf8f3f44d1e7d079ccf4bfa6aa332511afab736eb07fd828",
             "name": "SHA256SUMS.txt.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-freebsd-aarch64.tar.gz",
-            "digest": "sha256:62d608f2ab6d52e8ae95c9d420be3a88600e77dad0ffaf87ef89dbffa17e88ad",
-            "name": "wordcraft-0.20.1-freebsd-aarch64.tar.gz",
-            "size": 157996409
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-freebsd-aarch64.tar.gz",
+            "digest": "sha256:57f0819aa38d7dedb9215e6aa1cc5265e3781b43b0aa7a227b291521485750aa",
+            "name": "wordcraft-0.20.2-freebsd-aarch64.tar.gz",
+            "size": 160895827
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-freebsd-x86_64.tar.gz",
-            "digest": "sha256:296e0e654ca14d05e0e7b99121ca9a1cf48c232169be8f805288146a197003ab",
-            "name": "wordcraft-0.20.1-freebsd-x86_64.tar.gz",
-            "size": 166575809
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-freebsd-x86_64.tar.gz",
+            "digest": "sha256:833624896cd026fe753425dd97f974cb06dd5a9817578f33781127b8e86f8231",
+            "name": "wordcraft-0.20.2-freebsd-x86_64.tar.gz",
+            "size": 169568993
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.AppImage",
-            "digest": "sha256:195ae1f038d7aa84efd3458d765e7ff9f24ff6c7c1239194a2ccf261ca59e2b2",
-            "name": "wordcraft-0.20.1-linux-aarch64.AppImage",
-            "size": 149953032
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.AppImage",
+            "digest": "sha256:cbc851fd51869ee57a9d3f577bc36ea18dd1e567ce8b6fcba8a5ed815a117bb5",
+            "name": "wordcraft-0.20.2-linux-aarch64.AppImage",
+            "size": 152693256
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.AppImage.asc",
-            "digest": "sha256:d9c8faf79069e232e8c733007bbfcf4e85066abaa927a0146d2982e165036021",
-            "name": "wordcraft-0.20.1-linux-aarch64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.AppImage.asc",
+            "digest": "sha256:63872221e40a8eb9b93b6ecd9d2992a92b2fdc384c5dd56b3f73c67c69a0fddb",
+            "name": "wordcraft-0.20.2-linux-aarch64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.AppImage.zsync",
-            "digest": "sha256:9c05348a3e92cca9fd8f84c7cc2aff6362cb1eff99b2bcf4da2a830f3e599feb",
-            "name": "wordcraft-0.20.1-linux-aarch64.AppImage.zsync",
-            "size": 256520
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.AppImage.zsync",
+            "digest": "sha256:2410734e679f1551682badab2ac7ab421ab4233da7bea198be4d2db1751d90d3",
+            "name": "wordcraft-0.20.2-linux-aarch64.AppImage.zsync",
+            "size": 261203
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.AppImage.zsync.asc",
-            "digest": "sha256:346494e40b346b5aa6ecf2f138fb951e702ab549ad0b4bdd9cc6897982e0d525",
-            "name": "wordcraft-0.20.1-linux-aarch64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.AppImage.zsync.asc",
+            "digest": "sha256:3d6a303915a6e8489706646ebf84157a76c78fd13e973e759ebe9dd55b9a94bc",
+            "name": "wordcraft-0.20.2-linux-aarch64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.deb",
-            "digest": "sha256:b2bd898cbb5481072f82c4e4d382531fbaed61dbbd81ce1d13c855687c13da2a",
-            "name": "wordcraft-0.20.1-linux-aarch64.deb",
-            "size": 165721112
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.deb",
+            "digest": "sha256:bf499d98ac2e2486ecfdaf667c83513866613281161d500c43fef46b3e9af9ba",
+            "name": "wordcraft-0.20.2-linux-aarch64.deb",
+            "size": 168957560
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.deb.asc",
-            "digest": "sha256:e5325b941fe1e17634f1ef757d955148339a0c36bc200734677d88b0465e9f7f",
-            "name": "wordcraft-0.20.1-linux-aarch64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.deb.asc",
+            "digest": "sha256:64ee194447b517bad98a0189cc3d9c25e766fb87d23aeae9eedc922c48e50cb4",
+            "name": "wordcraft-0.20.2-linux-aarch64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.flatpak",
-            "digest": "sha256:a774ddeb9c2221142af942439b146adf2d391f2b802b79e867b421d445917ac4",
-            "name": "wordcraft-0.20.1-linux-aarch64.flatpak",
-            "size": 102793880
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.flatpak",
+            "digest": "sha256:d572554174b0dc7a936372ea8fdf309448896f5bf6f5d0f89df775dcfa147374",
+            "name": "wordcraft-0.20.2-linux-aarch64.flatpak",
+            "size": 104109256
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.flatpak.asc",
-            "digest": "sha256:d5e75901d80e19ff9ecbf36eec222c0133bbb7a5852e113c4c49b2aaebda81de",
-            "name": "wordcraft-0.20.1-linux-aarch64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.flatpak.asc",
+            "digest": "sha256:05c0c367379e8c85409e76071954c0418f32de2a6de98739e1246f5b636c46a5",
+            "name": "wordcraft-0.20.2-linux-aarch64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.oci-manifest.json",
-            "digest": "sha256:74856c79a7eefcc7a78b790c45768c2455c18857105dd49828ce574e1cb29cc2",
-            "name": "wordcraft-0.20.1-linux-aarch64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.oci-manifest.json",
+            "digest": "sha256:c31617ab0c9224b32279a82d0e85169afc0027f331c5af5f7ca4b763b1119b80",
+            "name": "wordcraft-0.20.2-linux-aarch64.oci-manifest.json",
             "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.oci.sig",
-            "digest": "sha256:0fa0acc3aa99b9036905601c15a29095e5c7d24653afd26b4576641f54f84d94",
-            "name": "wordcraft-0.20.1-linux-aarch64.oci.sig",
-            "size": 386
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.pkg.tar.zst",
-            "digest": "sha256:8a9cc1540391a8a1c24a2b7c85b232919714a694cea810471fcad2fbe543b7bd",
-            "name": "wordcraft-0.20.1-linux-aarch64.pkg.tar.zst",
-            "size": 113932800
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.pkg.tar.zst.sig",
-            "digest": "sha256:39c3b40f77f84f51d0f04ff29652534107a91c4ed787cb45ef6de76d0bf7c4db",
-            "name": "wordcraft-0.20.1-linux-aarch64.pkg.tar.zst.sig",
-            "size": 119
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.rpm",
-            "digest": "sha256:00bc33626001e1c8ff9761f4418ccc469ee2d12bd72aa10699ace82d8ace6730",
-            "name": "wordcraft-0.20.1-linux-aarch64.rpm",
-            "size": 164483808
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.rpm.asc",
-            "digest": "sha256:a75f49098280691bcc20beb6637acd50c2c5343601204a72a2fba11dd52442b9",
-            "name": "wordcraft-0.20.1-linux-aarch64.rpm.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.tar.gz",
-            "digest": "sha256:88143a81ffb190cf7885ad14cb441e06d9bc749c20f673cc01195e5782391683",
-            "name": "wordcraft-0.20.1-linux-aarch64.tar.gz",
-            "size": 160923641
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.tar.gz.asc",
-            "digest": "sha256:1c02866da01cf012040bcd39fadc6179e4c0e355be3341ecd102beee773750fb",
-            "name": "wordcraft-0.20.1-linux-aarch64.tar.gz.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-riscv64.deb",
-            "digest": "sha256:5ada724cd98351d930e99dcb138f37a8c8dd0f12871099ce2f13d0f817af9e83",
-            "name": "wordcraft-0.20.1-linux-riscv64.deb",
-            "size": 168470064
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-riscv64.deb.asc",
-            "digest": "sha256:947b4f5b0c7e8924b3e08614c0d137fdd8d037fd58e34c4f0a332af99611f1f6",
-            "name": "wordcraft-0.20.1-linux-riscv64.deb.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-riscv64.rpm",
-            "digest": "sha256:ac921ce2ed256e74c65f5ec5f99d09b98aed7f730113c1e57be883282785db56",
-            "name": "wordcraft-0.20.1-linux-riscv64.rpm",
-            "size": 167881314
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-riscv64.rpm.asc",
-            "digest": "sha256:739834dd80a92c180f47f4ca1b6cfa8300fe0af936a3e623944a169f1f28032e",
-            "name": "wordcraft-0.20.1-linux-riscv64.rpm.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-riscv64.tar.gz",
-            "digest": "sha256:6440865e7b7f6e40562b8a815dc3c11188f3ca3add3a5cb5bdef178627e38857",
-            "name": "wordcraft-0.20.1-linux-riscv64.tar.gz",
-            "size": 165662043
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-riscv64.tar.gz.asc",
-            "digest": "sha256:9c7fad35875b540839ccf48c3bf3d5c43a33034b005ac1a3dd9e70a375d4805c",
-            "name": "wordcraft-0.20.1-linux-riscv64.tar.gz.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.AppImage",
-            "digest": "sha256:4937537f356aac2b9948db95c91e33e6e64d50c4cbd9adf7f1afa088d77f4fc0",
-            "name": "wordcraft-0.20.1-linux-x86_64.AppImage",
-            "size": 155630072
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.AppImage.asc",
-            "digest": "sha256:fa4e86aa9cd6a6036995907c0725e720a0e41a3821d92817742e67a484bf3db3",
-            "name": "wordcraft-0.20.1-linux-x86_64.AppImage.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.AppImage.zsync",
-            "digest": "sha256:f7a05aecab500feb3f7f80c0785bcbbc01fe2950250709f7d020e620e5bf7abe",
-            "name": "wordcraft-0.20.1-linux-x86_64.AppImage.zsync",
-            "size": 266220
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.AppImage.zsync.asc",
-            "digest": "sha256:5ff20124560c3ce473f3bf46fa73a39daa17f297254ad712381763eedaeb2660",
-            "name": "wordcraft-0.20.1-linux-x86_64.AppImage.zsync.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.deb",
-            "digest": "sha256:ad2def37f043bdc09309f11fb25dabace5e12a15ca23d0091be82ed6717f2c48",
-            "name": "wordcraft-0.20.1-linux-x86_64.deb",
-            "size": 170009724
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.deb.asc",
-            "digest": "sha256:f012840eede76dea2d8b4f28cdf454fadef4a30c03050b214258e3a3a5081fce",
-            "name": "wordcraft-0.20.1-linux-x86_64.deb.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.flatpak",
-            "digest": "sha256:495a0bba6ec761ceeadedd9976af5a40ea06e07f3f27b28f4651d81ecb1c6e50",
-            "name": "wordcraft-0.20.1-linux-x86_64.flatpak",
-            "size": 109412104
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.flatpak.asc",
-            "digest": "sha256:ed18706081329ca6bc9e941b7020e926b3e247f5bbe298c149adce8c9fea6694",
-            "name": "wordcraft-0.20.1-linux-x86_64.flatpak.asc",
-            "size": 228
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.oci-manifest.json",
-            "digest": "sha256:d2a0e8c1ad0fe5c6ce13b4e4fb1cd1bbad870f9bd0c39bf18f94d8c97412136d",
-            "name": "wordcraft-0.20.1-linux-x86_64.oci-manifest.json",
-            "size": 494
-          },
-          {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.oci.sig",
-            "digest": "sha256:06567c1e337585635b324f9da62add6af613d380198ccf40f095cedcfd5dd8be",
-            "name": "wordcraft-0.20.1-linux-x86_64.oci.sig",
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.oci.sig",
+            "digest": "sha256:faf15cd5e99d20143b4619d2f7ea4e1548d2ba6020ba429c5667223c78307970",
+            "name": "wordcraft-0.20.2-linux-aarch64.oci.sig",
             "size": 384
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.pkg.tar.zst",
-            "digest": "sha256:5579e00dfe550d801bf75c58a8d3f723d7ad7ace18c32e595db047705eb410a2",
-            "name": "wordcraft-0.20.1-linux-x86_64.pkg.tar.zst",
-            "size": 117603670
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.pkg.tar.zst",
+            "digest": "sha256:4a0cde36fb0e62d0b6770db2d0078df04a142d180c38bfe9fac63fc89aec4849",
+            "name": "wordcraft-0.20.2-linux-aarch64.pkg.tar.zst",
+            "size": 115548004
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.pkg.tar.zst.sig",
-            "digest": "sha256:de94e369d78a2b4b3539f553189486f98509e985dbaa4f50c05256aa9e457df8",
-            "name": "wordcraft-0.20.1-linux-x86_64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.pkg.tar.zst.sig",
+            "digest": "sha256:81e587c99337ad554b5213d4a40e63bd20458cfbb5143d2059208e39cee7a040",
+            "name": "wordcraft-0.20.2-linux-aarch64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.rpm",
-            "digest": "sha256:4c44f885a0f5fffc6cfadfae200d64060db14c2db0018f59bea4364a38e8d8c3",
-            "name": "wordcraft-0.20.1-linux-x86_64.rpm",
-            "size": 169033080
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.rpm",
+            "digest": "sha256:7168fce7fe26c60211cb0565c24ddeb5f7a4517d93c59f30082a171766cb2d0e",
+            "name": "wordcraft-0.20.2-linux-aarch64.rpm",
+            "size": 167692525
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.rpm.asc",
-            "digest": "sha256:0dd799c6bfae6978dcd1ff5af8c8f3a5cb2f9ca1a63b3963f121350bf7aa1dd2",
-            "name": "wordcraft-0.20.1-linux-x86_64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.rpm.asc",
+            "digest": "sha256:56b55644445b8509b8b3ddda27f8c0135bcc29b6a8de80963c566e2cbe665374",
+            "name": "wordcraft-0.20.2-linux-aarch64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.tar.gz",
-            "digest": "sha256:346ef3944f238783afbaff5eb4f48cda1a01a2429505b3b4104a5b40eeb8cfb2",
-            "name": "wordcraft-0.20.1-linux-x86_64.tar.gz",
-            "size": 167039679
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.tar.gz",
+            "digest": "sha256:cc0e304576cfc5da76abf690736401f1a6d89edcca015fc7069a4a95a382281b",
+            "name": "wordcraft-0.20.2-linux-aarch64.tar.gz",
+            "size": 163993566
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.tar.gz.asc",
-            "digest": "sha256:3ad8af1197bb927899f38aedec4b1e617a337bd85ae018616aaf8f0716b99723",
-            "name": "wordcraft-0.20.1-linux-x86_64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.tar.gz.asc",
+            "digest": "sha256:bd56aa81ea8982e9e027d7cd920f82bb1d0afcfd25f34866730f386d8b96111b",
+            "name": "wordcraft-0.20.2-linux-aarch64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-macos-universal.dmg",
-            "digest": "sha256:7729c6a2e8bcdd959193f4ad31e5489b98eec1835996518d132fa83436f86d0f",
-            "name": "wordcraft-0.20.1-macos-universal.dmg",
-            "size": 339023215
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.deb",
+            "digest": "sha256:b964d5734371fd8d6e9db9a91ab2057e37223b937caffbfa4881d648a6cd4beb",
+            "name": "wordcraft-0.20.2-linux-riscv64.deb",
+            "size": 172554244
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-windows-arm64-portable.zip",
-            "digest": "sha256:6d30babf03318d17a72922e0b5f7254c1f45f41e3fe7dae532f858c65f90c932",
-            "name": "wordcraft-0.20.1-windows-arm64-portable.zip",
-            "size": 159582666
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.deb.asc",
+            "digest": "sha256:92cf63f9a770abf0a42e8a14ae2760183f5bedb1a33ecea3c6350d7db94a0fec",
+            "name": "wordcraft-0.20.2-linux-riscv64.deb.asc",
+            "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-windows-arm64.msi",
-            "digest": "sha256:48a6874a8873b595a9ae5cf75693e62bdf81d6f526417339b6b16cedcb154def",
-            "name": "wordcraft-0.20.1-windows-arm64.msi",
-            "size": 123596800
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.rpm",
+            "digest": "sha256:0286551730e408ccc9d4b9e2d0f9e3903a66bad8a960258c41a5abe7aed93980",
+            "name": "wordcraft-0.20.2-linux-riscv64.rpm",
+            "size": 171936069
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-windows-x64-portable.zip",
-            "digest": "sha256:7b1c94e508c971306dd7dbfa2cbdc9c5aaab2f3b6338475a4b305668ba084dd9",
-            "name": "wordcraft-0.20.1-windows-x64-portable.zip",
-            "size": 167137536
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.rpm.asc",
+            "digest": "sha256:c87aaa15ed2521961902d6deb423678b67e0f19c5638f9600b09e4b3f7c18611",
+            "name": "wordcraft-0.20.2-linux-riscv64.rpm.asc",
+            "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-windows-x64.msi",
-            "digest": "sha256:6bcbf05ee46c1c0f314cc5a28f1f61586bf566d08c0b60cff3c0fef7a4bfe018",
-            "name": "wordcraft-0.20.1-windows-x64.msi",
-            "size": 130940928
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.tar.gz",
+            "digest": "sha256:15ea72ff84c1f75e412eb3da68fbc091c9ef6d60a1582b1a2a217cf9cc6f1d37",
+            "name": "wordcraft-0.20.2-linux-riscv64.tar.gz",
+            "size": 169639588
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-cli-0.20.1-macos-universal.zip",
-            "digest": "sha256:939bcb44ba1530862e772e3733d99973206078add13b363b9db0d4f7c9d02f6d",
-            "name": "wordcraft-cli-0.20.1-macos-universal.zip",
-            "size": 117589298
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.tar.gz.asc",
+            "digest": "sha256:1e5f404c8a8551c8360440f6091208a7b84d5ada616846caf302582eeedfb752",
+            "name": "wordcraft-0.20.2-linux-riscv64.tar.gz.asc",
+            "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-web-0.20.1.zip",
-            "digest": "sha256:e35eda1534317c41ba40d3680a5a59bc9d52e28dd91237298401404d60205081",
-            "name": "wordcraft-web-0.20.1.zip",
-            "size": 41742652
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.AppImage",
+            "digest": "sha256:d93a0786df18ccf1721329fb8f7ce6e8e5b55b69183030e2f807587cbea7f490",
+            "name": "wordcraft-0.20.2-linux-x86_64.AppImage",
+            "size": 158452216
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.AppImage.asc",
+            "digest": "sha256:7153b66b408597afbb5c52a93435a20fc7cdc974b0612187db595101226545de",
+            "name": "wordcraft-0.20.2-linux-x86_64.AppImage.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.AppImage.zsync",
+            "digest": "sha256:397c0bc93d45ae2ea227a0e8133df41f979ca1747398a5e0d37816b8942d8b62",
+            "name": "wordcraft-0.20.2-linux-x86_64.AppImage.zsync",
+            "size": 271043
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.AppImage.zsync.asc",
+            "digest": "sha256:8eef32d842c5212375f78fa0b8cc2f729f85abf3889901067d81f262859fc982",
+            "name": "wordcraft-0.20.2-linux-x86_64.AppImage.zsync.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.deb",
+            "digest": "sha256:f35e9dce099a5cb04833e6f75356900244df3cdf803bb58602100db98916ccf5",
+            "name": "wordcraft-0.20.2-linux-x86_64.deb",
+            "size": 173239798
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.deb.asc",
+            "digest": "sha256:eae4da153efef2cab56c315b9837a7fc21a9326023e6c1c019054f5d7c19c54b",
+            "name": "wordcraft-0.20.2-linux-x86_64.deb.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.flatpak",
+            "digest": "sha256:a1da05692b8b7f1381a6c6c76aafd6cdc48b7f57facbe6f230f0896afc8fe80c",
+            "name": "wordcraft-0.20.2-linux-x86_64.flatpak",
+            "size": 110892880
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.flatpak.asc",
+            "digest": "sha256:911e611b3fd0d4c8bc0243829c3718ed591ec1d56e10880206549fab17f4ee60",
+            "name": "wordcraft-0.20.2-linux-x86_64.flatpak.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.oci-manifest.json",
+            "digest": "sha256:1086e64c960a3a94a9070afc339f7e7209cea5fe5720195f429ac2febfb94261",
+            "name": "wordcraft-0.20.2-linux-x86_64.oci-manifest.json",
+            "size": 494
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.oci.sig",
+            "digest": "sha256:053e822b3ab5bb4159a2bf92e9e15fc0de038d029d20e737db4e18ac14f89a39",
+            "name": "wordcraft-0.20.2-linux-x86_64.oci.sig",
+            "size": 387
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.pkg.tar.zst",
+            "digest": "sha256:0b3b5e7863bb073fb5a0c4b55c86ba7a6d3c70858cb6d28097cc364ef9e6d4d7",
+            "name": "wordcraft-0.20.2-linux-x86_64.pkg.tar.zst",
+            "size": 119295738
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.pkg.tar.zst.sig",
+            "digest": "sha256:3b752678169a1b3e103f70d66b6b07e4e97976069b3429bb6944dac54e2b9c75",
+            "name": "wordcraft-0.20.2-linux-x86_64.pkg.tar.zst.sig",
+            "size": 119
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.rpm",
+            "digest": "sha256:647facdf7316ffd9835e235e51fab3d7a8a2585ebb4f9cad14ea2dec21607a37",
+            "name": "wordcraft-0.20.2-linux-x86_64.rpm",
+            "size": 172231312
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.rpm.asc",
+            "digest": "sha256:7882cc4472d9cc8cb4099996bb6a50f7b9c4ac189f2071427fb1485d8266ca76",
+            "name": "wordcraft-0.20.2-linux-x86_64.rpm.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.tar.gz",
+            "digest": "sha256:90052c33b18bedfbbb1c767b1a2a9621be210aefa13804f2ca589591b659339a",
+            "name": "wordcraft-0.20.2-linux-x86_64.tar.gz",
+            "size": 170177192
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.tar.gz.asc",
+            "digest": "sha256:78be58f0f21677581a66aabad1ace2b8617b8be082c3b952ee0493114d92f731",
+            "name": "wordcraft-0.20.2-linux-x86_64.tar.gz.asc",
+            "size": 228
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-macos-universal.dmg",
+            "digest": "sha256:51e4acf47bb1bf7e52dddb92daab16624b34a36ffbd474a85c43243f9a907362",
+            "name": "wordcraft-0.20.2-macos-universal.dmg",
+            "size": 346013201
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-windows-arm64-portable.zip",
+            "digest": "sha256:1335296376f5135f41bfffdf6ed905cfd9bb309550069b32238d5933c619bfe7",
+            "name": "wordcraft-0.20.2-windows-arm64-portable.zip",
+            "size": 162180315
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-windows-arm64.msi",
+            "digest": "sha256:d45c00cd3b2437db43de5a6768f11a4ced03b053a93934ce7d44bb8e8db9581a",
+            "name": "wordcraft-0.20.2-windows-arm64.msi",
+            "size": 125407232
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-windows-x64-portable.zip",
+            "digest": "sha256:61aa4f12cad10e06ad5366cc25415d264dbde8d8c5a395e1fecb9677afc8893c",
+            "name": "wordcraft-0.20.2-windows-x64-portable.zip",
+            "size": 170201006
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-windows-x64.msi",
+            "digest": "sha256:bd3a4cb44923aa285b61489fe14d70a2070bdbb08b4dd556e4e266c08f26df61",
+            "name": "wordcraft-0.20.2-windows-x64.msi",
+            "size": 133136384
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-cli-0.20.2-macos-universal.zip",
+            "digest": "sha256:fe1eb0b997a12a5d21b9c5b1d8f67254ef26345026ca778d6f15b28279368977",
+            "name": "wordcraft-cli-0.20.2-macos-universal.zip",
+            "size": 119264190
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-web-0.20.2.zip",
+            "digest": "sha256:c77ff469f15e4e998dabd7dfacd8f2b9b3cec2fdb88309b9dc3bd96dcfc6ad63",
+            "name": "wordcraft-web-0.20.2.zip",
+            "size": 42526290
           }
         ],
         "draft": false,
-        "name": "WordCraft v0.20.1",
+        "name": "WordCraft v0.20.2",
         "prerelease": false,
-        "tag_name": "v0.20.1"
+        "tag_name": "v0.20.2"
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"98cad3ceb2727285b5253b7b658332a5cd2313c539f4878603134c6b881149d7\"",
+      "etag": "\"70807ae1150abdbe214d9f0a60096a0a58db07127470882bed1627f15f9c71c6\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
+              "name": "release-signing-key.asc",
+              "size": 803
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/SHA256SUMS.txt",
+              "digest": "sha256:501f2394772ca18b7a67e9e342505e8b87a9774eb6734cc8701072f7b2393ad4",
+              "name": "SHA256SUMS.txt",
+              "size": 5076
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/SHA256SUMS.txt.asc",
+              "digest": "sha256:ce1751976da3180ddf8f3f44d1e7d079ccf4bfa6aa332511afab736eb07fd828",
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-freebsd-aarch64.tar.gz",
+              "digest": "sha256:57f0819aa38d7dedb9215e6aa1cc5265e3781b43b0aa7a227b291521485750aa",
+              "name": "wordcraft-0.20.2-freebsd-aarch64.tar.gz",
+              "size": 160895827
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-freebsd-x86_64.tar.gz",
+              "digest": "sha256:833624896cd026fe753425dd97f974cb06dd5a9817578f33781127b8e86f8231",
+              "name": "wordcraft-0.20.2-freebsd-x86_64.tar.gz",
+              "size": 169568993
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.AppImage",
+              "digest": "sha256:cbc851fd51869ee57a9d3f577bc36ea18dd1e567ce8b6fcba8a5ed815a117bb5",
+              "name": "wordcraft-0.20.2-linux-aarch64.AppImage",
+              "size": 152693256
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.AppImage.asc",
+              "digest": "sha256:63872221e40a8eb9b93b6ecd9d2992a92b2fdc384c5dd56b3f73c67c69a0fddb",
+              "name": "wordcraft-0.20.2-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:2410734e679f1551682badab2ac7ab421ab4233da7bea198be4d2db1751d90d3",
+              "name": "wordcraft-0.20.2-linux-aarch64.AppImage.zsync",
+              "size": 261203
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:3d6a303915a6e8489706646ebf84157a76c78fd13e973e759ebe9dd55b9a94bc",
+              "name": "wordcraft-0.20.2-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.deb",
+              "digest": "sha256:bf499d98ac2e2486ecfdaf667c83513866613281161d500c43fef46b3e9af9ba",
+              "name": "wordcraft-0.20.2-linux-aarch64.deb",
+              "size": 168957560
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.deb.asc",
+              "digest": "sha256:64ee194447b517bad98a0189cc3d9c25e766fb87d23aeae9eedc922c48e50cb4",
+              "name": "wordcraft-0.20.2-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.flatpak",
+              "digest": "sha256:d572554174b0dc7a936372ea8fdf309448896f5bf6f5d0f89df775dcfa147374",
+              "name": "wordcraft-0.20.2-linux-aarch64.flatpak",
+              "size": 104109256
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.flatpak.asc",
+              "digest": "sha256:05c0c367379e8c85409e76071954c0418f32de2a6de98739e1246f5b636c46a5",
+              "name": "wordcraft-0.20.2-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:c31617ab0c9224b32279a82d0e85169afc0027f331c5af5f7ca4b763b1119b80",
+              "name": "wordcraft-0.20.2-linux-aarch64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.oci.sig",
+              "digest": "sha256:faf15cd5e99d20143b4619d2f7ea4e1548d2ba6020ba429c5667223c78307970",
+              "name": "wordcraft-0.20.2-linux-aarch64.oci.sig",
+              "size": 384
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:4a0cde36fb0e62d0b6770db2d0078df04a142d180c38bfe9fac63fc89aec4849",
+              "name": "wordcraft-0.20.2-linux-aarch64.pkg.tar.zst",
+              "size": 115548004
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:81e587c99337ad554b5213d4a40e63bd20458cfbb5143d2059208e39cee7a040",
+              "name": "wordcraft-0.20.2-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.rpm",
+              "digest": "sha256:7168fce7fe26c60211cb0565c24ddeb5f7a4517d93c59f30082a171766cb2d0e",
+              "name": "wordcraft-0.20.2-linux-aarch64.rpm",
+              "size": 167692525
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.rpm.asc",
+              "digest": "sha256:56b55644445b8509b8b3ddda27f8c0135bcc29b6a8de80963c566e2cbe665374",
+              "name": "wordcraft-0.20.2-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.tar.gz",
+              "digest": "sha256:cc0e304576cfc5da76abf690736401f1a6d89edcca015fc7069a4a95a382281b",
+              "name": "wordcraft-0.20.2-linux-aarch64.tar.gz",
+              "size": 163993566
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:bd56aa81ea8982e9e027d7cd920f82bb1d0afcfd25f34866730f386d8b96111b",
+              "name": "wordcraft-0.20.2-linux-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.deb",
+              "digest": "sha256:b964d5734371fd8d6e9db9a91ab2057e37223b937caffbfa4881d648a6cd4beb",
+              "name": "wordcraft-0.20.2-linux-riscv64.deb",
+              "size": 172554244
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.deb.asc",
+              "digest": "sha256:92cf63f9a770abf0a42e8a14ae2760183f5bedb1a33ecea3c6350d7db94a0fec",
+              "name": "wordcraft-0.20.2-linux-riscv64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.rpm",
+              "digest": "sha256:0286551730e408ccc9d4b9e2d0f9e3903a66bad8a960258c41a5abe7aed93980",
+              "name": "wordcraft-0.20.2-linux-riscv64.rpm",
+              "size": 171936069
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.rpm.asc",
+              "digest": "sha256:c87aaa15ed2521961902d6deb423678b67e0f19c5638f9600b09e4b3f7c18611",
+              "name": "wordcraft-0.20.2-linux-riscv64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.tar.gz",
+              "digest": "sha256:15ea72ff84c1f75e412eb3da68fbc091c9ef6d60a1582b1a2a217cf9cc6f1d37",
+              "name": "wordcraft-0.20.2-linux-riscv64.tar.gz",
+              "size": 169639588
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:1e5f404c8a8551c8360440f6091208a7b84d5ada616846caf302582eeedfb752",
+              "name": "wordcraft-0.20.2-linux-riscv64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.AppImage",
+              "digest": "sha256:d93a0786df18ccf1721329fb8f7ce6e8e5b55b69183030e2f807587cbea7f490",
+              "name": "wordcraft-0.20.2-linux-x86_64.AppImage",
+              "size": 158452216
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.AppImage.asc",
+              "digest": "sha256:7153b66b408597afbb5c52a93435a20fc7cdc974b0612187db595101226545de",
+              "name": "wordcraft-0.20.2-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:397c0bc93d45ae2ea227a0e8133df41f979ca1747398a5e0d37816b8942d8b62",
+              "name": "wordcraft-0.20.2-linux-x86_64.AppImage.zsync",
+              "size": 271043
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:8eef32d842c5212375f78fa0b8cc2f729f85abf3889901067d81f262859fc982",
+              "name": "wordcraft-0.20.2-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.deb",
+              "digest": "sha256:f35e9dce099a5cb04833e6f75356900244df3cdf803bb58602100db98916ccf5",
+              "name": "wordcraft-0.20.2-linux-x86_64.deb",
+              "size": 173239798
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.deb.asc",
+              "digest": "sha256:eae4da153efef2cab56c315b9837a7fc21a9326023e6c1c019054f5d7c19c54b",
+              "name": "wordcraft-0.20.2-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.flatpak",
+              "digest": "sha256:a1da05692b8b7f1381a6c6c76aafd6cdc48b7f57facbe6f230f0896afc8fe80c",
+              "name": "wordcraft-0.20.2-linux-x86_64.flatpak",
+              "size": 110892880
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.flatpak.asc",
+              "digest": "sha256:911e611b3fd0d4c8bc0243829c3718ed591ec1d56e10880206549fab17f4ee60",
+              "name": "wordcraft-0.20.2-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:1086e64c960a3a94a9070afc339f7e7209cea5fe5720195f429ac2febfb94261",
+              "name": "wordcraft-0.20.2-linux-x86_64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.oci.sig",
+              "digest": "sha256:053e822b3ab5bb4159a2bf92e9e15fc0de038d029d20e737db4e18ac14f89a39",
+              "name": "wordcraft-0.20.2-linux-x86_64.oci.sig",
+              "size": 387
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:0b3b5e7863bb073fb5a0c4b55c86ba7a6d3c70858cb6d28097cc364ef9e6d4d7",
+              "name": "wordcraft-0.20.2-linux-x86_64.pkg.tar.zst",
+              "size": 119295738
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:3b752678169a1b3e103f70d66b6b07e4e97976069b3429bb6944dac54e2b9c75",
+              "name": "wordcraft-0.20.2-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.rpm",
+              "digest": "sha256:647facdf7316ffd9835e235e51fab3d7a8a2585ebb4f9cad14ea2dec21607a37",
+              "name": "wordcraft-0.20.2-linux-x86_64.rpm",
+              "size": 172231312
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.rpm.asc",
+              "digest": "sha256:7882cc4472d9cc8cb4099996bb6a50f7b9c4ac189f2071427fb1485d8266ca76",
+              "name": "wordcraft-0.20.2-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.tar.gz",
+              "digest": "sha256:90052c33b18bedfbbb1c767b1a2a9621be210aefa13804f2ca589591b659339a",
+              "name": "wordcraft-0.20.2-linux-x86_64.tar.gz",
+              "size": 170177192
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:78be58f0f21677581a66aabad1ace2b8617b8be082c3b952ee0493114d92f731",
+              "name": "wordcraft-0.20.2-linux-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-macos-universal.dmg",
+              "digest": "sha256:51e4acf47bb1bf7e52dddb92daab16624b34a36ffbd474a85c43243f9a907362",
+              "name": "wordcraft-0.20.2-macos-universal.dmg",
+              "size": 346013201
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-windows-arm64-portable.zip",
+              "digest": "sha256:1335296376f5135f41bfffdf6ed905cfd9bb309550069b32238d5933c619bfe7",
+              "name": "wordcraft-0.20.2-windows-arm64-portable.zip",
+              "size": 162180315
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-windows-arm64.msi",
+              "digest": "sha256:d45c00cd3b2437db43de5a6768f11a4ced03b053a93934ce7d44bb8e8db9581a",
+              "name": "wordcraft-0.20.2-windows-arm64.msi",
+              "size": 125407232
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-windows-x64-portable.zip",
+              "digest": "sha256:61aa4f12cad10e06ad5366cc25415d264dbde8d8c5a395e1fecb9677afc8893c",
+              "name": "wordcraft-0.20.2-windows-x64-portable.zip",
+              "size": 170201006
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-windows-x64.msi",
+              "digest": "sha256:bd3a4cb44923aa285b61489fe14d70a2070bdbb08b4dd556e4e266c08f26df61",
+              "name": "wordcraft-0.20.2-windows-x64.msi",
+              "size": 133136384
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-cli-0.20.2-macos-universal.zip",
+              "digest": "sha256:fe1eb0b997a12a5d21b9c5b1d8f67254ef26345026ca778d6f15b28279368977",
+              "name": "wordcraft-cli-0.20.2-macos-universal.zip",
+              "size": 119264190
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-web-0.20.2.zip",
+              "digest": "sha256:c77ff469f15e4e998dabd7dfacd8f2b9b3cec2fdb88309b9dc3bd96dcfc6ad63",
+              "name": "wordcraft-web-0.20.2.zip",
+              "size": 42526290
+            }
+          ],
+          "draft": false,
+          "name": "WordCraft v0.20.2",
+          "prerelease": false,
+          "tag_name": "v0.20.2"
+        },
         {
           "assets": [
             {
