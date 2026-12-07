@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1796660829,
+      "checked_at": 1796663849,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1796660829,
+      "checked_at": 1796663850,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,7 +2350,7 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1796660831,
+      "checked_at": 1796663851,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -6713,7 +6713,7 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1796660832,
+      "checked_at": 1796663853,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -11202,7 +11202,7 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1796660834,
+      "checked_at": 1796663855,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -16379,7 +16379,7 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1796660835,
+      "checked_at": 1796663856,
       "latest_tag": "v0.26.0",
       "releases": [
         {
@@ -22048,7 +22048,7 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1796660837,
+      "checked_at": 1796663858,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -27061,7 +27061,7 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1796660838,
+      "checked_at": 1796663859,
       "latest_tag": "v0.21.1",
       "releases": [
         {
@@ -32026,7 +32026,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1796660840,
+      "checked_at": 1796663860,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -36395,7 +36395,7 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1796660841,
+      "checked_at": 1796663862,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -41204,7 +41204,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1796660842,
+      "checked_at": 1796663864,
       "latest_tag": "v0.5.0",
       "releases": [
         {
@@ -43585,7 +43585,7 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1796660844,
+      "checked_at": 1796663865,
       "latest_tag": "v0.23.2",
       "releases": [
         {
@@ -49944,9 +49944,329 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1796660846,
-      "latest_tag": "v0.24.2",
+      "checked_at": 1796663867,
+      "latest_tag": "v0.24.3",
       "releases": [
+        {
+          "tag_name": "v0.24.3",
+          "name": "PhotoCraft v0.24.3",
+          "draft": false,
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "photocraft-0.24.3-freebsd-aarch64.tar.gz",
+              "size": 195432105,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-freebsd-aarch64.tar.gz",
+              "digest": "sha256:1fc32111c14b38c1d24dfaf4b869024cd325f3fe1492daee1e33082e76bb565f"
+            },
+            {
+              "name": "photocraft-0.24.3-freebsd-x86_64.tar.gz",
+              "size": 207822112,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-freebsd-x86_64.tar.gz",
+              "digest": "sha256:89e90be8664747e54310a4717bd4976a0e7db4df795df4d58b16d1c270e278c6"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.AppImage",
+              "size": 180398600,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.AppImage",
+              "digest": "sha256:7cc0bbafb6cc79d377cbc968ea385ada2916f01b9010facefcd04f10d530a78b"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.AppImage.asc",
+              "digest": "sha256:239e9243df0743f2dd116d9e3dc682866a94a6dfa67b37e5c42771fc68cd3a92"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.AppImage.zsync",
+              "size": 308553,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:a3ad36b5433e21b3d781851434e6c472b8b6dfa361c4a472ba75bfa061a562e2"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:a6680c1d45f99c7455f7c15ac837923b6970fd0dfbe65f9b11a309f7e8f27f0e"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.deb",
+              "size": 198945154,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.deb",
+              "digest": "sha256:aca33ffd4c1f9a846a65af299e7ad587a3b8160c7bdddecc4202f7292f858927"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.deb.asc",
+              "digest": "sha256:dfe01706de9a07e951da9aaa7c5f58ef916706df2d8fc61cc69c298d71c9e969"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.flatpak",
+              "size": 128301816,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.flatpak",
+              "digest": "sha256:a7d1e73a93275b6adab006fff29cab438f0b96a6d28d549a20513cfb1979afca"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.flatpak.asc",
+              "digest": "sha256:16b14b6b33f0d11f7c3a3cc0fa727141d1b0569dde22fe02f73fe2c21585284b"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:e59a2516e2e408a83067791792d1f00246fd36eceafe50f1be9285f3978a64ba"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.oci.sig",
+              "size": 387,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.oci.sig",
+              "digest": "sha256:bb57be20ebab85469857d93bcddc4871746329ea5a558d8c82efb0e3bde574ce"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.pkg.tar.zst",
+              "size": 143175173,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:35b58a350399fb860ffc83f08a7f029f7a06bb84477f74b7ae7a95072702d636"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:e431c4ec72d503c39fcdb41ade9acf3d37d850251c43e8e6943eb9575ef45788"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.rpm",
+              "size": 197077386,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.rpm",
+              "digest": "sha256:0291b817a1b51fe372ac2969312d0188b9a30a88cbd245b23687f097299b0052"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.rpm.asc",
+              "digest": "sha256:f227e47d6f899d8edb0225829dbac3b42f5322f7820128734d40cce1502c6953"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.tar.gz",
+              "size": 192646090,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.tar.gz",
+              "digest": "sha256:1510d6d115514f8c43a935276d04558e9ac109c42b03a80f32824996331b93ea"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-aarch64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:e7481d17f3212c91e950dbfae2bc81a883866da8ae375f85e7a2cb8c0a1827dc"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-riscv64.deb",
+              "size": 203190132,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.deb",
+              "digest": "sha256:7b644933c403a825a955f6bdf3284e5666676769c02b39241745924d73f130d1"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-riscv64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.deb.asc",
+              "digest": "sha256:02eb96c06969e009c06b10e24cff25e6edd63c2325dbb7b2edc49a64bc187830"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-riscv64.rpm",
+              "size": 202186647,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.rpm",
+              "digest": "sha256:11a0d61b054b1d47b232b4dbc27a22f277b1290c5cbfd23316962ba12730ec97"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-riscv64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.rpm.asc",
+              "digest": "sha256:e86377c2d22db24f47d10a39d493e16d775a72351f5d2b250486d9e95065ebee"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-riscv64.tar.gz",
+              "size": 199686494,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.tar.gz",
+              "digest": "sha256:eb56fc1140e70ace04be89363c9c5191166bed98bcb1466b9258228e489c916f"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-riscv64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:f1c1b31c2043f42a52bcdc6a224058711af44d89a3ea855571ef638334dc0035"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.AppImage",
+              "size": 187750904,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.AppImage",
+              "digest": "sha256:d1b2cc99ccabc8f9633f982df79fa7d16a93120ab6b7104b5256d07405ac6cb7"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.AppImage.asc",
+              "digest": "sha256:8f4b9bfa08832c7d3618f5b30c9860129ab5bca48dee666dab1f797b0b7693be"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.AppImage.zsync",
+              "size": 321116,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:0d80125ec5b1cfd256fbf3ad1b48d3cf1df36c147cd07cf6eb965b405b013552"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:974aa0cef94234365a1923a95834cd8172d49c1e237b1cee0f8359a5c92ee86a"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.deb",
+              "size": 204702034,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.deb",
+              "digest": "sha256:f8e641a0eb759112d758087be79a07818a8ae92cf80e1daa6fba92ff16a25249"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.deb.asc",
+              "digest": "sha256:9b21acf9c712163e80950dc22a6d1031a92ac553b65e2083d56ec988453c04b4"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.flatpak",
+              "size": 137826288,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.flatpak",
+              "digest": "sha256:0a633cf8081bae7ab42be1f3270fd5bfd372205c8e62fc568b02dad7958ea436"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.flatpak.asc",
+              "digest": "sha256:fb13db8831bfc6de5a0ab5367b80e5c2dabdbf8fb6382be7d9e384ebf971e9af"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.oci-manifest.json",
+              "size": 494,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:b12bf76d11e99764da17271db62ae40e99f7b464f5b6025422e6c837af4fd195"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.oci.sig",
+              "size": 386,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.oci.sig",
+              "digest": "sha256:e3ff49577e71ef55e330273c02ffbaa1a87cc080846f3256276ef195d7069e0a"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.pkg.tar.zst",
+              "size": 148108442,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:a2954e935b3a0700a6dfba443b3363040124f11b76127af62393b957a7a5f50c"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:6f2769f833bf25c4b9f6f1f5c9fc87245a6cb4c0ce35310e3d52ff6e1767ce7f"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.rpm",
+              "size": 203298908,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.rpm",
+              "digest": "sha256:6da14ab877fdfb24556ed955736e406d461abbe3c61a4f5d078c0fa34f4d8b11"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.rpm.asc",
+              "digest": "sha256:391e8c3d18d679559429c523175bb20684e03ccfec0990d2f9f47f0bb2a734c8"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.tar.gz",
+              "size": 201181571,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.tar.gz",
+              "digest": "sha256:b8344bd7c7b98fdb3ce358ae973b39abd31da7e94408946a622e729c3b2a6e57"
+            },
+            {
+              "name": "photocraft-0.24.3-linux-x86_64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:e6aae395e25c3c14783404e60ae8d00b163cfcc26147e744ffd14d7f2d93d754"
+            },
+            {
+              "name": "photocraft-0.24.3-macos-universal.dmg",
+              "size": 398472545,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-macos-universal.dmg",
+              "digest": "sha256:d6da628a26a35c45874c2591ec8c32beb9c790190618b09cc8a9f73d5d196853"
+            },
+            {
+              "name": "photocraft-0.24.3-windows-arm64-portable.zip",
+              "size": 197463924,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-arm64-portable.zip",
+              "digest": "sha256:6cfb1b1b3e04687e57a8bef6499a57700337e75c4866be5427e2045fdba8770e"
+            },
+            {
+              "name": "photocraft-0.24.3-windows-arm64-symbols.zip",
+              "size": 9510765,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-arm64-symbols.zip",
+              "digest": "sha256:9397b22a7e188a843b62fda4ad1203d077e0fbc1d42e179054e2b097c68c66c0"
+            },
+            {
+              "name": "photocraft-0.24.3-windows-arm64.msi",
+              "size": 154189824,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-arm64.msi",
+              "digest": "sha256:654886bd05f120f005bc66b3dbd5c7785fe6a852192d70e619bd2b36320b2e8c"
+            },
+            {
+              "name": "photocraft-0.24.3-windows-x64-portable.zip",
+              "size": 207621259,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-x64-portable.zip",
+              "digest": "sha256:4945f73245320a09cdb7edfdb39250a60acf6e9fb91dfe5668d3b9d86571f098"
+            },
+            {
+              "name": "photocraft-0.24.3-windows-x64-symbols.zip",
+              "size": 10170693,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-x64-symbols.zip",
+              "digest": "sha256:cfe992fe61f31838f2900994c3f7a30a2856dddf1ce4094b8ff3bd00048a154f"
+            },
+            {
+              "name": "photocraft-0.24.3-windows-x64.msi",
+              "size": 164851712,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-x64.msi",
+              "digest": "sha256:26fb49f33dab1f8bd148f774aa18f42f5dd59561c99966dd3e0972b34fa1368b"
+            },
+            {
+              "name": "photocraft-cli-0.24.3-macos-universal.zip",
+              "size": 139320585,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-cli-0.24.3-macos-universal.zip",
+              "digest": "sha256:f504bf72b91905864a91510532945f9e3dbd97754181db056e7dd2ed4e52ee15"
+            },
+            {
+              "name": "photocraft-web-0.24.3.zip",
+              "size": 32304183,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-web-0.24.3.zip",
+              "digest": "sha256:14d836c4c13d6f6d95aee9d3c46d81ee07957f4572b2fb90686c2185728d78ad"
+            },
+            {
+              "name": "release-signing-key.asc",
+              "size": 803,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 5341,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/SHA256SUMS.txt",
+              "digest": "sha256:89f5f2f3a4d622016ba29e26d2574b026f9d080fb8ed28d9e8ebddd7519b1cb8"
+            },
+            {
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/SHA256SUMS.txt.asc",
+              "digest": "sha256:7c24de87448d48b5531488e418e2a92a3b29a61bc3f263b33e7da216cad5081a"
+            }
+          ]
+        },
         {
           "tag_name": "v0.24.2",
           "name": "PhotoCraft v0.24.2",
@@ -55691,7 +56011,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1796660847,
+      "checked_at": 1796663869,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -59938,7 +60258,7 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1796660848,
+      "checked_at": 1796663870,
       "latest_tag": "v0.7.1",
       "releases": [
         {
@@ -62829,7 +63149,7 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1796660850,
+      "checked_at": 1796663872,
       "latest_tag": "v0.25.3",
       "releases": [
         {
@@ -68730,7 +69050,7 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1796660851,
+      "checked_at": 1796663873,
       "latest_tag": "v0.20.2",
       "releases": [
         {
@@ -74049,7 +74369,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"dcf3b937d16ceb23e202b457e9d569fbe266ebf52e9eea4469a1cf54bde61419\"",
+      "etag": "\"747aca1a44b8a761fdea5fc822b72185427494fdf98e2144d3041272997ac814\"",
       "body": {
         "assets": [
           {
@@ -74366,7 +74686,7 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"f049b52e0d5be7b65f42e7849497a1f2d48e69f50b54ad946b5cd689b9492dc4\"",
+      "etag": "\"3c2cb92d560125f9926c340cda9748a66ae3d962811d7601562459d98d77b74b\"",
       "body": [
         {
           "assets": [
@@ -76519,7 +76839,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"43a2c6fe90bb8180d8e22d90bfed3a8121794e5c49bb192cf1fc89b956c306ee\"",
+      "etag": "\"088ff85a52b7aa003a08a257c788ac581331768b4ab9060d78a3dc9fc8c166a1\"",
       "body": {
         "assets": [
           {
@@ -76800,7 +77120,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"7cddb021f673786bb3bf5076c7a13f585181ed7b7363883d310dd5473e6d3393\"",
+      "etag": "\"33cd7f6610c9020a0588040d15710642c489c82bb81423fcd9bedee4bb21ab8b\"",
       "body": [
         {
           "assets": [
@@ -77883,7 +78203,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"229ed1f4abf23053fa666c217e227b76b69f575ae14b82135ca3797748d6da64\"",
+      "etag": "\"668adad9edea1c085e0f840ed8a7560d268e484ebcac20fdfdab21a6a469e8e8\"",
       "body": {
         "assets": [
           {
@@ -78194,7 +78514,7 @@
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"a05d64ec0d6047f09df6f7466c52766e1c0491980923f9ef5f1974caa4e5366f\"",
+      "etag": "\"c3379438c1579029d5886300a06e20108b965cf29703753852449aca2448b0b3\"",
       "body": [
         {
           "assets": [
@@ -84171,7 +84491,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"2c65531aed7256342563649b7556211c626c4e401965c4ee3f611ba34677abd1\"",
+      "etag": "\"47e54d4f176f8776d7fc901c13a5802686290479f2999ad2bce0299ed8618a19\"",
       "body": {
         "assets": [
           {
@@ -84482,7 +84802,7 @@
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"8e9f45fed31954d8b6c4ecdece9e5a20eee35aad04842ad82496dfa1c856e1af\"",
+      "etag": "\"f34a7274e2800639116257b7aeef8ae716238e837c95c603129a41c8905dcc18\"",
       "body": [
         {
           "assets": [
@@ -90285,7 +90605,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"9656005fabd6a5569d57a7a8ed42f58ba0dd289a0ce291e6056c3aa99698f859\"",
+      "etag": "\"51aec6eef6d0e43a3e6fb90361f92e3aca7e5511d286fcd14c2d5f019c725bff\"",
       "body": {
         "assets": [
           {
@@ -90596,7 +90916,7 @@
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"55b0f409e6521743a96e17811611dcd7e5852af9314dcd0834f77f6d57affa26\"",
+      "etag": "\"006e9424f1cc3a8f0556bc6dc28aa4db0147b1d583276a72f3c128e0333e2ef2\"",
       "body": [
         {
           "assets": [
@@ -97131,7 +97451,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"2ace035abbd89465b322c52f81e9d4665e7ed0eae45ff88ac792763f1b64146e\"",
+      "etag": "\"22740dc5e36097ea6c2ade2c3a9e84261242e02f00448306e69bfafe04082915\"",
       "body": {
         "assets": [
           {
@@ -97442,7 +97762,7 @@
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"cd21c5b6ac8b0a1ffd2177a075faf8d693c75d6799e138dad50366ea34829016\"",
+      "etag": "\"5355e36bf8ff7d7b18d384f95351bf8cb7c1216294dd185ecdcca6db7eccd596\"",
       "body": [
         {
           "assets": [
@@ -104001,7 +104321,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"013352eb4f9cc49d573c1cd1efaa98a958c9db40b569ad76a012461715a9e14e\"",
+      "etag": "\"99e0b8a1bf84663b9e95d31780c985e9ab3d516c92ded774383c95b7c5e1949f\"",
       "body": {
         "assets": [
           {
@@ -104336,7 +104656,7 @@
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"f2b7ae4cdfd83cd94bc0cd1d3999a741d8a3f545bdd6675038b2028631ffc0c0\"",
+      "etag": "\"6ec693f89d18e2af7e2e4596713d98f5d85c306a1f3509acccbb005088060852\"",
       "body": [
         {
           "assets": [
@@ -109859,7 +110179,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"42d34fa7fa30c75416864c5288956a2fd9a8655428b0bb70eab6bbe58501462c\"",
+      "etag": "\"327d2de343aff8bdc53b296769a968b4a5a12b9729ce2e3f3e2e6fab1f416129\"",
       "body": {
         "assets": [
           {
@@ -110170,7 +110490,7 @@
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"815bea3c15fba797f99ece78de20147b5e83a527d23aec9defa1bc432010728d\"",
+      "etag": "\"a8cea147076eaf3401a3bd8d26034e0ca5e74de99a97196d4838a0bef663ef76\"",
       "body": [
         {
           "assets": [
@@ -116237,7 +116557,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"110cc5d91b75e5d35b910db4330e38a03f4e539a7a6394fd5d154381d3c24c60\"",
+      "etag": "\"ab29ff7b80989001e3725cfbc7235a7516c1ed79d2df3a5fee6684b3974c2bc0\"",
       "body": {
         "assets": [
           {
@@ -116548,7 +116868,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"196a694c537edb0d47332d28478ec550b092229a924d70e379ce347a7fb32d20\"",
+      "etag": "\"ebcd6cbdf80ce4a0424644efbea47b1919018d1b32bd50197b323d27458e124b\"",
       "body": [
         {
           "assets": [
@@ -122107,7 +122427,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"aae326a2417c22162f12fbb719171e979cc20cc63a2c6e85c51cbe7667e9215c\"",
+      "etag": "\"772931363f6b8270b91cc06ef69f8b977b2440932db1df08af4306db4058e4b4\"",
       "body": {
         "assets": [
           {
@@ -122418,7 +122738,7 @@
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"9022e1693c452d90b0601bcf94a38c65b0547b8e747afddf18bb9456681e989a\"",
+      "etag": "\"e5d45a7272f8800946861133b9f02ce03d615b8411b087e5e8a802ea1d908a31\"",
       "body": [
         {
           "assets": [
@@ -128073,7 +128393,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"a4650435fd1c78d36ff6b33e9392138150dcb8b0d1e90b454564b5588255a23f\"",
+      "etag": "\"292757b369a66fe46585e6d26d9c096982d4e8701dc70123c82f5c1d12f7a4a5\"",
       "body": {
         "assets": [
           {
@@ -128384,7 +128704,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"3ca4333965395c45b6d26c92e99f68d64cb4d5f32fb71d2ffee993b14e5891af\"",
+      "etag": "\"b07df0e454f7f5c13a82b17e5574c61efac83ffe78d076ddc5bc96f602ec0bf9\"",
       "body": [
         {
           "assets": [
@@ -131699,7 +132019,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"cb51181398e765a019935d30fb8865ef25256f85f6e0127a7e429f2c338f6237\"",
+      "etag": "\"863765f36e6c780dd3e29d2b289887e5182a64d64d6b1927754c8dc86246bbad\"",
       "body": {
         "assets": [
           {
@@ -132034,7 +132354,7 @@
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"1331b9f005a7e3f15668d8d2dc6708292508759cbe1901b4171c7247c3c9b346\"",
+      "etag": "\"4a83d4da4a262faa83186f096217cff46a714aed0be1237c58ebe1b5a51f5436\"",
       "body": [
         {
           "assets": [
@@ -139451,331 +139771,651 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"49e41bcb732a5e97a02ddafc36212b83bc44df34bd6af668195fe8cea5e4fb33\"",
+      "etag": "\"2606adbd8ae3fb9676d7680748270bdf9a75dcff988f43b13cff7f84a1631682\"",
       "body": {
         "assets": [
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-freebsd-aarch64.tar.gz",
-            "digest": "sha256:be4a765f17274fa0aeecc2856f2b45c41bc3a8e65055f81ef444785419b127ba",
-            "name": "photocraft-0.24.2-freebsd-aarch64.tar.gz",
-            "size": 195000210
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-freebsd-aarch64.tar.gz",
+            "digest": "sha256:1fc32111c14b38c1d24dfaf4b869024cd325f3fe1492daee1e33082e76bb565f",
+            "name": "photocraft-0.24.3-freebsd-aarch64.tar.gz",
+            "size": 195432105
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-freebsd-x86_64.tar.gz",
-            "digest": "sha256:92a0e3b0701c01e742f8cb0a03c36e1ffdace6ef87cb54c69f759bcab2963f82",
-            "name": "photocraft-0.24.2-freebsd-x86_64.tar.gz",
-            "size": 207277662
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-freebsd-x86_64.tar.gz",
+            "digest": "sha256:89e90be8664747e54310a4717bd4976a0e7db4df795df4d58b16d1c270e278c6",
+            "name": "photocraft-0.24.3-freebsd-x86_64.tar.gz",
+            "size": 207822112
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.AppImage",
-            "digest": "sha256:5580c2fda2f0525a99b037ed3de42e59684164ff2dec7bdd73a5d559a706bd19",
-            "name": "photocraft-0.24.2-linux-aarch64.AppImage",
-            "size": 179857928
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.AppImage",
+            "digest": "sha256:7cc0bbafb6cc79d377cbc968ea385ada2916f01b9010facefcd04f10d530a78b",
+            "name": "photocraft-0.24.3-linux-aarch64.AppImage",
+            "size": 180398600
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.AppImage.asc",
-            "digest": "sha256:154d28d586635859bf6c495f9a05fc0346527ee92520f51ff54b564cc4a5915c",
-            "name": "photocraft-0.24.2-linux-aarch64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.AppImage.asc",
+            "digest": "sha256:239e9243df0743f2dd116d9e3dc682866a94a6dfa67b37e5c42771fc68cd3a92",
+            "name": "photocraft-0.24.3-linux-aarch64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.AppImage.zsync",
-            "digest": "sha256:2ee0fef983fadd5e5951b12cfc1b7654bfd76341fbd4f9a90cd75b1286fd82ac",
-            "name": "photocraft-0.24.2-linux-aarch64.AppImage.zsync",
-            "size": 307629
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.AppImage.zsync",
+            "digest": "sha256:a3ad36b5433e21b3d781851434e6c472b8b6dfa361c4a472ba75bfa061a562e2",
+            "name": "photocraft-0.24.3-linux-aarch64.AppImage.zsync",
+            "size": 308553
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.AppImage.zsync.asc",
-            "digest": "sha256:c72045ad0ef08de13543397d5c0391ae98b871ab56abb21a0eeecfc4dafeb52f",
-            "name": "photocraft-0.24.2-linux-aarch64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.AppImage.zsync.asc",
+            "digest": "sha256:a6680c1d45f99c7455f7c15ac837923b6970fd0dfbe65f9b11a309f7e8f27f0e",
+            "name": "photocraft-0.24.3-linux-aarch64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.deb",
-            "digest": "sha256:a2e05efbeec367ecd64f1dcfdef6f33de6f43dcfb9c4a41863e7eea2e3593b90",
-            "name": "photocraft-0.24.2-linux-aarch64.deb",
-            "size": 198359972
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.deb",
+            "digest": "sha256:aca33ffd4c1f9a846a65af299e7ad587a3b8160c7bdddecc4202f7292f858927",
+            "name": "photocraft-0.24.3-linux-aarch64.deb",
+            "size": 198945154
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.deb.asc",
-            "digest": "sha256:3e353127e29e41734c00549a9306147ca3978f030c2f7d1bb9d03e330e765041",
-            "name": "photocraft-0.24.2-linux-aarch64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.deb.asc",
+            "digest": "sha256:dfe01706de9a07e951da9aaa7c5f58ef916706df2d8fc61cc69c298d71c9e969",
+            "name": "photocraft-0.24.3-linux-aarch64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.flatpak",
-            "digest": "sha256:0c4fcc4f620c454021ff8486cf96fd003704a0d3366554a05d74837de1db72dc",
-            "name": "photocraft-0.24.2-linux-aarch64.flatpak",
-            "size": 128012792
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.flatpak",
+            "digest": "sha256:a7d1e73a93275b6adab006fff29cab438f0b96a6d28d549a20513cfb1979afca",
+            "name": "photocraft-0.24.3-linux-aarch64.flatpak",
+            "size": 128301816
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.flatpak.asc",
-            "digest": "sha256:79714640d454278f038de1204017b0af32a1b30d0bf723e6314b79f1e27be9d3",
-            "name": "photocraft-0.24.2-linux-aarch64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.flatpak.asc",
+            "digest": "sha256:16b14b6b33f0d11f7c3a3cc0fa727141d1b0569dde22fe02f73fe2c21585284b",
+            "name": "photocraft-0.24.3-linux-aarch64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.oci-manifest.json",
-            "digest": "sha256:7cc2be69fb65b86dea49bf677225c70be920a1534bff73334a7dae653a08b3cc",
-            "name": "photocraft-0.24.2-linux-aarch64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.oci-manifest.json",
+            "digest": "sha256:e59a2516e2e408a83067791792d1f00246fd36eceafe50f1be9285f3978a64ba",
+            "name": "photocraft-0.24.3-linux-aarch64.oci-manifest.json",
             "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.oci.sig",
-            "digest": "sha256:3701fa0fb092b8cec2e83b256668d859d22a6af195542185d91b849a62c8b08c",
-            "name": "photocraft-0.24.2-linux-aarch64.oci.sig",
-            "size": 383
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.oci.sig",
+            "digest": "sha256:bb57be20ebab85469857d93bcddc4871746329ea5a558d8c82efb0e3bde574ce",
+            "name": "photocraft-0.24.3-linux-aarch64.oci.sig",
+            "size": 387
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.pkg.tar.zst",
-            "digest": "sha256:75e4cd44250826f87e3f0d8484e33024eccd64ce6e5ac78791a0541200c9af69",
-            "name": "photocraft-0.24.2-linux-aarch64.pkg.tar.zst",
-            "size": 142830327
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.pkg.tar.zst",
+            "digest": "sha256:35b58a350399fb860ffc83f08a7f029f7a06bb84477f74b7ae7a95072702d636",
+            "name": "photocraft-0.24.3-linux-aarch64.pkg.tar.zst",
+            "size": 143175173
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.pkg.tar.zst.sig",
-            "digest": "sha256:52385cd913cfd1332f5ea2ae04e11704ea50a77d52a189dce0c57bddbc3b366f",
-            "name": "photocraft-0.24.2-linux-aarch64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.pkg.tar.zst.sig",
+            "digest": "sha256:e431c4ec72d503c39fcdb41ade9acf3d37d850251c43e8e6943eb9575ef45788",
+            "name": "photocraft-0.24.3-linux-aarch64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.rpm",
-            "digest": "sha256:ba22efa8095eb8e944ea1bcb208eb37d85b982f6e7958fe0ffa5a794b0d59a0c",
-            "name": "photocraft-0.24.2-linux-aarch64.rpm",
-            "size": 196497372
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.rpm",
+            "digest": "sha256:0291b817a1b51fe372ac2969312d0188b9a30a88cbd245b23687f097299b0052",
+            "name": "photocraft-0.24.3-linux-aarch64.rpm",
+            "size": 197077386
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.rpm.asc",
-            "digest": "sha256:88671103074a6dd3bafb3c8efb8c2bfc3203804b45c217acd1e7b77e6a06caf7",
-            "name": "photocraft-0.24.2-linux-aarch64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.rpm.asc",
+            "digest": "sha256:f227e47d6f899d8edb0225829dbac3b42f5322f7820128734d40cce1502c6953",
+            "name": "photocraft-0.24.3-linux-aarch64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.tar.gz",
-            "digest": "sha256:ef0db69c752ad2485f39acfae181a8ebc7315742867764e4cc54bac34ff11b77",
-            "name": "photocraft-0.24.2-linux-aarch64.tar.gz",
-            "size": 192102814
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.tar.gz",
+            "digest": "sha256:1510d6d115514f8c43a935276d04558e9ac109c42b03a80f32824996331b93ea",
+            "name": "photocraft-0.24.3-linux-aarch64.tar.gz",
+            "size": 192646090
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.tar.gz.asc",
-            "digest": "sha256:6ae7fbf234e67c093d66b533815c43e0b1a6927c6269e6fcec4089196d2c6f7d",
-            "name": "photocraft-0.24.2-linux-aarch64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.tar.gz.asc",
+            "digest": "sha256:e7481d17f3212c91e950dbfae2bc81a883866da8ae375f85e7a2cb8c0a1827dc",
+            "name": "photocraft-0.24.3-linux-aarch64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-riscv64.deb",
-            "digest": "sha256:7b1a76927c088b7ace487ff0df3cbe8e96db3f9c2562acf7590ceeffb85964bd",
-            "name": "photocraft-0.24.2-linux-riscv64.deb",
-            "size": 202372742
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.deb",
+            "digest": "sha256:7b644933c403a825a955f6bdf3284e5666676769c02b39241745924d73f130d1",
+            "name": "photocraft-0.24.3-linux-riscv64.deb",
+            "size": 203190132
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-riscv64.deb.asc",
-            "digest": "sha256:98797886659038087c331342e9f5abd6c20a39f15e9c77e735c3a709488c9d27",
-            "name": "photocraft-0.24.2-linux-riscv64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.deb.asc",
+            "digest": "sha256:02eb96c06969e009c06b10e24cff25e6edd63c2325dbb7b2edc49a64bc187830",
+            "name": "photocraft-0.24.3-linux-riscv64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-riscv64.rpm",
-            "digest": "sha256:767b375d67fe5c9e3f85a5ec3b80e85983c46ec73175e842346dd1a480346b46",
-            "name": "photocraft-0.24.2-linux-riscv64.rpm",
-            "size": 201384559
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.rpm",
+            "digest": "sha256:11a0d61b054b1d47b232b4dbc27a22f277b1290c5cbfd23316962ba12730ec97",
+            "name": "photocraft-0.24.3-linux-riscv64.rpm",
+            "size": 202186647
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-riscv64.rpm.asc",
-            "digest": "sha256:3f40e6d595138019b7e6118367cf584401b0484d22b780db952c86f6cdc777cc",
-            "name": "photocraft-0.24.2-linux-riscv64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.rpm.asc",
+            "digest": "sha256:e86377c2d22db24f47d10a39d493e16d775a72351f5d2b250486d9e95065ebee",
+            "name": "photocraft-0.24.3-linux-riscv64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-riscv64.tar.gz",
-            "digest": "sha256:e73dc44ebe2a99852f10b8ba8427369a594e7bf171beeb8902267a2e242f87c8",
-            "name": "photocraft-0.24.2-linux-riscv64.tar.gz",
-            "size": 198895724
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.tar.gz",
+            "digest": "sha256:eb56fc1140e70ace04be89363c9c5191166bed98bcb1466b9258228e489c916f",
+            "name": "photocraft-0.24.3-linux-riscv64.tar.gz",
+            "size": 199686494
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-riscv64.tar.gz.asc",
-            "digest": "sha256:df5af907d21314933401e497bf6cd75a868a39f823ab2a62a9f62eaa90731f63",
-            "name": "photocraft-0.24.2-linux-riscv64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.tar.gz.asc",
+            "digest": "sha256:f1c1b31c2043f42a52bcdc6a224058711af44d89a3ea855571ef638334dc0035",
+            "name": "photocraft-0.24.3-linux-riscv64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.AppImage",
-            "digest": "sha256:1fc58dafa598d0ae0a94ee36f17dace501c386d805e4e684fc006cf18a35d25a",
-            "name": "photocraft-0.24.2-linux-x86_64.AppImage",
-            "size": 187243000
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.AppImage",
+            "digest": "sha256:d1b2cc99ccabc8f9633f982df79fa7d16a93120ab6b7104b5256d07405ac6cb7",
+            "name": "photocraft-0.24.3-linux-x86_64.AppImage",
+            "size": 187750904
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.AppImage.asc",
-            "digest": "sha256:cfcd09a8fbb468c54e1c1d28ca3879f8e22983044c61078f6f33eccfdbea5281",
-            "name": "photocraft-0.24.2-linux-x86_64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.AppImage.asc",
+            "digest": "sha256:8f4b9bfa08832c7d3618f5b30c9860129ab5bca48dee666dab1f797b0b7693be",
+            "name": "photocraft-0.24.3-linux-x86_64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.AppImage.zsync",
-            "digest": "sha256:4fa63570e5ea92315661ea65267eec5a5c21f2135704fc576caebb4e7426d0df",
-            "name": "photocraft-0.24.2-linux-x86_64.AppImage.zsync",
-            "size": 320248
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.AppImage.zsync",
+            "digest": "sha256:0d80125ec5b1cfd256fbf3ad1b48d3cf1df36c147cd07cf6eb965b405b013552",
+            "name": "photocraft-0.24.3-linux-x86_64.AppImage.zsync",
+            "size": 321116
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.AppImage.zsync.asc",
-            "digest": "sha256:e26d16623afdb9a26b8c17c4bfcb286f3e37e3648c3fc0442a6d1e43eb234ba2",
-            "name": "photocraft-0.24.2-linux-x86_64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.AppImage.zsync.asc",
+            "digest": "sha256:974aa0cef94234365a1923a95834cd8172d49c1e237b1cee0f8359a5c92ee86a",
+            "name": "photocraft-0.24.3-linux-x86_64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.deb",
-            "digest": "sha256:c836d62379c2c7bfc30e516b3462b43aef06aa0872563b127a4710d11f03b457",
-            "name": "photocraft-0.24.2-linux-x86_64.deb",
-            "size": 204131244
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.deb",
+            "digest": "sha256:f8e641a0eb759112d758087be79a07818a8ae92cf80e1daa6fba92ff16a25249",
+            "name": "photocraft-0.24.3-linux-x86_64.deb",
+            "size": 204702034
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.deb.asc",
-            "digest": "sha256:a7cd1ac26156904a3aacefdc957c3db3436f023c95b593ff8c85c322352015b4",
-            "name": "photocraft-0.24.2-linux-x86_64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.deb.asc",
+            "digest": "sha256:9b21acf9c712163e80950dc22a6d1031a92ac553b65e2083d56ec988453c04b4",
+            "name": "photocraft-0.24.3-linux-x86_64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.flatpak",
-            "digest": "sha256:d5f5ce61f0eebcc29acdacb215cc16e95ac93fa90ace11be7f811470120693ae",
-            "name": "photocraft-0.24.2-linux-x86_64.flatpak",
-            "size": 137513056
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.flatpak",
+            "digest": "sha256:0a633cf8081bae7ab42be1f3270fd5bfd372205c8e62fc568b02dad7958ea436",
+            "name": "photocraft-0.24.3-linux-x86_64.flatpak",
+            "size": 137826288
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.flatpak.asc",
-            "digest": "sha256:dfb1f4b9d5f5863d996018761ff748e8bcdcc4cd1772f73c98f9add90076cc44",
-            "name": "photocraft-0.24.2-linux-x86_64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.flatpak.asc",
+            "digest": "sha256:fb13db8831bfc6de5a0ab5367b80e5c2dabdbf8fb6382be7d9e384ebf971e9af",
+            "name": "photocraft-0.24.3-linux-x86_64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.oci-manifest.json",
-            "digest": "sha256:46b07690efa56837be2ba5ea630c1c25b2259e14d5ef71b9249423dd1338b169",
-            "name": "photocraft-0.24.2-linux-x86_64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.oci-manifest.json",
+            "digest": "sha256:b12bf76d11e99764da17271db62ae40e99f7b464f5b6025422e6c837af4fd195",
+            "name": "photocraft-0.24.3-linux-x86_64.oci-manifest.json",
             "size": 494
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.oci.sig",
-            "digest": "sha256:e5d3eb6d9cc0f401a4d543ed2b0a83219b5ea7e0008d06751ca5707edff5fcf8",
-            "name": "photocraft-0.24.2-linux-x86_64.oci.sig",
-            "size": 380
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.oci.sig",
+            "digest": "sha256:e3ff49577e71ef55e330273c02ffbaa1a87cc080846f3256276ef195d7069e0a",
+            "name": "photocraft-0.24.3-linux-x86_64.oci.sig",
+            "size": 386
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.pkg.tar.zst",
-            "digest": "sha256:568985d97ac9e1a4c6893f88b73672310f9e29c4839762f14265f62c6a1d1465",
-            "name": "photocraft-0.24.2-linux-x86_64.pkg.tar.zst",
-            "size": 147771503
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.pkg.tar.zst",
+            "digest": "sha256:a2954e935b3a0700a6dfba443b3363040124f11b76127af62393b957a7a5f50c",
+            "name": "photocraft-0.24.3-linux-x86_64.pkg.tar.zst",
+            "size": 148108442
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.pkg.tar.zst.sig",
-            "digest": "sha256:680e05be367c88a206b8190e600d48a61ae9b3c5c622b7caf1a2b4bf49c37570",
-            "name": "photocraft-0.24.2-linux-x86_64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.pkg.tar.zst.sig",
+            "digest": "sha256:6f2769f833bf25c4b9f6f1f5c9fc87245a6cb4c0ce35310e3d52ff6e1767ce7f",
+            "name": "photocraft-0.24.3-linux-x86_64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.rpm",
-            "digest": "sha256:6c3504793656cad17edae600c374d4a363fd4dffc35516bf6f25570a672430a8",
-            "name": "photocraft-0.24.2-linux-x86_64.rpm",
-            "size": 202719656
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.rpm",
+            "digest": "sha256:6da14ab877fdfb24556ed955736e406d461abbe3c61a4f5d078c0fa34f4d8b11",
+            "name": "photocraft-0.24.3-linux-x86_64.rpm",
+            "size": 203298908
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.rpm.asc",
-            "digest": "sha256:2fac5d49a442f71067a83cdd7b68e165f1fd0ceb0366bdd413489b7a7928edbd",
-            "name": "photocraft-0.24.2-linux-x86_64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.rpm.asc",
+            "digest": "sha256:391e8c3d18d679559429c523175bb20684e03ccfec0990d2f9f47f0bb2a734c8",
+            "name": "photocraft-0.24.3-linux-x86_64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.tar.gz",
-            "digest": "sha256:ec4dd0d51abbe89921ceea5af77e6d14f1799ecbac081df30d0eb43670a1276b",
-            "name": "photocraft-0.24.2-linux-x86_64.tar.gz",
-            "size": 200591811
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.tar.gz",
+            "digest": "sha256:b8344bd7c7b98fdb3ce358ae973b39abd31da7e94408946a622e729c3b2a6e57",
+            "name": "photocraft-0.24.3-linux-x86_64.tar.gz",
+            "size": 201181571
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.tar.gz.asc",
-            "digest": "sha256:0218d8b0c2dda3f33b6d3d7e0340430cb781642cfeab91fb54e7c1adff46559c",
-            "name": "photocraft-0.24.2-linux-x86_64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.tar.gz.asc",
+            "digest": "sha256:e6aae395e25c3c14783404e60ae8d00b163cfcc26147e744ffd14d7f2d93d754",
+            "name": "photocraft-0.24.3-linux-x86_64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-macos-universal.dmg",
-            "digest": "sha256:d2356506df1532cc2f50e6f672c97cccc5cd84a23d8c80da5cb6e08502a77186",
-            "name": "photocraft-0.24.2-macos-universal.dmg",
-            "size": 397339285
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-macos-universal.dmg",
+            "digest": "sha256:d6da628a26a35c45874c2591ec8c32beb9c790190618b09cc8a9f73d5d196853",
+            "name": "photocraft-0.24.3-macos-universal.dmg",
+            "size": 398472545
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-windows-arm64-portable.zip",
-            "digest": "sha256:fec52a5944aef3d2eeec78c1b1dae6f6a45cd4689c33a15142dc29cf41119010",
-            "name": "photocraft-0.24.2-windows-arm64-portable.zip",
-            "size": 196904159
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-arm64-portable.zip",
+            "digest": "sha256:6cfb1b1b3e04687e57a8bef6499a57700337e75c4866be5427e2045fdba8770e",
+            "name": "photocraft-0.24.3-windows-arm64-portable.zip",
+            "size": 197463924
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-windows-arm64-symbols.zip",
-            "digest": "sha256:3a85fae2dfc3d24493d3884af5663813875fa0256ff22110372d6f3021b82d8d",
-            "name": "photocraft-0.24.2-windows-arm64-symbols.zip",
-            "size": 9495166
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-arm64-symbols.zip",
+            "digest": "sha256:9397b22a7e188a843b62fda4ad1203d077e0fbc1d42e179054e2b097c68c66c0",
+            "name": "photocraft-0.24.3-windows-arm64-symbols.zip",
+            "size": 9510765
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-windows-arm64.msi",
-            "digest": "sha256:5b697303680af8b86208bcdb0e304b9e6a7b21a93be19311654ab06c0ba00683",
-            "name": "photocraft-0.24.2-windows-arm64.msi",
-            "size": 153796608
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-arm64.msi",
+            "digest": "sha256:654886bd05f120f005bc66b3dbd5c7785fe6a852192d70e619bd2b36320b2e8c",
+            "name": "photocraft-0.24.3-windows-arm64.msi",
+            "size": 154189824
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-windows-x64-portable.zip",
-            "digest": "sha256:aab954bcaf54819f7bb401507d29f019bd5ea1dd17d6437f496d2049d79d607b",
-            "name": "photocraft-0.24.2-windows-x64-portable.zip",
-            "size": 207007172
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-x64-portable.zip",
+            "digest": "sha256:4945f73245320a09cdb7edfdb39250a60acf6e9fb91dfe5668d3b9d86571f098",
+            "name": "photocraft-0.24.3-windows-x64-portable.zip",
+            "size": 207621259
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-windows-x64-symbols.zip",
-            "digest": "sha256:e843afdf7099c54f166725959683136e721c168d9e335c52cf9dfa84591f20ff",
-            "name": "photocraft-0.24.2-windows-x64-symbols.zip",
-            "size": 10115162
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-x64-symbols.zip",
+            "digest": "sha256:cfe992fe61f31838f2900994c3f7a30a2856dddf1ce4094b8ff3bd00048a154f",
+            "name": "photocraft-0.24.3-windows-x64-symbols.zip",
+            "size": 10170693
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-windows-x64.msi",
-            "digest": "sha256:862d1ec09e3e55e1ee77d0d0a2ec865d86d3405b77a557fbef442fd2b2058d16",
-            "name": "photocraft-0.24.2-windows-x64.msi",
-            "size": 164433920
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-x64.msi",
+            "digest": "sha256:26fb49f33dab1f8bd148f774aa18f42f5dd59561c99966dd3e0972b34fa1368b",
+            "name": "photocraft-0.24.3-windows-x64.msi",
+            "size": 164851712
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-cli-0.24.2-macos-universal.zip",
-            "digest": "sha256:4fef8d7f704838a402cf236b46eacf860bcf2274c68dc71d9c6b5691cad6954f",
-            "name": "photocraft-cli-0.24.2-macos-universal.zip",
-            "size": 138933028
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-cli-0.24.3-macos-universal.zip",
+            "digest": "sha256:f504bf72b91905864a91510532945f9e3dbd97754181db056e7dd2ed4e52ee15",
+            "name": "photocraft-cli-0.24.3-macos-universal.zip",
+            "size": 139320585
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-web-0.24.2.zip",
-            "digest": "sha256:710f8a40e7b8d2d4904091eac27dc37d613afab01f6fbf8748a08de382d20a27",
-            "name": "photocraft-web-0.24.2.zip",
-            "size": 32196462
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-web-0.24.3.zip",
+            "digest": "sha256:14d836c4c13d6f6d95aee9d3c46d81ee07957f4572b2fb90686c2185728d78ad",
+            "name": "photocraft-web-0.24.3.zip",
+            "size": 32304183
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/release-signing-key.asc",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/release-signing-key.asc",
             "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
             "name": "release-signing-key.asc",
             "size": 803
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/SHA256SUMS.txt",
-            "digest": "sha256:b0c4d5cfad94ef8a9eb422c1ee540a3144e40cd2d0254e84ffbb1a554de6b6cf",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/SHA256SUMS.txt",
+            "digest": "sha256:89f5f2f3a4d622016ba29e26d2574b026f9d080fb8ed28d9e8ebddd7519b1cb8",
             "name": "SHA256SUMS.txt",
             "size": 5341
           },
           {
-            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/SHA256SUMS.txt.asc",
-            "digest": "sha256:0d3ec52f5fcc3eeb7acb2443df212d2003cacfc106ed4a81ceb5e8f13618e25f",
+            "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/SHA256SUMS.txt.asc",
+            "digest": "sha256:7c24de87448d48b5531488e418e2a92a3b29a61bc3f263b33e7da216cad5081a",
             "name": "SHA256SUMS.txt.asc",
             "size": 228
           }
         ],
         "draft": false,
-        "name": "PhotoCraft v0.24.2",
+        "name": "PhotoCraft v0.24.3",
         "prerelease": false,
-        "tag_name": "v0.24.2"
+        "tag_name": "v0.24.3"
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"bf4fb2af9ee2aa696b9d5e97aeb39b14a9e6c75a2635008d3d114fae2c65e31d\"",
+      "etag": "\"7261eccbd10c15079ed8897dfcdf0c21014d73ffce58bb8f3378215b0d03e380\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-freebsd-aarch64.tar.gz",
+              "digest": "sha256:1fc32111c14b38c1d24dfaf4b869024cd325f3fe1492daee1e33082e76bb565f",
+              "name": "photocraft-0.24.3-freebsd-aarch64.tar.gz",
+              "size": 195432105
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-freebsd-x86_64.tar.gz",
+              "digest": "sha256:89e90be8664747e54310a4717bd4976a0e7db4df795df4d58b16d1c270e278c6",
+              "name": "photocraft-0.24.3-freebsd-x86_64.tar.gz",
+              "size": 207822112
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.AppImage",
+              "digest": "sha256:7cc0bbafb6cc79d377cbc968ea385ada2916f01b9010facefcd04f10d530a78b",
+              "name": "photocraft-0.24.3-linux-aarch64.AppImage",
+              "size": 180398600
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.AppImage.asc",
+              "digest": "sha256:239e9243df0743f2dd116d9e3dc682866a94a6dfa67b37e5c42771fc68cd3a92",
+              "name": "photocraft-0.24.3-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:a3ad36b5433e21b3d781851434e6c472b8b6dfa361c4a472ba75bfa061a562e2",
+              "name": "photocraft-0.24.3-linux-aarch64.AppImage.zsync",
+              "size": 308553
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:a6680c1d45f99c7455f7c15ac837923b6970fd0dfbe65f9b11a309f7e8f27f0e",
+              "name": "photocraft-0.24.3-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.deb",
+              "digest": "sha256:aca33ffd4c1f9a846a65af299e7ad587a3b8160c7bdddecc4202f7292f858927",
+              "name": "photocraft-0.24.3-linux-aarch64.deb",
+              "size": 198945154
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.deb.asc",
+              "digest": "sha256:dfe01706de9a07e951da9aaa7c5f58ef916706df2d8fc61cc69c298d71c9e969",
+              "name": "photocraft-0.24.3-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.flatpak",
+              "digest": "sha256:a7d1e73a93275b6adab006fff29cab438f0b96a6d28d549a20513cfb1979afca",
+              "name": "photocraft-0.24.3-linux-aarch64.flatpak",
+              "size": 128301816
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.flatpak.asc",
+              "digest": "sha256:16b14b6b33f0d11f7c3a3cc0fa727141d1b0569dde22fe02f73fe2c21585284b",
+              "name": "photocraft-0.24.3-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:e59a2516e2e408a83067791792d1f00246fd36eceafe50f1be9285f3978a64ba",
+              "name": "photocraft-0.24.3-linux-aarch64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.oci.sig",
+              "digest": "sha256:bb57be20ebab85469857d93bcddc4871746329ea5a558d8c82efb0e3bde574ce",
+              "name": "photocraft-0.24.3-linux-aarch64.oci.sig",
+              "size": 387
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:35b58a350399fb860ffc83f08a7f029f7a06bb84477f74b7ae7a95072702d636",
+              "name": "photocraft-0.24.3-linux-aarch64.pkg.tar.zst",
+              "size": 143175173
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:e431c4ec72d503c39fcdb41ade9acf3d37d850251c43e8e6943eb9575ef45788",
+              "name": "photocraft-0.24.3-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.rpm",
+              "digest": "sha256:0291b817a1b51fe372ac2969312d0188b9a30a88cbd245b23687f097299b0052",
+              "name": "photocraft-0.24.3-linux-aarch64.rpm",
+              "size": 197077386
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.rpm.asc",
+              "digest": "sha256:f227e47d6f899d8edb0225829dbac3b42f5322f7820128734d40cce1502c6953",
+              "name": "photocraft-0.24.3-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.tar.gz",
+              "digest": "sha256:1510d6d115514f8c43a935276d04558e9ac109c42b03a80f32824996331b93ea",
+              "name": "photocraft-0.24.3-linux-aarch64.tar.gz",
+              "size": 192646090
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:e7481d17f3212c91e950dbfae2bc81a883866da8ae375f85e7a2cb8c0a1827dc",
+              "name": "photocraft-0.24.3-linux-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.deb",
+              "digest": "sha256:7b644933c403a825a955f6bdf3284e5666676769c02b39241745924d73f130d1",
+              "name": "photocraft-0.24.3-linux-riscv64.deb",
+              "size": 203190132
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.deb.asc",
+              "digest": "sha256:02eb96c06969e009c06b10e24cff25e6edd63c2325dbb7b2edc49a64bc187830",
+              "name": "photocraft-0.24.3-linux-riscv64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.rpm",
+              "digest": "sha256:11a0d61b054b1d47b232b4dbc27a22f277b1290c5cbfd23316962ba12730ec97",
+              "name": "photocraft-0.24.3-linux-riscv64.rpm",
+              "size": 202186647
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.rpm.asc",
+              "digest": "sha256:e86377c2d22db24f47d10a39d493e16d775a72351f5d2b250486d9e95065ebee",
+              "name": "photocraft-0.24.3-linux-riscv64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.tar.gz",
+              "digest": "sha256:eb56fc1140e70ace04be89363c9c5191166bed98bcb1466b9258228e489c916f",
+              "name": "photocraft-0.24.3-linux-riscv64.tar.gz",
+              "size": 199686494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:f1c1b31c2043f42a52bcdc6a224058711af44d89a3ea855571ef638334dc0035",
+              "name": "photocraft-0.24.3-linux-riscv64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.AppImage",
+              "digest": "sha256:d1b2cc99ccabc8f9633f982df79fa7d16a93120ab6b7104b5256d07405ac6cb7",
+              "name": "photocraft-0.24.3-linux-x86_64.AppImage",
+              "size": 187750904
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.AppImage.asc",
+              "digest": "sha256:8f4b9bfa08832c7d3618f5b30c9860129ab5bca48dee666dab1f797b0b7693be",
+              "name": "photocraft-0.24.3-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:0d80125ec5b1cfd256fbf3ad1b48d3cf1df36c147cd07cf6eb965b405b013552",
+              "name": "photocraft-0.24.3-linux-x86_64.AppImage.zsync",
+              "size": 321116
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:974aa0cef94234365a1923a95834cd8172d49c1e237b1cee0f8359a5c92ee86a",
+              "name": "photocraft-0.24.3-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.deb",
+              "digest": "sha256:f8e641a0eb759112d758087be79a07818a8ae92cf80e1daa6fba92ff16a25249",
+              "name": "photocraft-0.24.3-linux-x86_64.deb",
+              "size": 204702034
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.deb.asc",
+              "digest": "sha256:9b21acf9c712163e80950dc22a6d1031a92ac553b65e2083d56ec988453c04b4",
+              "name": "photocraft-0.24.3-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.flatpak",
+              "digest": "sha256:0a633cf8081bae7ab42be1f3270fd5bfd372205c8e62fc568b02dad7958ea436",
+              "name": "photocraft-0.24.3-linux-x86_64.flatpak",
+              "size": 137826288
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.flatpak.asc",
+              "digest": "sha256:fb13db8831bfc6de5a0ab5367b80e5c2dabdbf8fb6382be7d9e384ebf971e9af",
+              "name": "photocraft-0.24.3-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:b12bf76d11e99764da17271db62ae40e99f7b464f5b6025422e6c837af4fd195",
+              "name": "photocraft-0.24.3-linux-x86_64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.oci.sig",
+              "digest": "sha256:e3ff49577e71ef55e330273c02ffbaa1a87cc080846f3256276ef195d7069e0a",
+              "name": "photocraft-0.24.3-linux-x86_64.oci.sig",
+              "size": 386
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:a2954e935b3a0700a6dfba443b3363040124f11b76127af62393b957a7a5f50c",
+              "name": "photocraft-0.24.3-linux-x86_64.pkg.tar.zst",
+              "size": 148108442
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:6f2769f833bf25c4b9f6f1f5c9fc87245a6cb4c0ce35310e3d52ff6e1767ce7f",
+              "name": "photocraft-0.24.3-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.rpm",
+              "digest": "sha256:6da14ab877fdfb24556ed955736e406d461abbe3c61a4f5d078c0fa34f4d8b11",
+              "name": "photocraft-0.24.3-linux-x86_64.rpm",
+              "size": 203298908
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.rpm.asc",
+              "digest": "sha256:391e8c3d18d679559429c523175bb20684e03ccfec0990d2f9f47f0bb2a734c8",
+              "name": "photocraft-0.24.3-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.tar.gz",
+              "digest": "sha256:b8344bd7c7b98fdb3ce358ae973b39abd31da7e94408946a622e729c3b2a6e57",
+              "name": "photocraft-0.24.3-linux-x86_64.tar.gz",
+              "size": 201181571
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:e6aae395e25c3c14783404e60ae8d00b163cfcc26147e744ffd14d7f2d93d754",
+              "name": "photocraft-0.24.3-linux-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-macos-universal.dmg",
+              "digest": "sha256:d6da628a26a35c45874c2591ec8c32beb9c790190618b09cc8a9f73d5d196853",
+              "name": "photocraft-0.24.3-macos-universal.dmg",
+              "size": 398472545
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-arm64-portable.zip",
+              "digest": "sha256:6cfb1b1b3e04687e57a8bef6499a57700337e75c4866be5427e2045fdba8770e",
+              "name": "photocraft-0.24.3-windows-arm64-portable.zip",
+              "size": 197463924
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-arm64-symbols.zip",
+              "digest": "sha256:9397b22a7e188a843b62fda4ad1203d077e0fbc1d42e179054e2b097c68c66c0",
+              "name": "photocraft-0.24.3-windows-arm64-symbols.zip",
+              "size": 9510765
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-arm64.msi",
+              "digest": "sha256:654886bd05f120f005bc66b3dbd5c7785fe6a852192d70e619bd2b36320b2e8c",
+              "name": "photocraft-0.24.3-windows-arm64.msi",
+              "size": 154189824
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-x64-portable.zip",
+              "digest": "sha256:4945f73245320a09cdb7edfdb39250a60acf6e9fb91dfe5668d3b9d86571f098",
+              "name": "photocraft-0.24.3-windows-x64-portable.zip",
+              "size": 207621259
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-x64-symbols.zip",
+              "digest": "sha256:cfe992fe61f31838f2900994c3f7a30a2856dddf1ce4094b8ff3bd00048a154f",
+              "name": "photocraft-0.24.3-windows-x64-symbols.zip",
+              "size": 10170693
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-x64.msi",
+              "digest": "sha256:26fb49f33dab1f8bd148f774aa18f42f5dd59561c99966dd3e0972b34fa1368b",
+              "name": "photocraft-0.24.3-windows-x64.msi",
+              "size": 164851712
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-cli-0.24.3-macos-universal.zip",
+              "digest": "sha256:f504bf72b91905864a91510532945f9e3dbd97754181db056e7dd2ed4e52ee15",
+              "name": "photocraft-cli-0.24.3-macos-universal.zip",
+              "size": 139320585
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-web-0.24.3.zip",
+              "digest": "sha256:14d836c4c13d6f6d95aee9d3c46d81ee07957f4572b2fb90686c2185728d78ad",
+              "name": "photocraft-web-0.24.3.zip",
+              "size": 32304183
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
+              "name": "release-signing-key.asc",
+              "size": 803
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/SHA256SUMS.txt",
+              "digest": "sha256:89f5f2f3a4d622016ba29e26d2574b026f9d080fb8ed28d9e8ebddd7519b1cb8",
+              "name": "SHA256SUMS.txt",
+              "size": 5341
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/SHA256SUMS.txt.asc",
+              "digest": "sha256:7c24de87448d48b5531488e418e2a92a3b29a61bc3f263b33e7da216cad5081a",
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228
+            }
+          ],
+          "draft": false,
+          "name": "PhotoCraft v0.24.3",
+          "prerelease": false,
+          "tag_name": "v0.24.3"
+        },
         {
           "assets": [
             {
@@ -146411,7 +147051,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"6ff7028ccb614896188d7236e61dcaaa18243b24a704427f39776f761517ad7b\"",
+      "etag": "\"9b7893576bce9c4e2e0644e39ed9f8592f988c80391c342f4e2225ccb80d0a9c\"",
       "body": {
         "assets": [
           {
@@ -146722,7 +147362,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"8b909772761c9530a1954574f515cb6c0ff952f0ac4f0a8dd63241b4a7f21fab\"",
+      "etag": "\"9d44d5ed2cfa55938f31ff07fe065c54cda273d42b6e4607c930b156cdc97d87\"",
       "body": [
         {
           "assets": [
@@ -151859,7 +152499,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"16bdd07002916077b10f40f4f5a5901e4319da09fc9f94750c6fb46534affd2c\"",
+      "etag": "\"e72a6ae384752a3559524d144739a0c8365f6d6ca888b684407426fa51c13a70\"",
       "body": {
         "assets": [
           {
@@ -152170,7 +152810,7 @@
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"9a9e582d8bc5f9db7467aafd96fa56b21821d930b8e39cf0fa8843013885e0b5\"",
+      "etag": "\"6430c42c0267ad80182da5e125e46beddc2cf3d64894c4541935350b79770f65\"",
       "body": [
         {
           "assets": [
@@ -155527,7 +156167,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"47ca1c9f18dc4f0d55590817a9ab24fc443fc789184ab0ba665634162dcd9190\"",
+      "etag": "\"7735042c43030bee1ea23898b68a673d0fa85034850904c9418263713777c29d\"",
       "body": {
         "assets": [
           {
@@ -155838,7 +156478,7 @@
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"ec2ea220b8b7404599e5b95e3d96c32bcbfa8c3976cd483069d088b1d03ba612\"",
+      "etag": "\"e61a2bfc50583c95cc664f76d70229f42a6ca50e1532b05dd0cd7b184ded801b\"",
       "body": [
         {
           "assets": [
@@ -162161,7 +162801,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"9acbbde2bd80e00e2323533d2170fff8e30b89519e6a706246378e3bd2b489f8\"",
+      "etag": "\"11aa43c83a148ebcbd835c2629a60cbf385015fa69837b660a26843f9fee27d2\"",
       "body": {
         "assets": [
           {
@@ -162472,7 +163112,7 @@
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"6887b98adb13eaaca0a56d48668dac543ac924b8d520c2a5a7b800a7ba4e012d\"",
+      "etag": "\"b3c609075ceb947dcdaa4498dfc9a6cdaf95c21d51f42e6ded2c4968da0b4e2b\"",
       "body": [
         {
           "assets": [
