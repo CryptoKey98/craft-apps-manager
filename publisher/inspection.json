@@ -18830,6 +18830,34 @@
         "inspector_version": 1
       },
       "used": 1796776168
+    },
+    {
+      "repository": "storytold/wordcraft",
+      "evidence": {
+        "tag": "v0.21.0",
+        "asset_name": "wordcraft-0.21.0-windows-arm64.msi",
+        "digest": "sha256:e8df51e3bf4ac1f9255dd6a7568b7f7a9c35bfca6e67514c82614a1fb766a72b",
+        "size": 127942656,
+        "os": "windows",
+        "architecture": "arm64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1796828467
+    },
+    {
+      "repository": "storytold/wordcraft",
+      "evidence": {
+        "tag": "v0.21.0",
+        "asset_name": "wordcraft-0.21.0-windows-x64.msi",
+        "digest": "sha256:7736487f2704b2ca9e6e30d48e6173a59c70d49c5e60fbbdbf9b34e2e400ed51",
+        "size": 136224768,
+        "os": "windows",
+        "architecture": "x64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1796828468
     }
   ],
   "attempts": {
@@ -19771,6 +19799,8 @@
     "storytold/wordcraft:v0.20.1:wordcraft-0.20.1-windows-x64.msi:sha256:6bcbf05ee46c1c0f314cc5a28f1f61586bf566d08c0b60cff3c0fef7a4bfe018": 1796418001,
     "storytold/wordcraft:v0.20.2:wordcraft-0.20.2-windows-arm64.msi:sha256:d45c00cd3b2437db43de5a6768f11a4ced03b053a93934ce7d44bb8e8db9581a": 1796615309,
     "storytold/wordcraft:v0.20.2:wordcraft-0.20.2-windows-x64.msi:sha256:bd3a4cb44923aa285b61489fe14d70a2070bdbb08b4dd556e4e266c08f26df61": 1796615311,
+    "storytold/wordcraft:v0.21.0:wordcraft-0.21.0-windows-arm64.msi:sha256:e8df51e3bf4ac1f9255dd6a7568b7f7a9c35bfca6e67514c82614a1fb766a72b": 1796828463,
+    "storytold/wordcraft:v0.21.0:wordcraft-0.21.0-windows-x64.msi:sha256:7736487f2704b2ca9e6e30d48e6173a59c70d49c5e60fbbdbf9b34e2e400ed51": 1796828467,
     "storytold/wordcraft:v0.3.0:wordcraft-0.3.0-windows-arm64.msi:sha256:a17f5b8d3213c9462694dba532dc99f6148e75ffc79785bdb0c7d285e1b2b161": 1793540006,
     "storytold/wordcraft:v0.3.0:wordcraft-0.3.0-windows-x64.msi:sha256:9ef44bc198d361f30ad986bf056c4d255df032d3cb1b5ab23a75de2b20a7de0c": 1793536764,
     "storytold/wordcraft:v0.3.0:wordcraft-0.3.0-windows-x86.msi:sha256:573d96894424ef7fc262f614e1b71d552d637ceea0d3cddbea20f75156fddc31": 1793536765,
