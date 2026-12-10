@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1796872116,
+      "checked_at": 1796873929,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1796872116,
+      "checked_at": 1796873930,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,7 +2350,7 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1796872118,
+      "checked_at": 1796873931,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -6713,7 +6713,7 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1796872119,
+      "checked_at": 1796873932,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -11202,7 +11202,7 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1796872121,
+      "checked_at": 1796873933,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -16379,7 +16379,7 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1796872122,
+      "checked_at": 1796873935,
       "latest_tag": "v0.26.0",
       "releases": [
         {
@@ -22048,7 +22048,7 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1796872123,
+      "checked_at": 1796873936,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -27061,7 +27061,7 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1796872125,
+      "checked_at": 1796873937,
       "latest_tag": "v0.21.1",
       "releases": [
         {
@@ -32026,7 +32026,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1796872126,
+      "checked_at": 1796873938,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -36395,7 +36395,7 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1796872128,
+      "checked_at": 1796873939,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -41204,7 +41204,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1796872129,
+      "checked_at": 1796873940,
       "latest_tag": "v0.5.0",
       "releases": [
         {
@@ -43585,7 +43585,7 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1796872130,
+      "checked_at": 1796873941,
       "latest_tag": "v0.23.2",
       "releases": [
         {
@@ -49944,7 +49944,7 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1796872132,
+      "checked_at": 1796873943,
       "latest_tag": "v0.24.4",
       "releases": [
         {
@@ -56343,7 +56343,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1796872133,
+      "checked_at": 1796873943,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -60590,9 +60590,329 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1796872135,
-      "latest_tag": "v0.7.2",
+      "checked_at": 1796873944,
+      "latest_tag": "v0.7.3",
       "releases": [
+        {
+          "tag_name": "v0.7.3",
+          "name": "TextureCraft v0.7.3",
+          "draft": false,
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "release-signing-key.asc",
+              "size": 803,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 5379,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/SHA256SUMS.txt",
+              "digest": "sha256:758431d1ac3dcb62f0d783059934f5d602a6559dc669ae511c3f6d22cb356cc8"
+            },
+            {
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/SHA256SUMS.txt.asc",
+              "digest": "sha256:5457bac43cdde98782e0652ffae182d429fa8557fea6663a314d116f1ce155f2"
+            },
+            {
+              "name": "texturecraft-0.7.3-freebsd-aarch64.pkg",
+              "size": 53553704,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-aarch64.pkg",
+              "digest": "sha256:e4f787fda7cc5b3241cd52a8a857394fd7092599826dfd29221cdc89a2e8fd46"
+            },
+            {
+              "name": "texturecraft-0.7.3-freebsd-aarch64.tar.gz",
+              "size": 69334524,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-aarch64.tar.gz",
+              "digest": "sha256:256beae591e4dedf9fc362a448e15242d55224b08965f03b5e8373abd23a6046"
+            },
+            {
+              "name": "texturecraft-0.7.3-freebsd-x86_64.pkg",
+              "size": 56765396,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-x86_64.pkg",
+              "digest": "sha256:48c33c2c238db8a0e87b5271726a11c5629b17c6d5ed104a88fc05e50687c1e8"
+            },
+            {
+              "name": "texturecraft-0.7.3-freebsd-x86_64.tar.gz",
+              "size": 73845625,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-x86_64.tar.gz",
+              "digest": "sha256:10e2179c120df1787293fc5eb7332e78e6f8a02da4311dd08ae27ae59aee7ab9"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.AppImage",
+              "size": 63908360,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.AppImage",
+              "digest": "sha256:fcbed302b662bee9a2967162b8d9aad084ae0ec57f7df52089ac769653315dee"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.AppImage.asc",
+              "digest": "sha256:4c130aab0f82711977acc96fa688ecb87ad267156a41724ce425f93437b6f9b1"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.AppImage.zsync",
+              "size": 218695,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:8d240b90e9713722004113c9ea36fd96cd5869a354d9ef04cba7b3831ca26b07"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:eaf101cb5d499e2af7fc99a9f7096b605596fe6a02240aa09fc15163d9f69e23"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.deb",
+              "size": 70216034,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.deb",
+              "digest": "sha256:5f75117f45d61a07cc6a711f30dc0185da3c050dc3966bb393cfe751fb5ce0c2"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.deb.asc",
+              "digest": "sha256:5fbe6670d203b7a128bc793e67b9d501dc28dece85747945a196557c5f0cbef0"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.flatpak",
+              "size": 45490784,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.flatpak",
+              "digest": "sha256:b1866bb0ebb96127acd47cedfe7c488623a8dccf18a2ea064ea7f4825cf69efb"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.flatpak.asc",
+              "digest": "sha256:b27bf6f67bdf95db7df0e157d33dffbd7e3866e0f5ea991081d32a625a323ad7"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.oci-manifest.json",
+              "size": 493,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:602f8a72dd534a3e03bbdcab8d72b871428dd0d8097312ef027ee005c6daebe2"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.oci.sig",
+              "size": 386,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.oci.sig",
+              "digest": "sha256:fc3b57c0e3a246d464a875d8f38c0e350b1ea8a3f8a086dffd21a208fc04c1ee"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.pkg.tar.zst",
+              "size": 51153504,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:c7a13e1d0327641f94f5167775ed28d3c47a3a524960307834d05d15dbd0bb32"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:113931a2ed61f472899fe482efc1eeced18b71b54fa22d598a93bec56eed36c6"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.rpm",
+              "size": 69544674,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.rpm",
+              "digest": "sha256:7d7ee9a2ff6e99def5268aca9b2d4f1ba88b963c8b746fb648c94bb50a1de924"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.rpm.asc",
+              "digest": "sha256:70f106e10c1c8d360f7d53833a722d28f069e337e4240ce6eb7b98cee5541d69"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.tar.gz",
+              "size": 67693963,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.tar.gz",
+              "digest": "sha256:f7d1efa88cf9c5186a46c7efb83a7dc6e3c92fd84e3792705f4f0e4ac09f2e47"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-aarch64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:ed0b83111f2926390d82a30110f427073e7d3c37e14752538f63ea6486aaee03"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-riscv64.deb",
+              "size": 71834750,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.deb",
+              "digest": "sha256:027ad31782514acd1ac10ce4ac98d0f988540ab0898a9b680b0f1b4404225ef3"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-riscv64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.deb.asc",
+              "digest": "sha256:2f416518520a6d80b490404bdc50932894d4dc19daa88ffc3a07f052652a23d2"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-riscv64.rpm",
+              "size": 71550620,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.rpm",
+              "digest": "sha256:0167700efc2576231f4fe222e51ead91f12b8a05c114556745df660f970e9712"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-riscv64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.rpm.asc",
+              "digest": "sha256:c396326e951d956132a0aa05f10eaf53721ad6d13c1a29eba5003fbc81f686b7"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-riscv64.tar.gz",
+              "size": 70526821,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.tar.gz",
+              "digest": "sha256:3c21a2385df8f73379335db0b420e90d21c9d2dd1d5b66f64687806b84d8d845"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-riscv64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:1353381159767585521ab00a882277a6da74fd052ad5b045f6519c2723398a21"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.AppImage",
+              "size": 67111416,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.AppImage",
+              "digest": "sha256:c1fad7bc18d0af603abc44b1b932d47bd59fbf97ed04ae0b9c311f8b62e34a0c"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.AppImage.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.AppImage.asc",
+              "digest": "sha256:2e9b4e90fe0c13605dc1de821cad0e323df5d7d906c1ebe6ffe9bd50d9d3c92a"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.AppImage.zsync",
+              "size": 229641,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:e0684b309ad321b62cc57327c261496c5285a592c660da68f059cfe09741dd4d"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.AppImage.zsync.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:628dddb91e07dd975ae053b89b01b7db68efc02785c289fd3f702eef78858368"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.deb",
+              "size": 72634560,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.deb",
+              "digest": "sha256:560987de47b5e85fd78ca92b6b46ba2fad8259458bf505f809b029ee5044a9b3"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.deb.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.deb.asc",
+              "digest": "sha256:ebfe86f9cd50d37e46c570259764157afce600d7f2b55ad20b56b2074babcfb0"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.flatpak",
+              "size": 49634184,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.flatpak",
+              "digest": "sha256:d8dda908670e4e14d2e2ae888db6d098c6cb0426d9c984b40a66958ee77a482c"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.flatpak.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.flatpak.asc",
+              "digest": "sha256:91f6f4f78a04366fdbce5b8723a9c8d0d0c863ec99910e183fbdbe6104a2bcdb"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.oci-manifest.json",
+              "size": 493,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:da068d05a9557d4cb6427e0e6725b7887c0f80ed63b6dc2161b968ff4cf37d75"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.oci.sig",
+              "size": 382,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.oci.sig",
+              "digest": "sha256:636f5b0c4a2fd3a3ed8d95bafbb8964f762d1daad049d52238c15092949aba2b"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.pkg.tar.zst",
+              "size": 53302765,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:de12d308eca5ca1e3ecc1aabe39b01c66f69c0e9bafb9fda528a3213ff552880"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:f4245312b37baa5010c2db35b6dab1f6f1d8410cf4e4b85644d3b5b4e2818864"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.rpm",
+              "size": 72139301,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.rpm",
+              "digest": "sha256:76df1744c280272d375e1bd8576ecf81ab7f0902d326f8ea52ed0526abe63a81"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.rpm.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.rpm.asc",
+              "digest": "sha256:519905e6c1831c3e497ebf69eaea6741841e548c7bfb6c1f69c9baefb02fe80a"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.tar.gz",
+              "size": 71245679,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.tar.gz",
+              "digest": "sha256:f60e0afed85e8a9a8eac5d8f880f1e0762c04ea36733cc2bd65ff2beac1e2d4e"
+            },
+            {
+              "name": "texturecraft-0.7.3-linux-x86_64.tar.gz.asc",
+              "size": 228,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:574eace6bb16d443624f701d7e5bcf47fe03e9739648a110811a6da5f74fe829"
+            },
+            {
+              "name": "texturecraft-0.7.3-macos-universal.dmg",
+              "size": 137871157,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-macos-universal.dmg",
+              "digest": "sha256:587d4029c4db631112217483949a229b4d348e3707faacdfef1bcaf83cd05db9"
+            },
+            {
+              "name": "texturecraft-0.7.3-windows-arm64-portable.zip",
+              "size": 69724814,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-arm64-portable.zip",
+              "digest": "sha256:89f6d9ae65224c9299a1297ffbb71221f7e05b1f5ea84f0db38a8dbaadf537be"
+            },
+            {
+              "name": "texturecraft-0.7.3-windows-arm64.msi",
+              "size": 54431744,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-arm64.msi",
+              "digest": "sha256:f883a9d9833df4e0aed93502a90218a8e7d57e69fa432e354ff7cafad6d3b423"
+            },
+            {
+              "name": "texturecraft-0.7.3-windows-x64-portable.zip",
+              "size": 73726110,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64-portable.zip",
+              "digest": "sha256:20ed7848d24b342f05bd3491c4ac5593b244a21ff7b2f798f4934a68528d02cd"
+            },
+            {
+              "name": "texturecraft-0.7.3-windows-x64.msi",
+              "size": 58998784,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64.msi",
+              "digest": "sha256:871018fcc3c3b8ff91e5dee230de1775d98c1058b06e68cd2fc521bb01b629d6"
+            },
+            {
+              "name": "texturecraft-cli-0.7.3-macos-universal.zip",
+              "size": 28866820,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-cli-0.7.3-macos-universal.zip",
+              "digest": "sha256:cd4c28da16e2b053eba2c0f7366bda4f060d00bf0d6fd7f5ace961f8339b7e42"
+            },
+            {
+              "name": "texturecraft-web-0.7.3.zip",
+              "size": 11707293,
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-web-0.7.3.zip",
+              "digest": "sha256:ea71c7c287b6677c04d00c2b74957206679dc54454273330f79855cc144280d0"
+            }
+          ]
+        },
         {
           "tag_name": "v0.7.2",
           "name": "TextureCraft v0.7.2",
@@ -63789,7 +64109,7 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1796872136,
+      "checked_at": 1796873946,
       "latest_tag": "v0.25.3",
       "releases": [
         {
@@ -69690,7 +70010,7 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1796872137,
+      "checked_at": 1796873947,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -75329,7 +75649,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"10956c8b0e5f9fecebf2466533602d830f60229da4ac613f3afabcdae93b8494\"",
+      "etag": "\"de605a4129b10bdc5754faed99d26d5abd584bc2f9860a0df2033f5d1b51c35d\"",
       "body": {
         "assets": [
           {
@@ -75646,7 +75966,7 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"02ff3ac1af2edfa4e48689b785850965aa99d5fa839dc5a30e52853157f995e0\"",
+      "etag": "\"7f370efc67816ad7eb370b7827c3b58fb91e2127f564e4c16570c5f4fcb86d69\"",
       "body": [
         {
           "assets": [
@@ -78531,7 +78851,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"275180ab262e7df071393c0f24847cba4d7cce974f0052caa0df14b0bd7cf9c1\"",
+      "etag": "\"f549c774fb9c9cc299b414bc32001e77898e76d14667eb276262fd54acdc14c8\"",
       "body": {
         "assets": [
           {
@@ -78812,7 +79132,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"5f4f868830a0a25ba80c4d2779f51c75c3b98f6a4e25e3b09dc529a3cfe8af98\"",
+      "etag": "\"6a3c63e5b48f392b990194d8215afe57f5e55d946d44bb6db7e5f7cf5f272779\"",
       "body": [
         {
           "assets": [
@@ -79895,7 +80215,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"b93a671b0a53db5ac675660c26c4eb299f6e8b261730bd85721b4307edece172\"",
+      "etag": "\"127f2ecad4ec95fac262e55cfc6530268f1de21b7ce3916919f352320d7bd64e\"",
       "body": {
         "assets": [
           {
@@ -80206,7 +80526,7 @@
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"fe03eae7cdf3402255a872f73b448fd50370e5e844728bdc5f89b8afa0522bf3\"",
+      "etag": "\"bfc3ea6e98b5275018d027be882c1c46dae41150b110330d8652f1fa77d165aa\"",
       "body": [
         {
           "assets": [
@@ -86703,7 +87023,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"6221d52f2381f55f1e2cd4e3134ff778292add888320fe8d1e73b1f27e99079c\"",
+      "etag": "\"b3f0457d61a4ebf401d2dca33451e17bfc2e4a62dd6ad23ec007be622a5ebf8e\"",
       "body": {
         "assets": [
           {
@@ -87014,7 +87334,7 @@
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"da6a7c7e88d1cd6e4ebf686ef179196fad478b76c49b979e9a0c016b0a01f3bf\"",
+      "etag": "\"8e0a881c36f30f7819d1458b558e11d4dd39b09d4f52cf0f2763cecb7fd20980\"",
       "body": [
         {
           "assets": [
@@ -93549,7 +93869,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"15e08e8025c3c9c1e668c4a9d6ee767ed9da55f93760c0b0fa99e8adca4c7944\"",
+      "etag": "\"4956713f354dbf9f967cc4c8711763d827288686fc2d9c6f31f4fc4e1a6aa8d5\"",
       "body": {
         "assets": [
           {
@@ -93860,8 +94180,268 @@
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"e576c875aad680d96c59a670cd4daa4dbfb662ab60b6bd0559a7449931153a2c\"",
+      "etag": "\"cb9d648941717fe723a05624ab9d09a24b663ad34078653dcb90813fceedda93\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-aarch64.pkg",
+              "digest": "sha256:60931c32f54cb501dc37dd7a0536965dff42f2bc2ac1137ac79e38fe4a3db8b6",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-aarch64.pkg",
+              "size": 71169654
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-aarch64.pkg.asc",
+              "digest": "sha256:68be7bd9b1373d4f02d51a16ff34f27a5fbc54948c33123a5574820fc8e4cbdb",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-aarch64.pkg.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-aarch64.tar.gz",
+              "digest": "sha256:fba1b496cb65facd525f0daa41e8bbcf20c7c6df7918bc17f18fe5ce179fa71a",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-aarch64.tar.gz",
+              "size": 96573580
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-aarch64.tar.gz.asc",
+              "digest": "sha256:79c315bd850795c1672c9489727d2d0f710b7656c98d36fc733af7c99fde3ed9",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-x86_64.pkg",
+              "digest": "sha256:57ed47c1ba61ad984a2fa36914ab60b9f227f0d32f4590781a51050b9d174103",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-x86_64.pkg",
+              "size": 72586762
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-x86_64.pkg.asc",
+              "digest": "sha256:08db4c81c7c10686f22d3121f648675523bb5900822b10b276004f6f51380bfa",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-x86_64.pkg.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-x86_64.tar.gz",
+              "digest": "sha256:ad9e6a748c59b26a49f1956defc776b9166912909ce5e6b2db1eb482b91edc90",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-x86_64.tar.gz",
+              "size": 99937234
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-x86_64.tar.gz.asc",
+              "digest": "sha256:c34e1aeefabb8e3ae28b6a4f7a66c8035f9a63e8078dbf158ef6e85e93e99f2e",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-freebsd-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.AppImage",
+              "digest": "sha256:84a2cc2399eb33cb7450089528b375f4c9f839b31b776c8c902af8bc808fa6e2",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.AppImage",
+              "size": 140265992
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.AppImage.asc",
+              "digest": "sha256:53f75637abe2ed9e51448787fd2929a88075acf760da2f6fca41f3f0d1ee2b76",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:655203cf2c01bdb9f379ce2757cece1577d1b59fce602e08c09c66f026a428a1",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.AppImage.zsync",
+              "size": 240059
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:9c3358ba5bff7649ec88963c631e548288cf7422485e37f6fb4f24a9124d5d18",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.deb",
+              "digest": "sha256:aca5e4f89184512a9c1c4aa95ad6fa89ef3ecb96e2bf1b190fbe9d8ceacb2397",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.deb",
+              "size": 153873306
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.deb.asc",
+              "digest": "sha256:77cb63eaa3a1efc637ac25b6d48d8246cf98f4f773be7a7be5a105305b036df0",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.flatpak",
+              "digest": "sha256:1054e71f8ae2caf019759ec18ba4f7ea33f2249c1c953d61dcbd5f33455d1c62",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.flatpak",
+              "size": 98712008
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.flatpak.asc",
+              "digest": "sha256:7aaa3d0468de238a456179ddb24af959b9278571691db3d9df928c1542882827",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:b12019dde0a97e65a80bf16ebc4d21b4e2a9319567ccc45d88fbf7e8089e6657",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.oci.sig",
+              "digest": "sha256:a13a68258121cd9d1c4c703ebccd93203599262f1a1d790419d114c3830b88ea",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.oci.sig",
+              "size": 389
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:8f1da9fe435151f0a68ec8d225638837edf9456cf25ef90446cf132bb606f665",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.pkg.tar.zst",
+              "size": 109706575
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:28aa8b1a81432c91be0b777b22033ca86d8a5d30629b463f859ba4d6b08aa6be",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.rpm",
+              "digest": "sha256:c8409b5325cc71c4d17e9e1ad4b2ae3514661cd0fac5671196bfbe4a22425db8",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.rpm",
+              "size": 152802332
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.rpm.asc",
+              "digest": "sha256:207f99f5a1bf03a0f7199049501ff506e336283204dbe6f94e60acf3e11af31a",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64-nightly.tar.gz",
+              "digest": "sha256:bcb936e3ea2b0353b0c29bd6c7ce1d0cd851b66d522dcfcd3f947c1203d38083",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64-nightly.tar.gz",
+              "size": 99813687
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64-nightly.tar.gz.asc",
+              "digest": "sha256:413a4b8612efd3cf8e34363cb8792492ad44a44e8c781572d90e1f7e1bf9b240",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64-nightly.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.AppImage",
+              "digest": "sha256:0ae7c4de7129bbc30fb1ba9f1ab940b8c8b85e9669e4a1fe292009ed09bd6eee",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.AppImage",
+              "size": 146127352
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.AppImage.asc",
+              "digest": "sha256:51d64d510a55da46b4db875e1fbe9b4b34344947c12e40b56d1938d938e55af7",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:64b7175090d3678b901a5267a7451f3ef3656daf52713cc902c308d5002cc70c",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.AppImage.zsync",
+              "size": 250074
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:3f51d2b57e93628dcfc7e5d260da46614522d6d3968dd2eb0d538a22995c5350",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.deb",
+              "digest": "sha256:559f6d49f4ab29d91a042e359beb79b50d6dbd7521c6d86709dbcf401ec0720d",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.deb",
+              "size": 159005828
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.deb.asc",
+              "digest": "sha256:2e12b47fc394998b56589cfaf9de59c4f329c82e3afdd28c17433414242b21c6",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.flatpak",
+              "digest": "sha256:08236fcc407c81d16bde9df6d5479c6e41683e98f2f30613add4f63986038ba2",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.flatpak",
+              "size": 105326960
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.flatpak.asc",
+              "digest": "sha256:0e55a04eb733be452bdd2214b0d682b0f1cbaef4dc957b5e4d7764ef4040bead",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:b19dbcc54f15dde28e385a1876b6f0709f0553be618b066da372f6bff6b45b2c",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.oci.sig",
+              "digest": "sha256:c398beba123f5c3517609c3c36d3fdc31b4a77c1591945db97268c04d6751e94",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.oci.sig",
+              "size": 383
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:1190cf8211e1fb4d8e38849422c10d2f527192045ca12e153fdd0245cca41885",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.pkg.tar.zst",
+              "size": 113253108
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:ab6a0075ebdd5872f4e4d2f46d24d02c87d19f5c453d1c2cfd8b5c5d5a467197",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.rpm",
+              "digest": "sha256:7080b037c36935b354044e3e7f898ac2aff6e7ec6c573061f2f76295a6adc25e",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.rpm",
+              "size": 158116164
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.rpm.asc",
+              "digest": "sha256:5f139e60d1b73997cbd759e1f3ac6c5420a6d286272be6821b53cc061a06ba41",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-macos-aarch64-nightly.zip",
+              "digest": "sha256:4c3f7f27a0677b44ea38d1b51ee6f057a9634bfd93cfe3d21736fd16b04a748b",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-macos-aarch64-nightly.zip",
+              "size": 92743732
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-windows-x86_64-nightly.zip",
+              "digest": "sha256:aa0c901186c3db8f47418a5997f17bfadc8455f88bb7cd512dbb29f1a0fbdb1e",
+              "name": "designcraft-0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc-windows-x86_64-nightly.zip",
+              "size": 91504107
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/NIGHTLY.json",
+              "digest": "sha256:6ec7c3dfa69591e28fe1ef855a6ea4823077ffe5ab8429371bcd3312d95bd896",
+              "name": "NIGHTLY.json",
+              "size": 16714
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/designcraft/releases/download/v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc/SHA256SUMS.txt",
+              "digest": "sha256:fe0007ed84263e2b8e96dafdfeba65f819faedde556481e0ad1aabd90846bebd",
+              "name": "SHA256SUMS.txt",
+              "size": 6303
+            }
+          ],
+          "draft": false,
+          "name": "designcraft Nightly v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc",
+          "prerelease": true,
+          "tag_name": "v0.22.0-nightly.20261210.48450933249.1.g8e8663e577fc"
+        },
         {
           "assets": [
             {
@@ -100867,7 +101447,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"079dbe5fb10261064362ffe733d4c6f0a19721b1ef1e9e7e607292cbbaef317d\"",
+      "etag": "\"9f5c59a5e52f8e35435b08a4bb92841a756fddc6fff012b86d873ddd8e23546e\"",
       "body": {
         "assets": [
           {
@@ -101178,8 +101758,268 @@
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"ce3462cca014a2ce3798afc844a910e3a17c12039851949cacb9fd11c8858709\"",
+      "etag": "\"13bb93f6c00319d39792e27014b83a6c9a71c0bf10a8352c1e037d7c3ea582be\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-aarch64.pkg",
+              "digest": "sha256:96e4d952adefada6cd35454ee9137168c3a8c92b17ff78ab1ef8a1d6b8156a63",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-aarch64.pkg",
+              "size": 43060811
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-aarch64.pkg.asc",
+              "digest": "sha256:2cb1fef7085ee4322bd67d358cac79504326e561149ce9a2c5106374d0d7b4e5",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-aarch64.pkg.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-aarch64.tar.gz",
+              "digest": "sha256:b270a4a8298ed8579efb61d2005395c5e2582d47747b9874881a645fe3c42b69",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-aarch64.tar.gz",
+              "size": 61153614
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-aarch64.tar.gz.asc",
+              "digest": "sha256:fa028c8d8ca9c17b5f665a1b8b953c48ba4132974d7add67dbb72b541e6bdfd3",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-x86_64.pkg",
+              "digest": "sha256:611f0bb9fbbbcc567c73df2f01c707dcdbc2e02242b6c1845b46f1b59a1f40f7",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-x86_64.pkg",
+              "size": 44920125
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-x86_64.pkg.asc",
+              "digest": "sha256:961d37acbd784c2ff72f1a0dc071224caf451fa33f1e254fcc1e58547b811cc7",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-x86_64.pkg.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-x86_64.tar.gz",
+              "digest": "sha256:09c6f8568d24e460bf4beb31adc967f8ccb4e1b8a0ab7c9908b806d910b9377f",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-x86_64.tar.gz",
+              "size": 63826969
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-x86_64.tar.gz.asc",
+              "digest": "sha256:1d998d46aba10bee6c117cebb93579543b1212041cccc0922096d281ca593244",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-freebsd-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.AppImage",
+              "digest": "sha256:851af7e27f2e1e3b0b3545cf6b2fcb0bb30f2118ed4965650a02bb0e9a4493c1",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.AppImage",
+              "size": 89979400
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.AppImage.asc",
+              "digest": "sha256:e065d366c9f763c123b8e43c866fbdafb98eb454b54f4ab95094f2af630504fd",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:95c6ac351d3be7e642e1d38d892dec76c159aa9875215f94c33caeaf655786e2",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.AppImage.zsync",
+              "size": 307895
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:203c17c87a87e76d08d4df6612792065cd6efcd1c4157b1ed550734b2b5a37e3",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.deb",
+              "digest": "sha256:4319a5a8e29b3586d495a3a12a426944dd392b918b67c63e6c9a31253b99e7a6",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.deb",
+              "size": 102978948
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.deb.asc",
+              "digest": "sha256:4d5e147827765f8559c157a27de56e3a275c2a1b9a2af4a3c1c718b476acf803",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.flatpak",
+              "digest": "sha256:73b36e2d00b912bded8e7ec17d1e139582a2c6da2db1a37bd6a31d49a81b9919",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.flatpak",
+              "size": 59078840
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.flatpak.asc",
+              "digest": "sha256:98af165fa0708875d7db5590cde2e071dabf2f1d980de62ae91cf51effa72737",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:69df814b1c909b1c255f434906e1ac20db5d985d416674148ab27b450e626db5",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.oci-manifest.json",
+              "size": 493
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.oci.sig",
+              "digest": "sha256:ccf1b62900eaaa089af869b9f97803078afbaee767c7c79189cd59992190ac5d",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.oci.sig",
+              "size": 387
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:78937990c8703a038108697e75455e411ba85304267d5db035fde205dcebd0bd",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.pkg.tar.zst",
+              "size": 68728375
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:64ff793094b23c924beb13ddc0cf0fd14b32780dbbd2e4963375a01322543ac2",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.rpm",
+              "digest": "sha256:41a925e1603c2c88494786267d399e913afe1c8e323d6b691e63fe6ac29d5097",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.rpm",
+              "size": 101872487
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.rpm.asc",
+              "digest": "sha256:5cb01a9fef19018ad5d25c20ae3990ae04b769fd979d67c6f715bf09d14a5a33",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64-nightly.tar.gz",
+              "digest": "sha256:c94c0881a0ab2b289be1a2b85f68ad57bf0d4245c7344c4ea750b556de8b8033",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64-nightly.tar.gz",
+              "size": 57528366
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64-nightly.tar.gz.asc",
+              "digest": "sha256:d57837a8c0f15eb1e245ae0a51f259ba87efb34a0ecae9f4172dbc0323672321",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64-nightly.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.AppImage",
+              "digest": "sha256:2d6285b260fcdf0269fdf9a4a7b92d17b21f34bcc41f6f79a1afada830ce7b7a",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.AppImage",
+              "size": 96852472
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.AppImage.asc",
+              "digest": "sha256:05c4877df3b38e486eb780918767d45a8f9bd865305de685f8bf2658913b3fcc",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:57b41c811088e97f443bd873534a2840f993f4c211e7aa61620ff9eb1ec8ace8",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.AppImage.zsync",
+              "size": 331385
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:d7b12409f1c7399448d776dd1f3613fa6b923a70116ad120588f4a89208d5353",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.deb",
+              "digest": "sha256:c038553d5a690d668396a73873a3c6248ae73e3f3e54187c3a1520306901d4f8",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.deb",
+              "size": 108063218
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.deb.asc",
+              "digest": "sha256:7a6d378f42f425d07cd2ed06597376e9e535e44a0bfb940ec9b57ddafc5e17d4",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.flatpak",
+              "digest": "sha256:ccad3013568e5ef3c6d327d194444209e18a6b8070b87fa8bfdf2201ab742c4b",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.flatpak",
+              "size": 67425280
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.flatpak.asc",
+              "digest": "sha256:bc9f6e6b4b2bdb8356bdc4a64d1bcff4a71d7e878a4fa9ec6886fc83c1dac1fe",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:a28ea800e33b0ace94f49aa96b587630b3550f65a1c48c6e5bc284396cf59cf5",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.oci-manifest.json",
+              "size": 494
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.oci.sig",
+              "digest": "sha256:4b4e3d3cb40d655b2615ecc2dea0085be1a145d05bc2db1a4ada5d4ec908c446",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.oci.sig",
+              "size": 387
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:21d3aad0aec4e2efa67e5df183dec0c56642df1d4fc9c583a695c9bec06776cb",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.pkg.tar.zst",
+              "size": 73298989
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:e1d2fa43d31b1cd607070aad90c4edc87e61aa7843100359fb536bc3a1812cb0",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.pkg.tar.zst.sig",
+              "size": 118
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.rpm",
+              "digest": "sha256:81f2a3b4598506622fb58ed31ecfc5432cb53c90f300784e7dd02a68659e5649",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.rpm",
+              "size": 107316911
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.rpm.asc",
+              "digest": "sha256:3076611ac9deea51b84c4f6091af29b80156c0a935b42926ddc1782ca5ad4abe",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-macos-aarch64-nightly.zip",
+              "digest": "sha256:0bd4862fe061fe52cea44db39d20d28b8178e07f91e60036578c46d1b78d2f8e",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-macos-aarch64-nightly.zip",
+              "size": 50156073
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-windows-x86_64-nightly.zip",
+              "digest": "sha256:663bdd69072a953e00ffa826f37976d3df2165bfba045fd4dce4e5ba5507e41b",
+              "name": "effectcraft-0.26.0-nightly.20261210.48453290850.1.gb3add525a64c-windows-x86_64-nightly.zip",
+              "size": 53549189
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/NIGHTLY.json",
+              "digest": "sha256:d6814fba356f2726750f55af9b020a3021728930440a063ee83483d7b323142c",
+              "name": "NIGHTLY.json",
+              "size": 16709
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c/SHA256SUMS.txt",
+              "digest": "sha256:f1a6948087c5380aa44cf92d45e3896e439f7096e8e29984a3b9b78cd3942541",
+              "name": "SHA256SUMS.txt",
+              "size": 6303
+            }
+          ],
+          "draft": false,
+          "name": "effectcraft Nightly v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c",
+          "prerelease": true,
+          "tag_name": "v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c"
+        },
         {
           "assets": [
             {
@@ -108209,7 +109049,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"45509aeca058a04df24f3254a995d3a7e5c609ad525dbda63a64dae90631a160\"",
+      "etag": "\"6de6f42dd04c8797d3c02fdbced1a9a2b29ee6cbb8bc5202771670f96561df68\"",
       "body": {
         "assets": [
           {
@@ -108544,7 +109384,7 @@
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"56c740299c43bedaba25a4914aa3db56837afb5945dbd7c195e4c8e33ef601d8\"",
+      "etag": "\"773fee5387605947e732646a9a2a132cc4bb52ab29c02f751de79c81e9232892\"",
       "body": [
         {
           "assets": [
@@ -114279,7 +115119,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"b3ce107ea02bba750581bae5a3649fdb49cb600600f6a6c0154296d29f536218\"",
+      "etag": "\"a2aff527a46f2d4e094dd8fd7aca9c07176e63b343bad5e9beb98c99e92a97aa\"",
       "body": {
         "assets": [
           {
@@ -114590,7 +115430,7 @@
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"ffd8fd230c87e742242df9eacfdd7d60202315a746ac7b9490a7c5929e9a0e3b\"",
+      "etag": "\"bf8c7ba377470981b4bf855bd853439512da06443f5791eab52897a1131efab0\"",
       "body": [
         {
           "assets": [
@@ -120917,7 +121757,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"c4a0d75595987f002572ff47114cbc7c91faadea3f7b378dedeff08410c475c9\"",
+      "etag": "\"0319dc6289010207d7ec8a42223913247506fc9302253e5c1d7a205e5bf707b8\"",
       "body": {
         "assets": [
           {
@@ -121228,7 +122068,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"c68dad162cf9208a2b83a401fc8460812d2ddcb1ab6b713df7887260c84cc514\"",
+      "etag": "\"b2204b526bff4151c3dc771693a3b406a87adae0b9b9a26bd398674e5233b494\"",
       "body": [
         {
           "assets": [
@@ -127259,7 +128099,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"78077b5b39257eb08c8f3230745689e91db08dfa59292bba6881340354e88670\"",
+      "etag": "\"e9a115d8cdf6c3e64d1ea95a4b387bb1c45dfbba359b8350946ce0291af142c1\"",
       "body": {
         "assets": [
           {
@@ -127570,7 +128410,7 @@
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"53d0c05c8921ed38c42af6c265587e418bbf39f6e30e283a2165344608c22317\"",
+      "etag": "\"d924c97d5f226e42913a60e80669c705475c45c7d517f167266334eb1c252a28\"",
       "body": [
         {
           "assets": [
@@ -133485,7 +134325,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"7bfcd495f69ef6061e1f6819b5cefc2b50ab11e7e3d018f50a2358deb08ef27d\"",
+      "etag": "\"caeb8135bdd70de91957280a5b01faec3780dd371f3a21d9f056b7166bd50a97\"",
       "body": {
         "assets": [
           {
@@ -133796,7 +134636,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"a5304b14e65d3cfe376c454e6e632624c027215b8cb59fd82f0df0d104b51b65\"",
+      "etag": "\"5cbceab33c088634def2c2674eb8096c7470893cc0a64011db1d991d1384f55a\"",
       "body": [
         {
           "assets": [
@@ -137111,7 +137951,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"92f3e201bc4549c26b8b3264ff5e1f7b4251ba3943ed7d71840a639155c184b9\"",
+      "etag": "\"55c22cb7a46ea7a8c07a4df9f6b27e9ad1896c2376365b3107946bf47f456504\"",
       "body": {
         "assets": [
           {
@@ -137446,7 +138286,7 @@
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"a3832a20d1edac4b3a7bfdeb772eca3e3c6c32b1f24d9e71b28637c2e75deeff\"",
+      "etag": "\"22eeccab62f0ea9f1d2ad0c403c1e44d6462d554df9f8549f4d03bec7d2d0678\"",
       "body": [
         {
           "assets": [
@@ -145123,7 +145963,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"fa66cc4229f37be949df61904f023dd89343b45638d50e5515f5ab69506d3805\"",
+      "etag": "\"e2815fd43489ae5212a8ed55212ed910c8659f1bd98e8e6cfebff6c54354f96e\"",
       "body": {
         "assets": [
           {
@@ -145458,7 +146298,7 @@
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"0f984e6b6db939471022bad31dbe49c383e4f8c5b3bb8bdeffd4415e27b13e98\"",
+      "etag": "\"22f28d4d6aceb6c90b2741db2808947628b376f9676455a6e02493ec6eef31ba\"",
       "body": [
         {
           "assets": [
@@ -152747,7 +153587,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"f4947fea6f1ac06dcbeae70394755fbb0c3defe2bdb9872cc3776362574092fd\"",
+      "etag": "\"62f6d91847e4b4908c2b6b4af7876353e4a7a59b5acf905325a0d6a21236247b\"",
       "body": {
         "assets": [
           {
@@ -153058,7 +153898,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"3f3aa6b819eb6cf68531c396efe9040998eb8c474f27664fc9761f81eb44ed65\"",
+      "etag": "\"79a9c0af3121e4a33f503f5532f97907d4eb4da1199ae79e8257d643fc345e56\"",
       "body": [
         {
           "assets": [
@@ -158455,319 +159295,651 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"62478192a091694f0898776fa0d8947d46af2a2a32bceae8cba4d0bc5954459a\"",
+      "etag": "\"1ee71846039186dc76a24564d36cfec0059ff1b184fc7ad70fce7ca183d218f9\"",
       "body": {
         "assets": [
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/release-signing-key.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/release-signing-key.asc",
             "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
             "name": "release-signing-key.asc",
             "size": 803
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/SHA256SUMS.txt",
-            "digest": "sha256:c1f3a1e2746ebe7531bfb9baabacf2cbb6aaa2d4a7319fa84215ffd7dd71d622",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/SHA256SUMS.txt",
+            "digest": "sha256:758431d1ac3dcb62f0d783059934f5d602a6559dc669ae511c3f6d22cb356cc8",
             "name": "SHA256SUMS.txt",
-            "size": 5170
+            "size": 5379
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/SHA256SUMS.txt.asc",
-            "digest": "sha256:fcf18df53d7d2583de8a770aec4e65996521c35cfbbeb9b351f09c263ceeb0de",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/SHA256SUMS.txt.asc",
+            "digest": "sha256:5457bac43cdde98782e0652ffae182d429fa8557fea6663a314d116f1ce155f2",
             "name": "SHA256SUMS.txt.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-freebsd-aarch64.tar.gz",
-            "digest": "sha256:1a2df1b0ead8697f8c098a81396e31b75a0e6d7917c0e9c4ac78f2dc09c95658",
-            "name": "texturecraft-0.7.2-freebsd-aarch64.tar.gz",
-            "size": 68097635
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-aarch64.pkg",
+            "digest": "sha256:e4f787fda7cc5b3241cd52a8a857394fd7092599826dfd29221cdc89a2e8fd46",
+            "name": "texturecraft-0.7.3-freebsd-aarch64.pkg",
+            "size": 53553704
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-freebsd-x86_64.tar.gz",
-            "digest": "sha256:0ae4a90cb502bca8dd1a8a2fb9e3894b836c4a6ac4179bbbf5d45307c032a9e4",
-            "name": "texturecraft-0.7.2-freebsd-x86_64.tar.gz",
-            "size": 72929546
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-aarch64.tar.gz",
+            "digest": "sha256:256beae591e4dedf9fc362a448e15242d55224b08965f03b5e8373abd23a6046",
+            "name": "texturecraft-0.7.3-freebsd-aarch64.tar.gz",
+            "size": 69334524
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.AppImage",
-            "digest": "sha256:e06e3eda94f15d8c76f3e15a55d9918b4557d2429dbe18d0659b6d502e034b21",
-            "name": "texturecraft-0.7.2-linux-aarch64.AppImage",
-            "size": 62769672
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-x86_64.pkg",
+            "digest": "sha256:48c33c2c238db8a0e87b5271726a11c5629b17c6d5ed104a88fc05e50687c1e8",
+            "name": "texturecraft-0.7.3-freebsd-x86_64.pkg",
+            "size": 56765396
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.AppImage.asc",
-            "digest": "sha256:7d7c37a9f3ce1b442aa174362ae2e2b4c0b63577a601498022e2fba8f2d7cee6",
-            "name": "texturecraft-0.7.2-linux-aarch64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-x86_64.tar.gz",
+            "digest": "sha256:10e2179c120df1787293fc5eb7332e78e6f8a02da4311dd08ae27ae59aee7ab9",
+            "name": "texturecraft-0.7.3-freebsd-x86_64.tar.gz",
+            "size": 73845625
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.AppImage",
+            "digest": "sha256:fcbed302b662bee9a2967162b8d9aad084ae0ec57f7df52089ac769653315dee",
+            "name": "texturecraft-0.7.3-linux-aarch64.AppImage",
+            "size": 63908360
+          },
+          {
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.AppImage.asc",
+            "digest": "sha256:4c130aab0f82711977acc96fa688ecb87ad267156a41724ce425f93437b6f9b1",
+            "name": "texturecraft-0.7.3-linux-aarch64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.AppImage.zsync",
-            "digest": "sha256:e3ffe18ef145f65134f1e02a9d9db43b3ae0d78160a8c81e59fcf4ae97831af4",
-            "name": "texturecraft-0.7.2-linux-aarch64.AppImage.zsync",
-            "size": 214803
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.AppImage.zsync",
+            "digest": "sha256:8d240b90e9713722004113c9ea36fd96cd5869a354d9ef04cba7b3831ca26b07",
+            "name": "texturecraft-0.7.3-linux-aarch64.AppImage.zsync",
+            "size": 218695
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.AppImage.zsync.asc",
-            "digest": "sha256:7d9cebcdcf1d235590d086555f9fe3d8c5b75013a66789604d3718b07bee12c8",
-            "name": "texturecraft-0.7.2-linux-aarch64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.AppImage.zsync.asc",
+            "digest": "sha256:eaf101cb5d499e2af7fc99a9f7096b605596fe6a02240aa09fc15163d9f69e23",
+            "name": "texturecraft-0.7.3-linux-aarch64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.deb",
-            "digest": "sha256:c9535cc87c1e11fd50a8cc9948e58a5068692a63ef08b3e14bbc1ed46a5d3fbf",
-            "name": "texturecraft-0.7.2-linux-aarch64.deb",
-            "size": 69179162
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.deb",
+            "digest": "sha256:5f75117f45d61a07cc6a711f30dc0185da3c050dc3966bb393cfe751fb5ce0c2",
+            "name": "texturecraft-0.7.3-linux-aarch64.deb",
+            "size": 70216034
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.deb.asc",
-            "digest": "sha256:e5320814364c6f6b69ab28bd790001f3e3ac875776b1f2118481b55ebc531a60",
-            "name": "texturecraft-0.7.2-linux-aarch64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.deb.asc",
+            "digest": "sha256:5fbe6670d203b7a128bc793e67b9d501dc28dece85747945a196557c5f0cbef0",
+            "name": "texturecraft-0.7.3-linux-aarch64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.flatpak",
-            "digest": "sha256:bac2554cb54fc9cef49b8b224432138647467419d176fb48e00839eaaf2ead2e",
-            "name": "texturecraft-0.7.2-linux-aarch64.flatpak",
-            "size": 44963304
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.flatpak",
+            "digest": "sha256:b1866bb0ebb96127acd47cedfe7c488623a8dccf18a2ea064ea7f4825cf69efb",
+            "name": "texturecraft-0.7.3-linux-aarch64.flatpak",
+            "size": 45490784
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.flatpak.asc",
-            "digest": "sha256:522d681bf69a36886e138c2ebc904ca334250b90c3ad6ab9a09365e0951737c0",
-            "name": "texturecraft-0.7.2-linux-aarch64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.flatpak.asc",
+            "digest": "sha256:b27bf6f67bdf95db7df0e157d33dffbd7e3866e0f5ea991081d32a625a323ad7",
+            "name": "texturecraft-0.7.3-linux-aarch64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.oci-manifest.json",
-            "digest": "sha256:00bd841b1113fe09b6951d903ee31d48775cbceba74c062818227de52bacdcba",
-            "name": "texturecraft-0.7.2-linux-aarch64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.oci-manifest.json",
+            "digest": "sha256:602f8a72dd534a3e03bbdcab8d72b871428dd0d8097312ef027ee005c6daebe2",
+            "name": "texturecraft-0.7.3-linux-aarch64.oci-manifest.json",
             "size": 493
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.oci.sig",
-            "digest": "sha256:a2458576b7545642931314fe63e0d46fdc2d03da57247b756993a1b221ce0cb7",
-            "name": "texturecraft-0.7.2-linux-aarch64.oci.sig",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.oci.sig",
+            "digest": "sha256:fc3b57c0e3a246d464a875d8f38c0e350b1ea8a3f8a086dffd21a208fc04c1ee",
+            "name": "texturecraft-0.7.3-linux-aarch64.oci.sig",
             "size": 386
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.pkg.tar.zst",
-            "digest": "sha256:9aa13b57308ac055e77071f5ace2daadfa09db05df8796192c7ad95a3504798a",
-            "name": "texturecraft-0.7.2-linux-aarch64.pkg.tar.zst",
-            "size": 50432842
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.pkg.tar.zst",
+            "digest": "sha256:c7a13e1d0327641f94f5167775ed28d3c47a3a524960307834d05d15dbd0bb32",
+            "name": "texturecraft-0.7.3-linux-aarch64.pkg.tar.zst",
+            "size": 51153504
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.pkg.tar.zst.sig",
-            "digest": "sha256:6205ea7f31ff58c53177b7f9aea44a3c43de58aeb8a2c61c1ab1d2dc62ca7787",
-            "name": "texturecraft-0.7.2-linux-aarch64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.pkg.tar.zst.sig",
+            "digest": "sha256:113931a2ed61f472899fe482efc1eeced18b71b54fa22d598a93bec56eed36c6",
+            "name": "texturecraft-0.7.3-linux-aarch64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.rpm",
-            "digest": "sha256:b3d3fe8f4ad792915f4e9799d531a385bd0dd88ce76170e6c4d3ead5110f2787",
-            "name": "texturecraft-0.7.2-linux-aarch64.rpm",
-            "size": 68519798
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.rpm",
+            "digest": "sha256:7d7ee9a2ff6e99def5268aca9b2d4f1ba88b963c8b746fb648c94bb50a1de924",
+            "name": "texturecraft-0.7.3-linux-aarch64.rpm",
+            "size": 69544674
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.rpm.asc",
-            "digest": "sha256:b55ccf8c5f7ad3cc1638e54f6d7b044ee238e94311e388fdcaf9e2105068cace",
-            "name": "texturecraft-0.7.2-linux-aarch64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.rpm.asc",
+            "digest": "sha256:70f106e10c1c8d360f7d53833a722d28f069e337e4240ce6eb7b98cee5541d69",
+            "name": "texturecraft-0.7.3-linux-aarch64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.tar.gz",
-            "digest": "sha256:23ef9779d4dedd7298ecf2b520644d91251886478fd1f5a26ff1b2fd9801ae9d",
-            "name": "texturecraft-0.7.2-linux-aarch64.tar.gz",
-            "size": 66710648
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.tar.gz",
+            "digest": "sha256:f7d1efa88cf9c5186a46c7efb83a7dc6e3c92fd84e3792705f4f0e4ac09f2e47",
+            "name": "texturecraft-0.7.3-linux-aarch64.tar.gz",
+            "size": 67693963
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.tar.gz.asc",
-            "digest": "sha256:7fd1027869a55f56653012a613756907d47eff4ce6d14bb944b4fa09b60b9c1d",
-            "name": "texturecraft-0.7.2-linux-aarch64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.tar.gz.asc",
+            "digest": "sha256:ed0b83111f2926390d82a30110f427073e7d3c37e14752538f63ea6486aaee03",
+            "name": "texturecraft-0.7.3-linux-aarch64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-riscv64.deb",
-            "digest": "sha256:0b8c49772fba7bdac9ca88a7516b24c5f6abedf3d8e79492c992a04a4b5ba583",
-            "name": "texturecraft-0.7.2-linux-riscv64.deb",
-            "size": 70916218
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.deb",
+            "digest": "sha256:027ad31782514acd1ac10ce4ac98d0f988540ab0898a9b680b0f1b4404225ef3",
+            "name": "texturecraft-0.7.3-linux-riscv64.deb",
+            "size": 71834750
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-riscv64.deb.asc",
-            "digest": "sha256:8a91717bdbb48bc4ff3ba2652791be0e53c32426b258921dc32c3939b7c7c06c",
-            "name": "texturecraft-0.7.2-linux-riscv64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.deb.asc",
+            "digest": "sha256:2f416518520a6d80b490404bdc50932894d4dc19daa88ffc3a07f052652a23d2",
+            "name": "texturecraft-0.7.3-linux-riscv64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-riscv64.rpm",
-            "digest": "sha256:683ec1a437b57ca5f4f2de962dfef2f05ef8d45c00b2185c711ea5a8d5f1edda",
-            "name": "texturecraft-0.7.2-linux-riscv64.rpm",
-            "size": 70632731
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.rpm",
+            "digest": "sha256:0167700efc2576231f4fe222e51ead91f12b8a05c114556745df660f970e9712",
+            "name": "texturecraft-0.7.3-linux-riscv64.rpm",
+            "size": 71550620
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-riscv64.rpm.asc",
-            "digest": "sha256:093a0338016c85c89df6c454a31ebcabcabae0385a6108c79153d2d17274ffd2",
-            "name": "texturecraft-0.7.2-linux-riscv64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.rpm.asc",
+            "digest": "sha256:c396326e951d956132a0aa05f10eaf53721ad6d13c1a29eba5003fbc81f686b7",
+            "name": "texturecraft-0.7.3-linux-riscv64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-riscv64.tar.gz",
-            "digest": "sha256:388a25ea45a9e2f44c6078637a77c17a5385a57e848e641ae8229db85ae98e24",
-            "name": "texturecraft-0.7.2-linux-riscv64.tar.gz",
-            "size": 69620493
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.tar.gz",
+            "digest": "sha256:3c21a2385df8f73379335db0b420e90d21c9d2dd1d5b66f64687806b84d8d845",
+            "name": "texturecraft-0.7.3-linux-riscv64.tar.gz",
+            "size": 70526821
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-riscv64.tar.gz.asc",
-            "digest": "sha256:fd2773f821a9aeb7d861e3e521e7d9dc8dd7604f860fed1c3cfa23f79e308026",
-            "name": "texturecraft-0.7.2-linux-riscv64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.tar.gz.asc",
+            "digest": "sha256:1353381159767585521ab00a882277a6da74fd052ad5b045f6519c2723398a21",
+            "name": "texturecraft-0.7.3-linux-riscv64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.AppImage",
-            "digest": "sha256:3ec65e905c545461d1c84c677d5e6e75c373b1e6918e71c852e97ccdb8bf43e6",
-            "name": "texturecraft-0.7.2-linux-x86_64.AppImage",
-            "size": 66095608
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.AppImage",
+            "digest": "sha256:c1fad7bc18d0af603abc44b1b932d47bd59fbf97ed04ae0b9c311f8b62e34a0c",
+            "name": "texturecraft-0.7.3-linux-x86_64.AppImage",
+            "size": 67111416
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.AppImage.asc",
-            "digest": "sha256:8888fe594a088c7d6a6e1a4d7b27df6d541a8a3d329539e7ffe83cd46658177c",
-            "name": "texturecraft-0.7.2-linux-x86_64.AppImage.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.AppImage.asc",
+            "digest": "sha256:2e9b4e90fe0c13605dc1de821cad0e323df5d7d906c1ebe6ffe9bd50d9d3c92a",
+            "name": "texturecraft-0.7.3-linux-x86_64.AppImage.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.AppImage.zsync",
-            "digest": "sha256:bda7905dd6441d897bdbd33844c2d324b365838f3c4d0c36c0e28b8e32225bff",
-            "name": "texturecraft-0.7.2-linux-x86_64.AppImage.zsync",
-            "size": 226169
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.AppImage.zsync",
+            "digest": "sha256:e0684b309ad321b62cc57327c261496c5285a592c660da68f059cfe09741dd4d",
+            "name": "texturecraft-0.7.3-linux-x86_64.AppImage.zsync",
+            "size": 229641
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.AppImage.zsync.asc",
-            "digest": "sha256:30d9a08c6cef478ec613eddd40871fd82c22e5b7745571f82555b6e781c3eefc",
-            "name": "texturecraft-0.7.2-linux-x86_64.AppImage.zsync.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.AppImage.zsync.asc",
+            "digest": "sha256:628dddb91e07dd975ae053b89b01b7db68efc02785c289fd3f702eef78858368",
+            "name": "texturecraft-0.7.3-linux-x86_64.AppImage.zsync.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.deb",
-            "digest": "sha256:198b9adcbdc70ea8991660db4893c5c2d4713a11189210aa6184eb566cbbd579",
-            "name": "texturecraft-0.7.2-linux-x86_64.deb",
-            "size": 71704518
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.deb",
+            "digest": "sha256:560987de47b5e85fd78ca92b6b46ba2fad8259458bf505f809b029ee5044a9b3",
+            "name": "texturecraft-0.7.3-linux-x86_64.deb",
+            "size": 72634560
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.deb.asc",
-            "digest": "sha256:23acbf4f69b0116151bd2585dd49c7ca3469d7e803655b89242ed81de511dd29",
-            "name": "texturecraft-0.7.2-linux-x86_64.deb.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.deb.asc",
+            "digest": "sha256:ebfe86f9cd50d37e46c570259764157afce600d7f2b55ad20b56b2074babcfb0",
+            "name": "texturecraft-0.7.3-linux-x86_64.deb.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.flatpak",
-            "digest": "sha256:7152c6b28476c89034e6b5c2bb54471fa190ff5e2cf3ff10861bc2b24318abe5",
-            "name": "texturecraft-0.7.2-linux-x86_64.flatpak",
-            "size": 49055312
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.flatpak",
+            "digest": "sha256:d8dda908670e4e14d2e2ae888db6d098c6cb0426d9c984b40a66958ee77a482c",
+            "name": "texturecraft-0.7.3-linux-x86_64.flatpak",
+            "size": 49634184
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.flatpak.asc",
-            "digest": "sha256:421199855c34f15b08074f973da3f8bcb55c2c15d84d732ec8d6d8391bc36bba",
-            "name": "texturecraft-0.7.2-linux-x86_64.flatpak.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.flatpak.asc",
+            "digest": "sha256:91f6f4f78a04366fdbce5b8723a9c8d0d0c863ec99910e183fbdbe6104a2bcdb",
+            "name": "texturecraft-0.7.3-linux-x86_64.flatpak.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.oci-manifest.json",
-            "digest": "sha256:0b5e5b892b5a209551beacaee5919b721349a5993ddc3bc05e3a9117a7eb1d0e",
-            "name": "texturecraft-0.7.2-linux-x86_64.oci-manifest.json",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.oci-manifest.json",
+            "digest": "sha256:da068d05a9557d4cb6427e0e6725b7887c0f80ed63b6dc2161b968ff4cf37d75",
+            "name": "texturecraft-0.7.3-linux-x86_64.oci-manifest.json",
             "size": 493
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.oci.sig",
-            "digest": "sha256:7e0f2fcf6b890e33738717235a3217f6679fbdda4a36f522be9fc7325ce0048e",
-            "name": "texturecraft-0.7.2-linux-x86_64.oci.sig",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.oci.sig",
+            "digest": "sha256:636f5b0c4a2fd3a3ed8d95bafbb8964f762d1daad049d52238c15092949aba2b",
+            "name": "texturecraft-0.7.3-linux-x86_64.oci.sig",
             "size": 382
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.pkg.tar.zst",
-            "digest": "sha256:ec9386bae488e237a98864963976e97d97f680e54fdcd22177d8b78f8029a269",
-            "name": "texturecraft-0.7.2-linux-x86_64.pkg.tar.zst",
-            "size": 52641842
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.pkg.tar.zst",
+            "digest": "sha256:de12d308eca5ca1e3ecc1aabe39b01c66f69c0e9bafb9fda528a3213ff552880",
+            "name": "texturecraft-0.7.3-linux-x86_64.pkg.tar.zst",
+            "size": 53302765
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.pkg.tar.zst.sig",
-            "digest": "sha256:e5715282600343e2d2b102075782ce265a3ca8a5f80ff27a72c5ba5015e7925b",
-            "name": "texturecraft-0.7.2-linux-x86_64.pkg.tar.zst.sig",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.pkg.tar.zst.sig",
+            "digest": "sha256:f4245312b37baa5010c2db35b6dab1f6f1d8410cf4e4b85644d3b5b4e2818864",
+            "name": "texturecraft-0.7.3-linux-x86_64.pkg.tar.zst.sig",
             "size": 119
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.rpm",
-            "digest": "sha256:3517337220403c4baf38227b269ca2dac3a9cac06dfbfc40a9cd7fa43816c620",
-            "name": "texturecraft-0.7.2-linux-x86_64.rpm",
-            "size": 71219954
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.rpm",
+            "digest": "sha256:76df1744c280272d375e1bd8576ecf81ab7f0902d326f8ea52ed0526abe63a81",
+            "name": "texturecraft-0.7.3-linux-x86_64.rpm",
+            "size": 72139301
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.rpm.asc",
-            "digest": "sha256:74b3529ba3e11f53255c05f58003bd3077c183e26c54df73e582ed4fa717aa90",
-            "name": "texturecraft-0.7.2-linux-x86_64.rpm.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.rpm.asc",
+            "digest": "sha256:519905e6c1831c3e497ebf69eaea6741841e548c7bfb6c1f69c9baefb02fe80a",
+            "name": "texturecraft-0.7.3-linux-x86_64.rpm.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.tar.gz",
-            "digest": "sha256:9ce2efec546addf39cc089fee5563de96269690ae63217fd1b3f883235dc7e34",
-            "name": "texturecraft-0.7.2-linux-x86_64.tar.gz",
-            "size": 70352019
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.tar.gz",
+            "digest": "sha256:f60e0afed85e8a9a8eac5d8f880f1e0762c04ea36733cc2bd65ff2beac1e2d4e",
+            "name": "texturecraft-0.7.3-linux-x86_64.tar.gz",
+            "size": 71245679
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.tar.gz.asc",
-            "digest": "sha256:29e3602cb246fd7ef54eaabe73983da774cd52e6caa26b64689d8534e30c720b",
-            "name": "texturecraft-0.7.2-linux-x86_64.tar.gz.asc",
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.tar.gz.asc",
+            "digest": "sha256:574eace6bb16d443624f701d7e5bcf47fe03e9739648a110811a6da5f74fe829",
+            "name": "texturecraft-0.7.3-linux-x86_64.tar.gz.asc",
             "size": 228
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-macos-universal.dmg",
-            "digest": "sha256:a37d9944bf464b28beabdef7d7c6652d3214632b659df93df5d219d007da0813",
-            "name": "texturecraft-0.7.2-macos-universal.dmg",
-            "size": 136131085
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-macos-universal.dmg",
+            "digest": "sha256:587d4029c4db631112217483949a229b4d348e3707faacdfef1bcaf83cd05db9",
+            "name": "texturecraft-0.7.3-macos-universal.dmg",
+            "size": 137871157
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-windows-arm64-portable.zip",
-            "digest": "sha256:2e4550e036f72fa27470538afdee96cea19b102ccd671a4e96c3e9cbe6244183",
-            "name": "texturecraft-0.7.2-windows-arm64-portable.zip",
-            "size": 68834110
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-arm64-portable.zip",
+            "digest": "sha256:89f6d9ae65224c9299a1297ffbb71221f7e05b1f5ea84f0db38a8dbaadf537be",
+            "name": "texturecraft-0.7.3-windows-arm64-portable.zip",
+            "size": 69724814
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-windows-arm64.msi",
-            "digest": "sha256:42c54ec85f8163aaf99c9d37b98175f8dd05f93cdf68bcca7f148f7f34f2630a",
-            "name": "texturecraft-0.7.2-windows-arm64.msi",
-            "size": 53579776
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-arm64.msi",
+            "digest": "sha256:f883a9d9833df4e0aed93502a90218a8e7d57e69fa432e354ff7cafad6d3b423",
+            "name": "texturecraft-0.7.3-windows-arm64.msi",
+            "size": 54431744
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-windows-x64-portable.zip",
-            "digest": "sha256:c40e69cdf9cc631835e6a566a3644ec14aa1fb0a7e77d4a884ceff4045404de1",
-            "name": "texturecraft-0.7.2-windows-x64-portable.zip",
-            "size": 72900282
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64-portable.zip",
+            "digest": "sha256:20ed7848d24b342f05bd3491c4ac5593b244a21ff7b2f798f4934a68528d02cd",
+            "name": "texturecraft-0.7.3-windows-x64-portable.zip",
+            "size": 73726110
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-windows-x64.msi",
-            "digest": "sha256:7c71349383af00aaf52b55c14149a655161c2f6b67d28d9ab9bb3094da39d64e",
-            "name": "texturecraft-0.7.2-windows-x64.msi",
-            "size": 58064896
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64.msi",
+            "digest": "sha256:871018fcc3c3b8ff91e5dee230de1775d98c1058b06e68cd2fc521bb01b629d6",
+            "name": "texturecraft-0.7.3-windows-x64.msi",
+            "size": 58998784
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-cli-0.7.2-macos-universal.zip",
-            "digest": "sha256:c838e1437bb0a0d6ff9b8842afe08d6fcdf8f99787654e4b9fd4a9761a637a6c",
-            "name": "texturecraft-cli-0.7.2-macos-universal.zip",
-            "size": 28451146
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-cli-0.7.3-macos-universal.zip",
+            "digest": "sha256:cd4c28da16e2b053eba2c0f7366bda4f060d00bf0d6fd7f5ace961f8339b7e42",
+            "name": "texturecraft-cli-0.7.3-macos-universal.zip",
+            "size": 28866820
           },
           {
-            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-web-0.7.2.zip",
-            "digest": "sha256:9974afc5e7d74f732352364edf326e19f3361c9ccce0bb440cd7824a80c26c20",
-            "name": "texturecraft-web-0.7.2.zip",
-            "size": 11215945
+            "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-web-0.7.3.zip",
+            "digest": "sha256:ea71c7c287b6677c04d00c2b74957206679dc54454273330f79855cc144280d0",
+            "name": "texturecraft-web-0.7.3.zip",
+            "size": 11707293
           }
         ],
         "draft": false,
-        "name": "TextureCraft v0.7.2",
+        "name": "TextureCraft v0.7.3",
         "prerelease": false,
-        "tag_name": "v0.7.2"
+        "tag_name": "v0.7.3"
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"7db34295ca8139241470dce8e8ea056b4718a19b356c8f1372fb18912e2c5055\"",
+      "etag": "\"b6c7ffe797d5c76ce1c99f07902a3f1dcdd4e748f00731e355b9d3d4bdf8ec81\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/release-signing-key.asc",
+              "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740",
+              "name": "release-signing-key.asc",
+              "size": 803
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/SHA256SUMS.txt",
+              "digest": "sha256:758431d1ac3dcb62f0d783059934f5d602a6559dc669ae511c3f6d22cb356cc8",
+              "name": "SHA256SUMS.txt",
+              "size": 5379
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/SHA256SUMS.txt.asc",
+              "digest": "sha256:5457bac43cdde98782e0652ffae182d429fa8557fea6663a314d116f1ce155f2",
+              "name": "SHA256SUMS.txt.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-aarch64.pkg",
+              "digest": "sha256:e4f787fda7cc5b3241cd52a8a857394fd7092599826dfd29221cdc89a2e8fd46",
+              "name": "texturecraft-0.7.3-freebsd-aarch64.pkg",
+              "size": 53553704
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-aarch64.tar.gz",
+              "digest": "sha256:256beae591e4dedf9fc362a448e15242d55224b08965f03b5e8373abd23a6046",
+              "name": "texturecraft-0.7.3-freebsd-aarch64.tar.gz",
+              "size": 69334524
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-x86_64.pkg",
+              "digest": "sha256:48c33c2c238db8a0e87b5271726a11c5629b17c6d5ed104a88fc05e50687c1e8",
+              "name": "texturecraft-0.7.3-freebsd-x86_64.pkg",
+              "size": 56765396
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-x86_64.tar.gz",
+              "digest": "sha256:10e2179c120df1787293fc5eb7332e78e6f8a02da4311dd08ae27ae59aee7ab9",
+              "name": "texturecraft-0.7.3-freebsd-x86_64.tar.gz",
+              "size": 73845625
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.AppImage",
+              "digest": "sha256:fcbed302b662bee9a2967162b8d9aad084ae0ec57f7df52089ac769653315dee",
+              "name": "texturecraft-0.7.3-linux-aarch64.AppImage",
+              "size": 63908360
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.AppImage.asc",
+              "digest": "sha256:4c130aab0f82711977acc96fa688ecb87ad267156a41724ce425f93437b6f9b1",
+              "name": "texturecraft-0.7.3-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:8d240b90e9713722004113c9ea36fd96cd5869a354d9ef04cba7b3831ca26b07",
+              "name": "texturecraft-0.7.3-linux-aarch64.AppImage.zsync",
+              "size": 218695
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:eaf101cb5d499e2af7fc99a9f7096b605596fe6a02240aa09fc15163d9f69e23",
+              "name": "texturecraft-0.7.3-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.deb",
+              "digest": "sha256:5f75117f45d61a07cc6a711f30dc0185da3c050dc3966bb393cfe751fb5ce0c2",
+              "name": "texturecraft-0.7.3-linux-aarch64.deb",
+              "size": 70216034
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.deb.asc",
+              "digest": "sha256:5fbe6670d203b7a128bc793e67b9d501dc28dece85747945a196557c5f0cbef0",
+              "name": "texturecraft-0.7.3-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.flatpak",
+              "digest": "sha256:b1866bb0ebb96127acd47cedfe7c488623a8dccf18a2ea064ea7f4825cf69efb",
+              "name": "texturecraft-0.7.3-linux-aarch64.flatpak",
+              "size": 45490784
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.flatpak.asc",
+              "digest": "sha256:b27bf6f67bdf95db7df0e157d33dffbd7e3866e0f5ea991081d32a625a323ad7",
+              "name": "texturecraft-0.7.3-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:602f8a72dd534a3e03bbdcab8d72b871428dd0d8097312ef027ee005c6daebe2",
+              "name": "texturecraft-0.7.3-linux-aarch64.oci-manifest.json",
+              "size": 493
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.oci.sig",
+              "digest": "sha256:fc3b57c0e3a246d464a875d8f38c0e350b1ea8a3f8a086dffd21a208fc04c1ee",
+              "name": "texturecraft-0.7.3-linux-aarch64.oci.sig",
+              "size": 386
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:c7a13e1d0327641f94f5167775ed28d3c47a3a524960307834d05d15dbd0bb32",
+              "name": "texturecraft-0.7.3-linux-aarch64.pkg.tar.zst",
+              "size": 51153504
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:113931a2ed61f472899fe482efc1eeced18b71b54fa22d598a93bec56eed36c6",
+              "name": "texturecraft-0.7.3-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.rpm",
+              "digest": "sha256:7d7ee9a2ff6e99def5268aca9b2d4f1ba88b963c8b746fb648c94bb50a1de924",
+              "name": "texturecraft-0.7.3-linux-aarch64.rpm",
+              "size": 69544674
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.rpm.asc",
+              "digest": "sha256:70f106e10c1c8d360f7d53833a722d28f069e337e4240ce6eb7b98cee5541d69",
+              "name": "texturecraft-0.7.3-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.tar.gz",
+              "digest": "sha256:f7d1efa88cf9c5186a46c7efb83a7dc6e3c92fd84e3792705f4f0e4ac09f2e47",
+              "name": "texturecraft-0.7.3-linux-aarch64.tar.gz",
+              "size": 67693963
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.tar.gz.asc",
+              "digest": "sha256:ed0b83111f2926390d82a30110f427073e7d3c37e14752538f63ea6486aaee03",
+              "name": "texturecraft-0.7.3-linux-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.deb",
+              "digest": "sha256:027ad31782514acd1ac10ce4ac98d0f988540ab0898a9b680b0f1b4404225ef3",
+              "name": "texturecraft-0.7.3-linux-riscv64.deb",
+              "size": 71834750
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.deb.asc",
+              "digest": "sha256:2f416518520a6d80b490404bdc50932894d4dc19daa88ffc3a07f052652a23d2",
+              "name": "texturecraft-0.7.3-linux-riscv64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.rpm",
+              "digest": "sha256:0167700efc2576231f4fe222e51ead91f12b8a05c114556745df660f970e9712",
+              "name": "texturecraft-0.7.3-linux-riscv64.rpm",
+              "size": 71550620
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.rpm.asc",
+              "digest": "sha256:c396326e951d956132a0aa05f10eaf53721ad6d13c1a29eba5003fbc81f686b7",
+              "name": "texturecraft-0.7.3-linux-riscv64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.tar.gz",
+              "digest": "sha256:3c21a2385df8f73379335db0b420e90d21c9d2dd1d5b66f64687806b84d8d845",
+              "name": "texturecraft-0.7.3-linux-riscv64.tar.gz",
+              "size": 70526821
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-riscv64.tar.gz.asc",
+              "digest": "sha256:1353381159767585521ab00a882277a6da74fd052ad5b045f6519c2723398a21",
+              "name": "texturecraft-0.7.3-linux-riscv64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.AppImage",
+              "digest": "sha256:c1fad7bc18d0af603abc44b1b932d47bd59fbf97ed04ae0b9c311f8b62e34a0c",
+              "name": "texturecraft-0.7.3-linux-x86_64.AppImage",
+              "size": 67111416
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.AppImage.asc",
+              "digest": "sha256:2e9b4e90fe0c13605dc1de821cad0e323df5d7d906c1ebe6ffe9bd50d9d3c92a",
+              "name": "texturecraft-0.7.3-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:e0684b309ad321b62cc57327c261496c5285a592c660da68f059cfe09741dd4d",
+              "name": "texturecraft-0.7.3-linux-x86_64.AppImage.zsync",
+              "size": 229641
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:628dddb91e07dd975ae053b89b01b7db68efc02785c289fd3f702eef78858368",
+              "name": "texturecraft-0.7.3-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.deb",
+              "digest": "sha256:560987de47b5e85fd78ca92b6b46ba2fad8259458bf505f809b029ee5044a9b3",
+              "name": "texturecraft-0.7.3-linux-x86_64.deb",
+              "size": 72634560
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.deb.asc",
+              "digest": "sha256:ebfe86f9cd50d37e46c570259764157afce600d7f2b55ad20b56b2074babcfb0",
+              "name": "texturecraft-0.7.3-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.flatpak",
+              "digest": "sha256:d8dda908670e4e14d2e2ae888db6d098c6cb0426d9c984b40a66958ee77a482c",
+              "name": "texturecraft-0.7.3-linux-x86_64.flatpak",
+              "size": 49634184
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.flatpak.asc",
+              "digest": "sha256:91f6f4f78a04366fdbce5b8723a9c8d0d0c863ec99910e183fbdbe6104a2bcdb",
+              "name": "texturecraft-0.7.3-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:da068d05a9557d4cb6427e0e6725b7887c0f80ed63b6dc2161b968ff4cf37d75",
+              "name": "texturecraft-0.7.3-linux-x86_64.oci-manifest.json",
+              "size": 493
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.oci.sig",
+              "digest": "sha256:636f5b0c4a2fd3a3ed8d95bafbb8964f762d1daad049d52238c15092949aba2b",
+              "name": "texturecraft-0.7.3-linux-x86_64.oci.sig",
+              "size": 382
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:de12d308eca5ca1e3ecc1aabe39b01c66f69c0e9bafb9fda528a3213ff552880",
+              "name": "texturecraft-0.7.3-linux-x86_64.pkg.tar.zst",
+              "size": 53302765
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:f4245312b37baa5010c2db35b6dab1f6f1d8410cf4e4b85644d3b5b4e2818864",
+              "name": "texturecraft-0.7.3-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.rpm",
+              "digest": "sha256:76df1744c280272d375e1bd8576ecf81ab7f0902d326f8ea52ed0526abe63a81",
+              "name": "texturecraft-0.7.3-linux-x86_64.rpm",
+              "size": 72139301
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.rpm.asc",
+              "digest": "sha256:519905e6c1831c3e497ebf69eaea6741841e548c7bfb6c1f69c9baefb02fe80a",
+              "name": "texturecraft-0.7.3-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.tar.gz",
+              "digest": "sha256:f60e0afed85e8a9a8eac5d8f880f1e0762c04ea36733cc2bd65ff2beac1e2d4e",
+              "name": "texturecraft-0.7.3-linux-x86_64.tar.gz",
+              "size": 71245679
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.tar.gz.asc",
+              "digest": "sha256:574eace6bb16d443624f701d7e5bcf47fe03e9739648a110811a6da5f74fe829",
+              "name": "texturecraft-0.7.3-linux-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-macos-universal.dmg",
+              "digest": "sha256:587d4029c4db631112217483949a229b4d348e3707faacdfef1bcaf83cd05db9",
+              "name": "texturecraft-0.7.3-macos-universal.dmg",
+              "size": 137871157
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-arm64-portable.zip",
+              "digest": "sha256:89f6d9ae65224c9299a1297ffbb71221f7e05b1f5ea84f0db38a8dbaadf537be",
+              "name": "texturecraft-0.7.3-windows-arm64-portable.zip",
+              "size": 69724814
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-arm64.msi",
+              "digest": "sha256:f883a9d9833df4e0aed93502a90218a8e7d57e69fa432e354ff7cafad6d3b423",
+              "name": "texturecraft-0.7.3-windows-arm64.msi",
+              "size": 54431744
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64-portable.zip",
+              "digest": "sha256:20ed7848d24b342f05bd3491c4ac5593b244a21ff7b2f798f4934a68528d02cd",
+              "name": "texturecraft-0.7.3-windows-x64-portable.zip",
+              "size": 73726110
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64.msi",
+              "digest": "sha256:871018fcc3c3b8ff91e5dee230de1775d98c1058b06e68cd2fc521bb01b629d6",
+              "name": "texturecraft-0.7.3-windows-x64.msi",
+              "size": 58998784
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-cli-0.7.3-macos-universal.zip",
+              "digest": "sha256:cd4c28da16e2b053eba2c0f7366bda4f060d00bf0d6fd7f5ace961f8339b7e42",
+              "name": "texturecraft-cli-0.7.3-macos-universal.zip",
+              "size": 28866820
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-web-0.7.3.zip",
+              "digest": "sha256:ea71c7c287b6677c04d00c2b74957206679dc54454273330f79855cc144280d0",
+              "name": "texturecraft-web-0.7.3.zip",
+              "size": 11707293
+            }
+          ],
+          "draft": false,
+          "name": "TextureCraft v0.7.3",
+          "prerelease": false,
+          "tag_name": "v0.7.3"
+        },
         {
           "assets": [
             {
@@ -162431,7 +163603,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"a0f5469f64d71cb6f628ca78a845c808fdcf187dbd5b9e374714699218e4fee3\"",
+      "etag": "\"7567fb2227493d8144153c775411f64c4eb2c2c3c621b986de0e3233e5f54b75\"",
       "body": {
         "assets": [
           {
@@ -162742,7 +163914,7 @@
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"31a8e580f483f17a289f2b504afe29784595f39cfabe3bff93433c14378f8d8a\"",
+      "etag": "\"a101c33244c0952ac278251eb96ac1a3bfd2ac2540892248f6e0e59bac27288b\"",
       "body": [
         {
           "assets": [
@@ -169065,7 +170237,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"b85aabaa409c3f26628df08e2e9dfb926517d60c74cc74cc30e846e03cea8fc6\"",
+      "etag": "\"f4b37aabeaeb207871ec4f5de821c7a2132e84822b6f9f20235624007cc80994\"",
       "body": {
         "assets": [
           {
@@ -169388,7 +170560,7 @@
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"f5330a80fdd871c1ec73a2d543c01caef4327e23f81d54886058eaeb9afe1b93\"",
+      "etag": "\"9fc2a57dd18677bbbb1a9f5cf397289ab67133b7b96464ec0813fae357cc1272\"",
       "body": [
         {
           "assets": [
