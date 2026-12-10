@@ -18886,6 +18886,34 @@
         "inspector_version": 1
       },
       "used": 1796873952
+    },
+    {
+      "repository": "storytold/photocraft",
+      "evidence": {
+        "tag": "v0.24.5",
+        "asset_name": "photocraft-0.24.5-windows-arm64.msi",
+        "digest": "sha256:8c501d747b08942b833c624e70d7c849836711d4f407842437bd4df2c887c32c",
+        "size": 160514048,
+        "os": "windows",
+        "architecture": "arm64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1796902009
+    },
+    {
+      "repository": "storytold/photocraft",
+      "evidence": {
+        "tag": "v0.24.5",
+        "asset_name": "photocraft-0.24.5-windows-x64.msi",
+        "digest": "sha256:d059bc56273a4c996b5aa45198a9dd56823a0e4628c8d0cf5ec93c6859794a2d",
+        "size": 171515904,
+        "os": "windows",
+        "architecture": "x64",
+        "policy": "dual",
+        "inspector_version": 1
+      },
+      "used": 1796902013
     }
   ],
   "attempts": {
@@ -19595,6 +19623,8 @@
     "storytold/photocraft:v0.24.3:photocraft-0.24.3-windows-x64.msi:sha256:26fb49f33dab1f8bd148f774aa18f42f5dd59561c99966dd3e0972b34fa1368b": 1796663879,
     "storytold/photocraft:v0.24.4:photocraft-0.24.4-windows-arm64.msi:sha256:c80324711ef8fffa554a3a12a534ded1cb68c6261cbb4b6e2d78e350129efa71": 1796776162,
     "storytold/photocraft:v0.24.4:photocraft-0.24.4-windows-x64.msi:sha256:fcb923fdb0d8678e0ffad670a42fe47d35468454071970200c936b928476d289": 1796776167,
+    "storytold/photocraft:v0.24.5:photocraft-0.24.5-windows-arm64.msi:sha256:8c501d747b08942b833c624e70d7c849836711d4f407842437bd4df2c887c32c": 1796902004,
+    "storytold/photocraft:v0.24.5:photocraft-0.24.5-windows-x64.msi:sha256:d059bc56273a4c996b5aa45198a9dd56823a0e4628c8d0cf5ec93c6859794a2d": 1796902009,
     "storytold/photocraft:v0.3.0:photocraft-0.3.0-windows-arm64.msi:sha256:990a6c05a5a3de92ed4e1410546624db8f1eb696589db15beeca730e268d1316": 1793539975,
     "storytold/photocraft:v0.3.0:photocraft-0.3.0-windows-x64.msi:sha256:2b3e1bfdacfb597c1cab783c9ed14ed59854cc4bf11f333973d1c823d77e9db6": 1793536587,
     "storytold/photocraft:v0.3.0:photocraft-0.3.0-windows-x86.msi:sha256:7294cce12465d9755b776f1c558050367c49c795af84fba28e4428f73404d18f": 1793536590,
