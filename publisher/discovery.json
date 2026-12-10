@@ -2,7 +2,7 @@
   "schema": 1,
   "repositories": {
     "storytold/anicraft": {
-      "checked_at": 1796864835,
+      "checked_at": 1796868525,
       "latest_tag": "v0.3.0",
       "releases": [
         {
@@ -1265,7 +1265,7 @@
       "error": null
     },
     "storytold/artcraft": {
-      "checked_at": 1796864836,
+      "checked_at": 1796868526,
       "latest_tag": "artcraft-v0.41.1",
       "releases": [
         {
@@ -2350,7 +2350,7 @@
       "error": null
     },
     "storytold/cadcraft": {
-      "checked_at": 1796864837,
+      "checked_at": 1796868528,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -6713,7 +6713,7 @@
       "error": null
     },
     "storytold/deckcraft": {
-      "checked_at": 1796864839,
+      "checked_at": 1796868530,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -11202,7 +11202,7 @@
       "error": null
     },
     "storytold/designcraft": {
-      "checked_at": 1796864840,
+      "checked_at": 1796868532,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -16379,7 +16379,7 @@
       "error": null
     },
     "storytold/effectcraft": {
-      "checked_at": 1796864841,
+      "checked_at": 1796868535,
       "latest_tag": "v0.26.0",
       "releases": [
         {
@@ -22048,7 +22048,7 @@
       "error": null
     },
     "storytold/figcraft": {
-      "checked_at": 1796864843,
+      "checked_at": 1796868536,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -27061,7 +27061,7 @@
       "error": null
     },
     "storytold/filmcraft": {
-      "checked_at": 1796864845,
+      "checked_at": 1796868538,
       "latest_tag": "v0.21.1",
       "releases": [
         {
@@ -32026,7 +32026,7 @@
       "error": null
     },
     "storytold/gridcraft": {
-      "checked_at": 1796864846,
+      "checked_at": 1796868539,
       "latest_tag": "v0.20.0",
       "releases": [
         {
@@ -36395,7 +36395,7 @@
       "error": null
     },
     "storytold/lightcraft": {
-      "checked_at": 1796864848,
+      "checked_at": 1796868541,
       "latest_tag": "v0.22.0",
       "releases": [
         {
@@ -41204,7 +41204,7 @@
       "error": null
     },
     "storytold/materialcraft": {
-      "checked_at": 1796864849,
+      "checked_at": 1796868542,
       "latest_tag": "v0.5.0",
       "releases": [
         {
@@ -43585,7 +43585,7 @@
       "error": null
     },
     "storytold/pdfcraft": {
-      "checked_at": 1796864850,
+      "checked_at": 1796868544,
       "latest_tag": "v0.23.2",
       "releases": [
         {
@@ -49944,7 +49944,7 @@
       "error": null
     },
     "storytold/photocraft": {
-      "checked_at": 1796864852,
+      "checked_at": 1796868546,
       "latest_tag": "v0.24.4",
       "releases": [
         {
@@ -56343,7 +56343,7 @@
       "error": null
     },
     "storytold/soundcraft": {
-      "checked_at": 1796864853,
+      "checked_at": 1796868547,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -60590,7 +60590,7 @@
       "error": null
     },
     "storytold/texturecraft": {
-      "checked_at": 1796864854,
+      "checked_at": 1796868548,
       "latest_tag": "v0.7.2",
       "releases": [
         {
@@ -63789,7 +63789,7 @@
       "error": null
     },
     "storytold/vectorcraft": {
-      "checked_at": 1796864856,
+      "checked_at": 1796868549,
       "latest_tag": "v0.25.3",
       "releases": [
         {
@@ -69690,7 +69690,7 @@
       "error": null
     },
     "storytold/wordcraft": {
-      "checked_at": 1796864858,
+      "checked_at": 1796868551,
       "latest_tag": "v0.21.0",
       "releases": [
         {
@@ -75329,7 +75329,7 @@
   },
   "pages": {
     "https://api.github.com/repos/storytold/anicraft/releases/latest": {
-      "etag": "\"7e37a9d6a8a075b9e2cf66a94b61018317a8f80c5035cee12fd2c9587b2c568b\"",
+      "etag": "\"d2a5c7e7e186ef1dff0693e5a7d9d68c742402407313f93766da49d8469165a9\"",
       "body": {
         "assets": [
           {
@@ -75646,8 +75646,268 @@
       }
     },
     "https://api.github.com/repos/storytold/anicraft/releases?per_page=100&page=1": {
-      "etag": "\"23168cfb35e751d7a0bbf20e8ed6935ceebd9df0682e8eab7fc4aee6c5204480\"",
+      "etag": "\"5e013fd62b5c9c68164b56a7aa97da0af479d80e22a0e41ccfe76df4ead3a376\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-aarch64.pkg",
+              "digest": "sha256:9930799e4e42b8574e5adb831aa5d69b16333d5be832670b8647530b9a4e7114",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-aarch64.pkg",
+              "size": 21136607
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-aarch64.pkg.asc",
+              "digest": "sha256:f9177aeadf1e72c146958793ef0c44eb4d489dd441e5ebae39ec50195ca8169d",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-aarch64.pkg.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-aarch64.tar.gz",
+              "digest": "sha256:169438bde1759c121d461170de891de1825fdc021d22ee683a2bac2a4c95df67",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-aarch64.tar.gz",
+              "size": 28480968
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-aarch64.tar.gz.asc",
+              "digest": "sha256:be32f7653caf6aa00731932d5a06de86b33a24f16511cfdbc5512ff9f71e3add",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-x86_64.pkg",
+              "digest": "sha256:c412c1a75246cfc3c23f2bcf4974e642ff138cb64de7d029e3b2103b07fbad42",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-x86_64.pkg",
+              "size": 21985934
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-x86_64.pkg.asc",
+              "digest": "sha256:4a8c7f62f42dcf8f4e4afda0af6a9887dfeeeafacff0eaf66f716155036c3d69",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-x86_64.pkg.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-x86_64.tar.gz",
+              "digest": "sha256:aac691967b6ef4fcc992340d3d34ec2839a74e4c8d5b8543a6d40efa631c39c6",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-x86_64.tar.gz",
+              "size": 29597472
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-x86_64.tar.gz.asc",
+              "digest": "sha256:80c3fdf01bed7f37498f387ee5b7ec7787e738c5a3a8d26a3754499b7f0163e2",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-freebsd-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.AppImage",
+              "digest": "sha256:7b9035461fe900ec18b7b6683710f7d1cb31adcb42310fb0247586ae09ad3302",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.AppImage",
+              "size": 34572808
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.AppImage.asc",
+              "digest": "sha256:774b986907ea4b2b32fb5547e81bb12689b90a444feb6b722f721a581d7e7964",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:5c30a6637241a3a60d30f9e0c4f7c36023fd51b03a415056d7f79df7a7d94a67",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.AppImage.zsync",
+              "size": 118509
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:2ad5163cf125d4599715b68219f8b876078aedae06e8f45812e4aebce1562f71",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.deb",
+              "digest": "sha256:790f659a926139785ae091ba7a667d3f502bf08545ac0aec903292b17e8bcc08",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.deb",
+              "size": 38176422
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.deb.asc",
+              "digest": "sha256:cf662262da3605bbd4b88408af5ce0c0972e33d624abb65a8c886420036045cd",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.flatpak",
+              "digest": "sha256:671a4f1af5c63a8e6afd8b3624dbb44d658b98d741d81f3d9132399aba04e1ac",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.flatpak",
+              "size": 24817344
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.flatpak.asc",
+              "digest": "sha256:5f15c121d082ea647382817aa83935e1cb20d312b9b4b740c2d0810cf200b377",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:27b87181445a8da73824c9f21dfff0fcaca67555431de7b14893d5a09cf3c6eb",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.oci-manifest.json",
+              "size": 493
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.oci.sig",
+              "digest": "sha256:b1b581720db955f3527a9c3ff6482d58f198595dee15af09f27168bb3fe51cae",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.oci.sig",
+              "size": 387
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:a5712c05e32124990426610877697f5118071069cb2dff9f9a10432e4c1e0012",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.pkg.tar.zst",
+              "size": 25645818
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:454eaaea5ce66a15f6c52b49b788314d8d314fa6dd1a49dca87b480c6676da5d",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.rpm",
+              "digest": "sha256:134f90ad88aff203bbdab06fef1c08607aef977ee788e45dd3a62678b3f2f7db",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.rpm",
+              "size": 37764598
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.rpm.asc",
+              "digest": "sha256:0b47bb537ad5914f73c5151576c9b3211b7b86073cf0ed4d7f82f7c18b6d8ee1",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64-nightly.tar.gz",
+              "digest": "sha256:b44d08a8d9be1cfac37241a2320f94279c4da119ddf8e1e28c72e1d3b4db08b4",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64-nightly.tar.gz",
+              "size": 25490087
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64-nightly.tar.gz.asc",
+              "digest": "sha256:f621e1b285d9e1556a712c1ada15bb20f1c0a582749766da3470020d020972da",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64-nightly.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.AppImage",
+              "digest": "sha256:ad92fd206b826a5ba4cb7c393b647587cab33c2fbb0d03c166990b7e16dc00eb",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.AppImage",
+              "size": 36829688
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.AppImage.asc",
+              "digest": "sha256:85eb81a9b4b91638678f938553246c2e439b3bd58940ca1ce4ccbee90b818852",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:bff031736965a8097486719a88b6f5e6f745a9d3ac81b3b574ddbcd57b814515",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.AppImage.zsync",
+              "size": 126221
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:3d63e691db1b281b6bd14d4e992caa168a0d8dab1e95d882226e6f7ddcd72be5",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.deb",
+              "digest": "sha256:4d399180108c9908146abde866d8a972a1a887ee4e5913192db44c01bd331f6c",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.deb",
+              "size": 39778690
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.deb.asc",
+              "digest": "sha256:51a7c325826e0e47c0d68e58df3b3e51548b9d9604e1e94b593c700002c4c973",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.flatpak",
+              "digest": "sha256:0d5b7605eccdf5137efa261a21589056afdd8c230b70fc4fe00ed07f13032a33",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.flatpak",
+              "size": 27795904
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.flatpak.asc",
+              "digest": "sha256:6318cc143d878b41bd4cfb6619c43077e264262e6cd397077e86c63df4711bcb",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:d93f2e77fb2012f7556b33c316506e09444629eae6d65011b90be3bfce102bde",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.oci-manifest.json",
+              "size": 493
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.oci.sig",
+              "digest": "sha256:ba952ab57eb23cea23937d6188c8297b5bf7587ba59997f5866508ba7527364a",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.oci.sig",
+              "size": 383
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:bc9efd3a661c88db4d892e620964899fbe1791e461654a8c5508b8879f40e00b",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.pkg.tar.zst",
+              "size": 29566171
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:e6e2c68cf9bb8a692d59faf1138821474e91fb2329733b2900b185efa2892589",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.rpm",
+              "digest": "sha256:c2237a9d725d33bc49f86e57961f67ca40a31e212ca45ff34b9518904de256f3",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.rpm",
+              "size": 39496530
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.rpm.asc",
+              "digest": "sha256:ac5578df95153d9cac015e5cde0974db5f1b0270a1cb5c48959344ec25c6781c",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-macos-aarch64-nightly.zip",
+              "digest": "sha256:799fb7250ab5219de637adb1f50c456687b1b1fd37acdbc2b8f4634e3a818434",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-macos-aarch64-nightly.zip",
+              "size": 23427522
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-windows-x86_64-nightly.zip",
+              "digest": "sha256:e173a807f228c4550e2fd5f460473bfb49ebd3e50ef9881514583f0d33b99def",
+              "name": "anicraft-0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3-windows-x86_64-nightly.zip",
+              "size": 24767806
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/NIGHTLY.json",
+              "digest": "sha256:82b62146ff71b31d0fbf8d853ea08ed7ab1aae1ff658e5c89acb649d8dd0bb43",
+              "name": "NIGHTLY.json",
+              "size": 16263
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/anicraft/releases/download/v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3/SHA256SUMS.txt",
+              "digest": "sha256:4b258174ae6e267344c5653588d2ed358a6232d51ebad9e42c9734fb5ae56959",
+              "name": "SHA256SUMS.txt",
+              "size": 6143
+            }
+          ],
+          "draft": false,
+          "name": "anicraft Nightly v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3",
+          "prerelease": true,
+          "tag_name": "v0.3.0-nightly.20261210.48438955287.1.g6571a734d0b3"
+        },
         {
           "assets": [
             {
@@ -78271,7 +78531,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/artcraft/releases/latest": {
-      "etag": "\"7be4139e8da538abdabc82faaf3268a451882c624bba2e459ce18fd18d998778\"",
+      "etag": "\"cc3f30fa46f1ddf03fce283c7ad0daeb84204b5a2021b681f4a785b3a17937c0\"",
       "body": {
         "assets": [
           {
@@ -78552,7 +78812,7 @@
       }
     },
     "https://api.github.com/repos/storytold/artcraft/releases?per_page=100&page=1": {
-      "etag": "\"aa02ed45816e32e7427e281a2f3ba6d915e3646edd6168a956eaa24e12ae2c34\"",
+      "etag": "\"88efd4583b3a34c14bab8df9f49b84989b7c022646a9c56de01ff438e5ecb5c8\"",
       "body": [
         {
           "assets": [
@@ -79635,7 +79895,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/cadcraft/releases/latest": {
-      "etag": "\"b9e7539e1e0290a2572e4fba2205ea1a3608bc30c47cd04f97f2aa9dc77996f8\"",
+      "etag": "\"fb00737c5466a6efe97dd623e6afe3e5ed762f4c56c1d831f72f7284a3edd771\"",
       "body": {
         "assets": [
           {
@@ -79946,8 +80206,268 @@
       }
     },
     "https://api.github.com/repos/storytold/cadcraft/releases?per_page=100&page=1": {
-      "etag": "\"fc6481b8ce6b251157550fd9fd3fe9c9f366fc6ab210f9cd3917d95cfa023ff9\"",
+      "etag": "\"ad8c6f4eba53d36bfab4491490f08b0d8935b306a7b451c8b2b7383dac6f8cd2\"",
       "body": [
+        {
+          "assets": [
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-aarch64.pkg",
+              "digest": "sha256:0ae624bd3ceb5d16dab5eff2d0810cd1a37be21cdafbf6d3f51326ea1f671e93",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-aarch64.pkg",
+              "size": 42787823
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-aarch64.pkg.asc",
+              "digest": "sha256:34bf77092a37abfa6e312d136cf5c872067268c52bd37eaa00118b10736fbdc2",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-aarch64.pkg.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-aarch64.tar.gz",
+              "digest": "sha256:df5225ece3c6531fd0f8108ca34c875b7f47f109029d78152001e605771e429e",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-aarch64.tar.gz",
+              "size": 56860082
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-aarch64.tar.gz.asc",
+              "digest": "sha256:3454e799007e8d24ecd9ff05576453890bb10b60da365ce7deb9af0e83e34f21",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-aarch64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-x86_64.pkg",
+              "digest": "sha256:f904fe2762c279981a4f4d7fd0d86212f68b2ca50c9fb80f0811ea840adcd2ec",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-x86_64.pkg",
+              "size": 47489388
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-x86_64.pkg.asc",
+              "digest": "sha256:9b4f60268981d9263e85db26577dc22bf9e3fb152f93d3c327b8ec943d73a09b",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-x86_64.pkg.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-x86_64.tar.gz",
+              "digest": "sha256:5eae7233c87470eda6a4bc8a2360bff27de1ce7ce933884d3647966da4e24aa9",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-x86_64.tar.gz",
+              "size": 63313615
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-x86_64.tar.gz.asc",
+              "digest": "sha256:b8d5b5cb09c624df288ab9555c42a11c53cfd8d6ddeb2001597d608a21ef26d9",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-freebsd-x86_64.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.AppImage",
+              "digest": "sha256:912f58fcaa76c963ad4f68d397767710bebcd994428f64679c6bf66cc314fd1e",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.AppImage",
+              "size": 85834248
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.AppImage.asc",
+              "digest": "sha256:ebd300eaba641ceb0419c5e943990310dc1c1a001aec2f04a46363099444d670",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.AppImage.zsync",
+              "digest": "sha256:2a3565711c489ba03003389290b827a2e034fbc6418f1e5ae04c1f972aa29a54",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.AppImage.zsync",
+              "size": 293721
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.AppImage.zsync.asc",
+              "digest": "sha256:6c90bcec4fac4043b1aaf4b381ca2813ae1a17ed5c95b37318852f7ba8b9a411",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.deb",
+              "digest": "sha256:81d678d482adae824aecab771548f3e0e6394692f16ba9e26f9aabcdc2c45b14",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.deb",
+              "size": 94427062
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.deb.asc",
+              "digest": "sha256:aa2dfd9207d24d284c48c322c4b1d184715c7a6fe040138361a3dda563f6a4d7",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.flatpak",
+              "digest": "sha256:f692bb1eccc451a18934814ac59fcb723ccd8d2f0ee96336a88c73200654eed1",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.flatpak",
+              "size": 61561112
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.flatpak.asc",
+              "digest": "sha256:154685c122ddb930b5d945185b4a53c324d2f6cbfb57bff065fab9cd02ebce8a",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.oci-manifest.json",
+              "digest": "sha256:15e47ac5cbd4bd49d42129d89008c1dca7e59a3dae8f9d3315c56ac41a66df2c",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.oci-manifest.json",
+              "size": 493
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.oci.sig",
+              "digest": "sha256:e09adace8e354b4aef3b548329c54c47bd1b63577ef9fecd0e16de21d66e5b3d",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.oci.sig",
+              "size": 383
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.pkg.tar.zst",
+              "digest": "sha256:d5ac2f36789ca162c48c74391331beb61b4e358590ca1674eb33c5eef95806c1",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.pkg.tar.zst",
+              "size": 68449012
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.pkg.tar.zst.sig",
+              "digest": "sha256:6088cd96315c95108b56010461ecf9bc4861af0bea14395adebd3b1726fd620b",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.rpm",
+              "digest": "sha256:6efbef33c20de37af9afb676d6638f8da3444a767064f0eaef89006b61d8e743",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.rpm",
+              "size": 93630230
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.rpm.asc",
+              "digest": "sha256:f74f83a2598aacc9380b13b0718ec22b851ea5317571427c40d0aee8085f6e7a",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-aarch64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64-nightly.tar.gz",
+              "digest": "sha256:08c9481281b70757d3a957c743ef412c12946da582950b7233b12fc91e0593b6",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64-nightly.tar.gz",
+              "size": 63415730
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64-nightly.tar.gz.asc",
+              "digest": "sha256:df77ce72cd5884a73112b44fed706d2f1abfefb247c67fc09060c267d56ad269",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64-nightly.tar.gz.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.AppImage",
+              "digest": "sha256:3a0686e7cbb3d65ab3723ae005862e776e098d9c7ca7cc490454b0663833b583",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.AppImage",
+              "size": 90036728
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.AppImage.asc",
+              "digest": "sha256:3d9afa30644bb6467bbbd1f601e90cb356998ca94934928ee673be5e9aed16aa",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.AppImage.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.AppImage.zsync",
+              "digest": "sha256:d905c6b39842fdc5addc9eb0892f9b3509bfaa1484cd27bde99408058f5262c5",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.AppImage.zsync",
+              "size": 308083
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.AppImage.zsync.asc",
+              "digest": "sha256:f1c17b41a5c888b6d80cdafc66700dbcc4018edb20992029a48e9bd404312fc7",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.AppImage.zsync.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.deb",
+              "digest": "sha256:63a9b7ec6690cf02f9a32d6d986fc59493d17b71a851fc0b28c00d4299a6b5b6",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.deb",
+              "size": 97641880
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.deb.asc",
+              "digest": "sha256:08b6314296f79b633a9b6b93e6ce62ffe46a382d3158236bb54cb93ca9dfde19",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.deb.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.flatpak",
+              "digest": "sha256:7253fbab8c7808d787716271a71158cb3a21693e4335dd60ee47ec71a600a4f6",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.flatpak",
+              "size": 66757368
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.flatpak.asc",
+              "digest": "sha256:97c9cec0d6c347184823da04124dd250318501c0e3732a6a6c427193a55fa79a",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.flatpak.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.oci-manifest.json",
+              "digest": "sha256:77ebeb00a89f4859390752ab1e8340083227aacf3aa8d8cc16bd906cb91d4f5c",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.oci-manifest.json",
+              "size": 493
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.oci.sig",
+              "digest": "sha256:5d463b6f55d32e3af15f48e668b6fb3f0ba3540c73e08084ab76497a18f06ce2",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.oci.sig",
+              "size": 387
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.pkg.tar.zst",
+              "digest": "sha256:433890d0e876518d121056d36817583bbf4eb0fa9440a43a0f9a1557c5e8d788",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.pkg.tar.zst",
+              "size": 71533258
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.pkg.tar.zst.sig",
+              "digest": "sha256:56c78df6dde96168f5eb299e3d9528e5cdc0857a2e109341908655bb81bce6bb",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.pkg.tar.zst.sig",
+              "size": 119
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.rpm",
+              "digest": "sha256:94761a54c7aee6877188fa14f8d024e21a92559d86d289a8c156d749a0153876",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.rpm",
+              "size": 97038145
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.rpm.asc",
+              "digest": "sha256:baf62e797f9ecf41494d1c8f0a511937f7164ab986f23eb2b688857ab3883f25",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-linux-x86_64.rpm.asc",
+              "size": 228
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-macos-aarch64-nightly.zip",
+              "digest": "sha256:c8f81d6ef7e2661730d4cddbb346485cb742f14250507b3a08ad2df126f9387c",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-macos-aarch64-nightly.zip",
+              "size": 56768886
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-windows-x86_64-nightly.zip",
+              "digest": "sha256:3a6554c39d8e1ad5827d8c3a9a7da1bbbe564aefd27979709afa05b6e5ce41b6",
+              "name": "cadcraft-0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f-windows-x86_64-nightly.zip",
+              "size": 56714799
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/NIGHTLY.json",
+              "digest": "sha256:366387c023d088a061ed5ecf6ad2dafe8488b0f7b9055fecb95e296ee6a23d3d",
+              "name": "NIGHTLY.json",
+              "size": 16360
+            },
+            {
+              "browser_download_url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f/SHA256SUMS.txt",
+              "digest": "sha256:1306536129bd9030c5ba11af9eeeda20d24c909fdbb3289def96a98257da3c32",
+              "name": "SHA256SUMS.txt",
+              "size": 6183
+            }
+          ],
+          "draft": false,
+          "name": "cadcraft Nightly v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f",
+          "prerelease": true,
+          "tag_name": "v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f"
+        },
         {
           "assets": [
             {
@@ -86183,7 +86703,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/deckcraft/releases/latest": {
-      "etag": "\"250e1b4fdc7d0264b0b1e34d1a9afbaf94a6df6b41e45256831412d306b167fe\"",
+      "etag": "\"801c288106a00ef17a92090f909acb4ea1f541fbb836f482a1893ca5db234710\"",
       "body": {
         "assets": [
           {
@@ -86494,7 +87014,7 @@
       }
     },
     "https://api.github.com/repos/storytold/deckcraft/releases?per_page=100&page=1": {
-      "etag": "\"3a21b01648ec5f972b2d40859bc5315bc362d63ef4c3e9b2450db84ff52c165e\"",
+      "etag": "\"aaeed62cea8443f7f483530cd46308ad62cb2cda4a6094b9abde4f8a7636f6a4\"",
       "body": [
         {
           "assets": [
@@ -92769,7 +93289,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/designcraft/releases/latest": {
-      "etag": "\"defc4cd00ba06eecb8f5931dbf308b234ef07466fc7bc090275a191d9867738c\"",
+      "etag": "\"f1eac11e7401d36cc2354649645cb86e81cac3fa9c75281184346889c8a36b19\"",
       "body": {
         "assets": [
           {
@@ -93080,7 +93600,7 @@
       }
     },
     "https://api.github.com/repos/storytold/designcraft/releases?per_page=100&page=1": {
-      "etag": "\"b983d0a813d3f718fd2295c3c099a6178031c23684423d9bd1fa649412b2ad09\"",
+      "etag": "\"5a158fffa5a38853a64035e6f64e2471782f7f8182e3cfe2b3c510eb15634f33\"",
       "body": [
         {
           "assets": [
@@ -100087,7 +100607,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/effectcraft/releases/latest": {
-      "etag": "\"43017a98ea3a0b08b38e4c2b7249a549edb5a03d270f4e07eebdca7a5894c2dc\"",
+      "etag": "\"ec036eb4546a36cb77d54be6e9ff12cda002fbc370912ab546d29117cbf65cd7\"",
       "body": {
         "assets": [
           {
@@ -100398,7 +100918,7 @@
       }
     },
     "https://api.github.com/repos/storytold/effectcraft/releases?per_page=100&page=1": {
-      "etag": "\"951d7f1fc6ddc252b78f1a8b9677eb6cc81ce019ec6d65aa07240d829c090b52\"",
+      "etag": "\"f7434a08feb4e800edbb7c4730b7807c75996a295d6d61c322d09b5933ed9d3b\"",
       "body": [
         {
           "assets": [
@@ -107429,7 +107949,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/figcraft/releases/latest": {
-      "etag": "\"f852bc74cedae144d039e8d07793a9dc7d70be6dc9f85de6aec8597195883f5a\"",
+      "etag": "\"3988f921e562b0be98e0f908df7204c711bf151839cea9a817c8c100c62373ed\"",
       "body": {
         "assets": [
           {
@@ -107764,7 +108284,7 @@
       }
     },
     "https://api.github.com/repos/storytold/figcraft/releases?per_page=100&page=1": {
-      "etag": "\"0d0da0acac76df1835575e14f41b604acedccdcc460309cfedf0e85892ef0458\"",
+      "etag": "\"57fd5d3ed9965f0562aeb58daaef5e352db2c883e7a4810099a949d696a6f6bc\"",
       "body": [
         {
           "assets": [
@@ -113499,7 +114019,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/filmcraft/releases/latest": {
-      "etag": "\"0ff0ab4c72c70665f25930f593fc4b80b36f3e9a83a7b8b08e7b4dedd4a8e4eb\"",
+      "etag": "\"050c4f3e93ddd750a6d1c602efcc20b94a83162d8729731847cd356080122869\"",
       "body": {
         "assets": [
           {
@@ -113810,7 +114330,7 @@
       }
     },
     "https://api.github.com/repos/storytold/filmcraft/releases?per_page=100&page=1": {
-      "etag": "\"e2df232f5c0cc75f88d094094e605d2ecf95e2ed662f6ba21e0801aa5b36c975\"",
+      "etag": "\"3bce9b74f0faa3f39188805369b932caddc6ba99d8f7c0699e238efd203caf12\"",
       "body": [
         {
           "assets": [
@@ -120137,7 +120657,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/gridcraft/releases/latest": {
-      "etag": "\"c0f87b9ccca084e5835499b3a88acda3270013180cf0cdc0ff9631f04bad0e80\"",
+      "etag": "\"d98bb36705766fe4ab3cc98262de01892cc054bf4d72ee4c9b56b53742b823c5\"",
       "body": {
         "assets": [
           {
@@ -120448,7 +120968,7 @@
       }
     },
     "https://api.github.com/repos/storytold/gridcraft/releases?per_page=100&page=1": {
-      "etag": "\"fc9e06a01002663227137a6a38cb4c52c8d9ca54eeac98264f6941021e14a099\"",
+      "etag": "\"3e357d17c89bfd2374320dc84350218bdeabf6d2d3ae138efc158436cbb97ac0\"",
       "body": [
         {
           "assets": [
@@ -126479,7 +126999,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/lightcraft/releases/latest": {
-      "etag": "\"293817d085773fd2187d24d5bc164ec800551c7d0ecda6f92ca34763497f2894\"",
+      "etag": "\"82639f5bac4954b9936309f4b6db5d6738e07dfee8366a4526aea7bc5d58385c\"",
       "body": {
         "assets": [
           {
@@ -126790,7 +127310,7 @@
       }
     },
     "https://api.github.com/repos/storytold/lightcraft/releases?per_page=100&page=1": {
-      "etag": "\"f05c57cc658d748c560133ab960999b11b62884e0a7e2813d20e184fe117e3de\"",
+      "etag": "\"d274b0543e3c926f00c431013d5773d4d76f1c54656923a05919ee36efbeb581\"",
       "body": [
         {
           "assets": [
@@ -132705,7 +133225,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/materialcraft/releases/latest": {
-      "etag": "\"93ae4fd8e4fa45482a249fa5004d3e1288c5ae95e03b8be9de25005348bb8c0d\"",
+      "etag": "\"fa937c78cec5a6c275814f1f6bbf1512f650a0b2e81fd887bb598a2100e3a29c\"",
       "body": {
         "assets": [
           {
@@ -133016,7 +133536,7 @@
       }
     },
     "https://api.github.com/repos/storytold/materialcraft/releases?per_page=100&page=1": {
-      "etag": "\"c7a995c20250393ad3d81eeb26509dd510f85a42889ea1e9b866ac930256a568\"",
+      "etag": "\"fb97b3727f55e2dff0fc808a84c03d06653758d209aaec0323aed0172eefdec6\"",
       "body": [
         {
           "assets": [
@@ -136331,7 +136851,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases/latest": {
-      "etag": "\"414686fb6da3fe71489b42dce6e918e981b271bf446a4b36789e1545de935087\"",
+      "etag": "\"1ee482ad14f3177ee5bd9c3fd87344d459758c32f6f3d73898f8f6a7463b5faa\"",
       "body": {
         "assets": [
           {
@@ -136666,7 +137186,7 @@
       }
     },
     "https://api.github.com/repos/storytold/pdfcraft/releases?per_page=100&page=1": {
-      "etag": "\"d4117ff59be12e9433d812e28c6aaa2ae3034d54f09c966648ba9c9ec0cd343a\"",
+      "etag": "\"f0b8b618d5f763a09f8a7c5f529ceb3f7c9520d37a3b125f4f95e2b32f36875c\"",
       "body": [
         {
           "assets": [
@@ -144343,7 +144863,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/photocraft/releases/latest": {
-      "etag": "\"1c06478d010b2ca705133ec37931af9a9bc11d1b24757e21bf4110dc93760183\"",
+      "etag": "\"fd7a4295902aa9ffbc2e10dcb01f6db64b00dea97785cbc757b937a8e383389f\"",
       "body": {
         "assets": [
           {
@@ -144678,7 +145198,7 @@
       }
     },
     "https://api.github.com/repos/storytold/photocraft/releases?per_page=100&page=1": {
-      "etag": "\"9a8ecf124028c98cb2f22c0008ad315e9689ddf2aac1cc9bb8cf1d6458fd4da9\"",
+      "etag": "\"eb15d240e63c77864190c518f3cbd7355f1a6294de277b7bc9f7fc7f11ad6fc4\"",
       "body": [
         {
           "assets": [
@@ -151967,7 +152487,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/soundcraft/releases/latest": {
-      "etag": "\"0a7ee562c56033c20b15384707cc888fc75436a36d42b98744273751e0eb5fe6\"",
+      "etag": "\"6b3b4baf589ac7218e65fec04203baaa02f0d71ee461a67de42247ec05f8cf4c\"",
       "body": {
         "assets": [
           {
@@ -152278,7 +152798,7 @@
       }
     },
     "https://api.github.com/repos/storytold/soundcraft/releases?per_page=100&page=1": {
-      "etag": "\"426459c9b8f753b1fe763e7a5fbbc6f443b2ce59438be5e5b2d0725f3b1ba458\"",
+      "etag": "\"a9f75170dc33ba714dec4f6bf476e86ef37d501e833813b8da0b56da55b3c1a6\"",
       "body": [
         {
           "assets": [
@@ -157675,7 +158195,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/texturecraft/releases/latest": {
-      "etag": "\"86b60c16e9bed5d335b77b8428be3a01be4ef9ca8e3255bf0cb1857a2a5c6f50\"",
+      "etag": "\"f31c2a5d4befca12e731bedccc73418540ac46624734903acd0852f49659e440\"",
       "body": {
         "assets": [
           {
@@ -157986,7 +158506,7 @@
       }
     },
     "https://api.github.com/repos/storytold/texturecraft/releases?per_page=100&page=1": {
-      "etag": "\"5cf4df7e5a1c72873699471f475d001c3dfd29b0c9b7b16683319bc509ffb261\"",
+      "etag": "\"38a9dedcb2a0a0d2597aca83de6a1ceee7dadcbc443f93f37e0b453a3e5607b8\"",
       "body": [
         {
           "assets": [
@@ -161651,7 +162171,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases/latest": {
-      "etag": "\"02f3cd57af1f034c2db74b7ec6a522dfb0a95b50845d8a4bc3b2d252568e7e86\"",
+      "etag": "\"9751bf1be048ecee28a0cdfec7d7d3adff2e7037bc70db9afe62187a1068851c\"",
       "body": {
         "assets": [
           {
@@ -161962,7 +162482,7 @@
       }
     },
     "https://api.github.com/repos/storytold/vectorcraft/releases?per_page=100&page=1": {
-      "etag": "\"37fa11bf6f61c6c48850e1f7c65c9c418516c62eb883eebc997c1ad214aa6401\"",
+      "etag": "\"d987175d989f9c5d86ca2a0fbc48a44c96934e6178bb4a419ed8ac8a3539491c\"",
       "body": [
         {
           "assets": [
@@ -168285,7 +168805,7 @@
       ]
     },
     "https://api.github.com/repos/storytold/wordcraft/releases/latest": {
-      "etag": "\"69a247d7cdf83087469411200768d1be110def96360c4e2d745c51dfb376473b\"",
+      "etag": "\"cb503151917c2978dacacc666ef289eeb75a161a748196e7f6c6b5f535850888\"",
       "body": {
         "assets": [
           {
@@ -168608,7 +169128,7 @@
       }
     },
     "https://api.github.com/repos/storytold/wordcraft/releases?per_page=100&page=1": {
-      "etag": "\"d47d7ea87a98205021230432eb726300527d01f6d4352c6caab397c6bd66eb33\"",
+      "etag": "\"328d546b80a1b0f347c95cdfe9c432a4b58e9688fd5cf6144765a5f94cb6256f\"",
       "body": [
         {
           "assets": [
